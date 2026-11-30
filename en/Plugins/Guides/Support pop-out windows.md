@@ -22,10 +22,11 @@ if (myElement instanceof HTMLElement) {
 
 }
 
-element.on('click', '.my-css-class', (event) => {
+// `delegateTarget` is the `.my-css-class` element that was clicked
+element.on('click', '.my-css-class', (event, delegateTarget) => {
     // This will be false if the event is triggered in a pop-out window
     if (event instanceof MouseEvent) {
-
+        delegateTarget.addClass('is-clicked');
     }
 });
 ```
@@ -52,10 +53,10 @@ if (myElement.instanceOf(HTMLElement)) {
 
 }
 
-element.on('click', '.my-css-class', (event) => {
+element.on('click', '.my-css-class', (event, delegateTarget) => {
     // This will work correctly in pop-out windows
     if (event.instanceOf(MouseEvent)) {
-
+        delegateTarget.addClass('is-clicked');
     }
 });
 ```

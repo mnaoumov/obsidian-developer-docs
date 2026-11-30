@@ -39,12 +39,12 @@ class MyPlugin extends Plugin {
         this.registerEvent(this.app.vault.on('create', this.onCreate, this));
     }
 
-	onCreate() {
+	onCreate(file: TAbstractFile) {
 	    if (!this.app.workspace.layoutReady) {
 	      // Workspace is still loading, do nothing
 	      return;
 	    }
-		// ...
+		new Notice(`Created ${file.path}`);
 	}
 }
 ```
@@ -59,8 +59,8 @@ class MyPlugin extends Plugin {
 	    });
     }
 
-	onCreate() {
-		// ...
+	onCreate(file: TAbstractFile) {
+		new Notice(`Created ${file.path}`);
 	}
 }
 ```

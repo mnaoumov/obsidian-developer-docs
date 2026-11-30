@@ -22,19 +22,22 @@ if (view) {
 
 The [[replaceRange|replaceRange()]] method replaces the text between two cursor positions. If you only give it one position, it inserts the new text between that position and the next.
 
-The following command inserts today's date at the cursor position:
+The following command inserts the note's date at the cursor position. In a daily note named after its date, that's the date in the name. In any other note, it's today's date. The second argument, `ctx`, is the view or embed the editor belongs to, which tells you the note:
 
 ```ts
-import { Editor, moment, Plugin } from 'obsidian';
+import { Editor, MarkdownFileInfo, MarkdownView, moment, Plugin } from 'obsidian';
 
 export default class ExamplePlugin extends Plugin {
   async onload() {
     this.addCommand({
-      id: 'insert-todays-date',
-      name: 'Insert today\'s date',
-      editorCallback: (editor: Editor) => {
+      id: 'insert-note-date',
+      name: 'Insert the note\'s date',
+      editorCallback: (editor: Editor, ctx: MarkdownView | MarkdownFileInfo) => {
+        const noteDate = moment(ctx.file?.basename, 'YYYY-MM-DD', true);
+        const date = noteDate.isValid() ? noteDate : moment();
+
         editor.replaceRange(
-          moment().format('YYYY-MM-DD'),
+          date.format('YYYY-MM-DD'),
           editor.getCursor()
         );
       },
@@ -49,18 +52,24 @@ export default class ExamplePlugin extends Plugin {
 
 If you want to modify the selected text, use [[replaceSelection|replaceSelection()]] to replace the current selection with a new text.
 
-The following command reads the current selection and converts it to uppercase:
+The following command reads the current selection and converts it to uppercase. With nothing selected, it tells the user which note it looked in:
 
 ```ts
-import { Editor, Plugin } from 'obsidian';
+import { Editor, MarkdownFileInfo, MarkdownView, Notice, Plugin } from 'obsidian';
 
 export default class ExamplePlugin extends Plugin {
   async onload() {
     this.addCommand({
       id: 'convert-to-uppercase',
       name: 'Convert to uppercase',
-      editorCallback: (editor: Editor) => {
+      editorCallback: (editor: Editor, ctx: MarkdownView | MarkdownFileInfo) => {
         const selection = editor.getSelection();
+
+        if (!selection) {
+          new Notice(`Nothing is selected in ${ctx.file?.name ?? 'this editor'}.`);
+          return;
+        }
+
         editor.replaceSelection(selection.toUpperCase());
       },
     });

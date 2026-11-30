@@ -34,14 +34,24 @@ div {
 To add a custom icon for your plugin, use the [[addIcon|addIcon()]] utility:
 
 ```ts
-import { addIcon, Plugin } from 'obsidian';
+import { addIcon, Keymap, Menu, Plugin } from 'obsidian';
 
 export default class ExamplePlugin extends Plugin {
   async onload() {
     addIcon('circle', `<circle cx="50" cy="50" r="50" fill="currentColor" />`);
 
-    this.addRibbonIcon('circle', 'Click me', () => {
-      console.log('Hello, you!');
+    // Once added, the icon works anywhere an icon name does: here, on the
+    // ribbon and in the menu the ribbon icon opens where it was clicked.
+    this.addRibbonIcon('circle', 'Open circle menu', (evt) => {
+      new Menu()
+        .addItem((item) => item
+          .setTitle('Open the Circle note')
+          .setIcon('circle')
+          .onClick((itemEvt) => {
+            // Ctrl-click (Cmd-click on macOS) opens the note in a new tab.
+            void this.app.workspace.openLinkText('Circle', '', Keymap.isModEvent(itemEvt));
+          }))
+        .showAtMouseEvent(evt);
     });
   }
 }

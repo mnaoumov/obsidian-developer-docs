@@ -37,9 +37,13 @@ import { Notice, Plugin } from 'obsidian';
 
 export default class ExamplePlugin extends Plugin {
   async onload() {
-    this.addRibbonIcon('info', 'Calculate average file length', async () => {
-      const fileLength = await this.averageFileLength();
-      new Notice(`The average file length is ${fileLength} characters.`);
+    this.addCommand({
+      id: 'calculate-average-file-length',
+      name: 'Calculate average file length',
+      callback: async () => {
+        const fileLength = await this.averageFileLength();
+        new Notice(`The average file length is ${fileLength} characters.`);
+      },
     });
   }
 

@@ -155,7 +155,7 @@ Each entry returned by `getSettingDefinitions()` is one of the following:
 
 - A setting with a `control` — declarative binding to one settings key. Preferred for simple settings. See [[#Control types]].
 - A setting with a `render` callback — full control over the `Setting` row. Use for side effects, derived values, or custom UI. See [[#Render callback]].
-- A setting with an `action` callback — a clickable row that runs your function. Common inside lists. The callback receives the row's current index (`action: (index: number) => void`); see [[#Lists]].
+- A setting with an `action` callback — a clickable row that runs your function. Common inside lists. The callback receives the row element and the row's current index (`action: (el: HTMLElement, index: number) => void`); see [[#Lists]].
 - A setting with none of the above — a name/desc-only row, useful for headings or static informational rows.
 - A `SettingDefinitionGroup` (`type: 'group'`) — a heading and a nested list of definitions. See [[#Groups]].
 - A `SettingDefinitionList` (`type: 'list'`) — a group with add, delete, and reorder affordances for user-managed entries. See [[#Lists]].
@@ -361,13 +361,15 @@ If your plugin keeps settings somewhere other than the conventional `this.plugin
 class MySettingTab extends PluginSettingTab {
   plugin: MyPlugin;
 
+  // Here, the plugin keeps its settings in a `Map` instead of a plain object.
   getControlValue(key: string): unknown {
-    // Read from wherever your plugin keeps settings.
+    return this.plugin.settingsMap.get(key);
   }
 
   async setControlValue(key: string, value: unknown): Promise<void> {
-    // Update wherever your plugin keeps settings, then persist it yourself.
-    await this.plugin.saveData(/* your settings */);
+    this.plugin.settingsMap.set(key, value);
+    // Persist it yourself.
+    await this.plugin.saveData(Object.fromEntries(this.plugin.settingsMap));
   }
 
   getSettingDefinitions() { /* … */ }
@@ -470,7 +472,7 @@ If what your tab displays depends on state that changes elsewhere (vault content
 Wire the listeners up from the settings tab constructor, since that's where the tab knows what state it depends on. Register them through [[registerEvent|plugin.registerEvent()]] so they're cleaned up when the plugin is disabled or removed.
 
 ```ts
-import { App, debounce, PluginSettingTab } from 'obsidian';
+import { App, debounce, PluginSettingTab, TFolder } from 'obsidian';
 import MyPlugin from './main';
 
 export class MySettingTab extends PluginSettingTab {
@@ -480,10 +482,26 @@ export class MySettingTab extends PluginSettingTab {
     super(app, plugin);
     this.plugin = plugin;
 
+    // This tab lists the vault's folders, so only folder changes matter.
     let refresh = debounce(() => this.update(), 200, true);
-    plugin.registerEvent(this.app.vault.on('create', refresh));
-    plugin.registerEvent(this.app.vault.on('delete', refresh));
-    plugin.registerEvent(this.app.vault.on('rename', refresh));
+    plugin.registerEvent(this.app.vault.on('create', (file) => {
+      if (file instanceof TFolder) refresh();
+    }));
+    plugin.registerEvent(this.app.vault.on('delete', (file) => {
+      if (file instanceof TFolder) refresh();
+    }));
+    plugin.registerEvent(this.app.vault.on('rename', (file, oldPath) => {
+      if (!(file instanceof TFolder)) return;
+
+      // Keep a watched folder watched under its new name.
+      let folders = this.plugin.settings.folders;
+      let index = folders.indexOf(oldPath);
+      if (index !== -1) {
+        folders[index] = file.path;
+        void this.plugin.saveData(this.plugin.settings);
+      }
+      refresh();
+    }));
   }
 }
 ```
@@ -523,7 +541,9 @@ For settings where the user adds, removes, or reorders rows of the same kind (wa
   emptyState: 'No folders being watched yet.',
   addItem: {
     name: 'Add folder',
-    action: () => this.openAddFolderModal(),
+    // `el` is the + button on desktop, or the add row on mobile.
+    // The folder picker opens next to it.
+    action: (el) => this.openFolderPicker(el),
   },
   onReorder: async (oldIndex, newIndex) => {
     let folders = this.plugin.settings.folders;
@@ -559,10 +579,16 @@ For rows where each entry is a "click to do something" action (a list of registe
 items: availableCommands.map((cmd) => ({
   name: cmd.name,
   searchable: false,
-  action: () => {
-    this.plugin.settings.pinned.push(cmd.id);
+  // `el` is the clicked row.
+  action: (el) => {
+    let pinned = this.plugin.settings.pinned;
+    let isPinned = pinned.includes(cmd.id);
+
+    this.plugin.settings.pinned = isPinned ? pinned.filter((id) => id !== cmd.id) : [...pinned, cmd.id];
     void this.plugin.saveData(this.plugin.settings);
-    this.update();
+
+    // Show the new state on the row itself, without rebuilding the tab.
+    el.toggleClass('my-plugin-pinned', !isPinned);
   },
 })),
 ```
@@ -572,11 +598,20 @@ If your action depends on the row's position in the list, use the `index` it rec
 ```ts
 {
   type: 'list',
-  onReorder: async (oldIndex, newIndex) => { /* ... */ },
+  onReorder: async (oldIndex, newIndex) => {
+    let items = this.plugin.settings.items;
+    items.splice(newIndex, 0, ...items.splice(oldIndex, 1));
+    await this.plugin.saveData(this.plugin.settings);
+  },
   items: this.plugin.settings.items.map((item) => ({
     name: item.label,
     searchable: false,
-    action: (el, index) => this.plugin.doSomething(index),
+    action: async (el, index) => {
+      // `el` is the clicked row: mark it while the work runs.
+      el.addClass('my-plugin-running');
+      await this.plugin.runItem(index);
+      el.removeClass('my-plugin-running');
+    },
   })),
 }
 ```
@@ -680,8 +715,9 @@ class StatusPage extends SettingPage {
       .setName('Refresh now')
       .addButton((btn) => btn
         .setButtonText('Refresh')
-        .onClick(async () => {
-          await this.plugin.sync();
+        .setTooltip('Shift-click for a full sync')
+        .onClick(async (evt) => {
+          await this.plugin.sync({ full: evt.shiftKey });
           this.display();
         }));
   }
@@ -756,8 +792,10 @@ If your `render` callback subscribes to something that outlives the DOM (a `Resi
   name: 'Live preview',
   render: (setting) => {
     let previewEl = setting.controlEl.createDiv('preview');
-    let observer = new ResizeObserver(() => {
-      previewEl.setText(`${previewEl.clientWidth}px`);
+    let observer = new ResizeObserver((entries) => {
+      for (let entry of entries) {
+        previewEl.setText(`${Math.round(entry.contentRect.width)}px`);
+      }
     });
     observer.observe(previewEl);
     return () => observer.disconnect();
@@ -960,8 +998,9 @@ new Setting(containerEl)
   .setName('Button')
   .addButton((button) => button
     .setButtonText('Click me!')
-    .onClick(() => {
-      new Notice('This is a notice!');
+    .onClick((evt) => {
+      // The callback receives the click's mouse event.
+      new Notice(evt.shiftKey ? 'You held Shift!' : 'This is a notice!');
     }));
 ```
 

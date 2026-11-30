@@ -95,6 +95,7 @@ To provide decorations from a state field:
 ```ts
 import { syntaxTree } from '@codemirror/language';
 import {
+  EditorState,
   Extension,
   RangeSetBuilder,
   StateField,
@@ -108,31 +109,40 @@ import {
 } from '@codemirror/view';
 import { EmojiWidget } from './emoji';
 
+function buildEmojiDecorations(state: EditorState): DecorationSet {
+  const builder = new RangeSetBuilder<Decoration>();
+
+  syntaxTree(state).iterate({
+    enter(node) {
+      if (node.type.name.startsWith('list')) {
+        // Position of the '-' or the '*'.
+        const listCharFrom = node.from - 2;
+
+        builder.add(
+          listCharFrom,
+          listCharFrom + 1,
+          Decoration.replace({
+            widget: new EmojiWidget(),
+          })
+        );
+      }
+    },
+  });
+
+  return builder.finish();
+}
+
 export const emojiListField = StateField.define<DecorationSet>({
-  create(state): DecorationSet {
-    return Decoration.none;
+  create(state: EditorState): DecorationSet {
+    return buildEmojiDecorations(state);
   },
   update(oldState: DecorationSet, transaction: Transaction): DecorationSet {
-    const builder = new RangeSetBuilder<Decoration>();
+    // A transaction that only moves the cursor leaves the list items where they were.
+    if (!transaction.docChanged) {
+      return oldState;
+    }
 
-    syntaxTree(transaction.state).iterate({
-      enter(node) {
-        if (node.type.name.startsWith('list')) {
-          // Position of the '-' or the '*'.
-          const listCharFrom = node.from - 2;
-
-          builder.add(
-            listCharFrom,
-            listCharFrom + 1,
-            Decoration.replace({
-              widget: new EmojiWidget(),
-            })
-          );
-        }
-      },
-    });
-
-    return builder.finish();
+    return buildEmojiDecorations(transaction.state);
   },
   provide(field: StateField<DecorationSet>): Extension {
     return EditorView.decorations.from(field);

@@ -34,7 +34,9 @@ The state field contains the calculator logic to apply the mathematical operatio
 ```ts
 export const calculatorField = StateField.define<number>({
   create(state: EditorState): number {
-    return 0;
+    // Start from the number on the note's first line, if there is one.
+    const firstLine = Number(state.doc.line(1).text);
+    return Number.isFinite(firstLine) ? firstLine : 0;
   },
   update(oldState: number, transaction: Transaction): number {
     let newState = oldState;
@@ -54,7 +56,7 @@ export const calculatorField = StateField.define<number>({
 });
 ```
 
-- `create` returns the value the calculator starts with.
+- `create` returns the value the calculator starts with. It receives the editor state, so the starting value can come from the document.
 - `update` contains the logic for applying the effects.
 - `effect.is()` lets you check the type of the effect before you apply it.
 

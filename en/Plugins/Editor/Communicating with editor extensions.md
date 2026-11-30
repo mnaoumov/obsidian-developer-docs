@@ -11,20 +11,22 @@ const editorView = view.editor.cm as EditorView;
 
 ## View plugin
 
-You can access the [[View plugins|view plugin]] instance from the `EditorView.plugin()` method.
+You can access the [[View plugins|view plugin]] instance from the `EditorView.plugin()` method. The command callback receives the `editor` the command runs in, and `ctx`, the view or embed that holds it.
 
 ```ts
 this.addCommand({
 	id: 'example-editor-command',
 	name: 'Example editor command',
-	editorCallback: (editor, view) => {
+	editorCallback: (editor, ctx) => {
 		// @ts-expect-error, not typed
-		const editorView = view.editor.cm as EditorView;
+		const editorView = editor.cm as EditorView;
 
 		const plugin = editorView.plugin(examplePlugin);
 
 		if (plugin) {
 			plugin.addPointerToSelection(editorView);
+		} else {
+			new Notice(`The example extension isn't active in ${ctx.file?.name ?? 'this editor'}.`);
 		}
 	},
 });
@@ -32,20 +34,20 @@ this.addCommand({
 
 ## State field
 
-You can dispatch changes and [[State fields#Dispatching state effects|dispatch state effects]] directly on the editor view.
+You can dispatch changes and [[State fields#Dispatching state effects|dispatch state effects]] directly on the editor view. An editor extension doesn't know which file it's showing, so a command can pass that along in an effect:
 
 ```ts
+const setFileNameEffect = StateEffect.define<string>();
+
 this.addCommand({
 	id: 'example-editor-command',
 	name: 'Example editor command',
-	editorCallback: (editor, view) => {
+	editorCallback: (editor, ctx) => {
 		// @ts-expect-error, not typed
-		const editorView = view.editor.cm as EditorView;
+		const editorView = editor.cm as EditorView;
 
 		editorView.dispatch({
-			effects: [
-				// ...
-			],
+			effects: [setFileNameEffect.of(ctx.file?.basename ?? '')],
 		});
 	},
 });

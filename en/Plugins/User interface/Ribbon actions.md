@@ -3,12 +3,18 @@ The sidebar on the left side of the Obsidian interface is mainly known as the _r
 To add an action to the ribbon, use the [[addRibbonIcon|addRibbonIcon()]] method:
 
 ```ts
-import { Plugin } from 'obsidian';
+import { Keymap, Plugin } from 'obsidian';
 
 export default class ExamplePlugin extends Plugin {
   async onload() {
-    this.addRibbonIcon('dice', 'Print to console', () => {
-      console.log('Hello, you!');
+    this.addRibbonIcon('dice', 'Open a random note', (evt) => {
+      const notes = this.app.vault.getMarkdownFiles();
+      const note = notes[Math.floor(Math.random() * notes.length)];
+
+      if (note) {
+        // Ctrl-click (Cmd-click on macOS) opens the note in a new tab.
+        void this.app.workspace.getLeaf(Keymap.isModEvent(evt)).openFile(note);
+      }
     });
   }
 }

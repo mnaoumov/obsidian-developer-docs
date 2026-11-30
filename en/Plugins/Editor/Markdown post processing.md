@@ -1,6 +1,6 @@
 If you want to change how a Markdown document is rendered in Reading view, you can add your own _Markdown post processor_. As indicated by the name, the post processor runs _after_ the Markdown has been processed into HTML. It lets you add, remove, or replace [[HTML elements]] to the rendered document.
 
-The following example looks for any code block that contains a text between two colons, `:`, and replaces it with an appropriate emoji:
+The following example looks for any code block that contains a text between two colons, `:`, and replaces it with an appropriate emoji. The second argument, `context`, describes the note being rendered, so a note can opt out with `emoji: false` in its properties:
 
 ```ts
 import { Plugin } from 'obsidian';
@@ -14,6 +14,10 @@ const ALL_EMOJIS: Record<string, string> = {
 export default class ExamplePlugin extends Plugin {
   async onload() {
     this.registerMarkdownPostProcessor((element, context) => {
+      if (context.frontmatter?.emoji === false) {
+        return;
+      }
+
       const codeblocks = element.findAll('code');
 
       for (let codeblock of codeblocks) {
@@ -48,18 +52,21 @@ flowchart LR
     Start --> Stop
 ```
 
-If you want to add your own custom code blocks like the Mermaid one, you can use [[registerMarkdownCodeBlockProcessor|registerMarkdownCodeBlockProcessor()]]. The following example renders a code block with CSV data, as a table:
+If you want to add your own custom code blocks like the Mermaid one, you can use [[registerMarkdownCodeBlockProcessor|registerMarkdownCodeBlockProcessor()]]. The following example renders a code block with CSV data, as a table. Each cell is rendered as Markdown, so a cell can hold a link. `ctx.sourcePath` resolves those links from the note that holds the code block, and `ctx.addChild()` ties the rendered cells to the lifetime of the code block:
 
 ```ts
-import { Plugin } from 'obsidian';
+import { MarkdownRenderChild, MarkdownRenderer, Plugin } from 'obsidian';
 
 export default class ExamplePlugin extends Plugin {
   async onload() {
-    this.registerMarkdownCodeBlockProcessor('csv', (source, el, ctx) => {
+    this.registerMarkdownCodeBlockProcessor('csv', async (source, el, ctx) => {
       const rows = source.split('\n').filter((row) => row.length > 0);
 
       const table = el.createEl('table');
       const body = table.createEl('tbody');
+
+      const child = new MarkdownRenderChild(table);
+      ctx.addChild(child);
 
       for (const rowText of rows) {
         const cols = rowText.split(',');
@@ -67,7 +74,8 @@ export default class ExamplePlugin extends Plugin {
         const row = body.createEl('tr');
 
         for (const col of cols) {
-          row.createEl('td', { text: col });
+          const cell = row.createEl('td');
+          await MarkdownRenderer.render(this.app, col, cell, ctx.sourcePath, child);
         }
       }
     });

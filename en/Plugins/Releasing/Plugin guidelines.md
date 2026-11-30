@@ -109,7 +109,7 @@ export default class MyPlugin extends Plugin {
   }
 
   onCreate = (file: TAbstractFile) => {
-    // ...
+    new Notice(`Created ${file.path}`);
   };
 }
 ```

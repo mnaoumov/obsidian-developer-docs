@@ -113,14 +113,16 @@ To let the user interact with your plugin, add a _ribbon icon_ that greets the u
 4. In the `onload()` method, add the following code:
 
    ```ts
-   this.addRibbonIcon('dice', 'Greet', () => {
-     new Notice('Hello, world!');
+   this.addRibbonIcon('dice', 'Greet', (evt) => {
+     new Notice(evt.shiftKey ? 'HELLO, WORLD!' : 'Hello, world!');
    });
    ```
 
+   The callback receives the mouse event of the click, so it can tell whether the user held a key while selecting the icon.
+
 5. In the **Command palette**, select **Reload app without saving** to reload the plugin.
 
-You can now see a dice icon in the ribbon on the left side of the Obsidian window. Select it to display a message in the upper-right corner.
+You can now see a dice icon in the ribbon on the left side of the Obsidian window. Select it to display a message in the upper-right corner. Hold `Shift` while you select it, and the greeting is louder.
 
 Remember, you need to **reload your plugin after changing the source code**, either by disabling it then enabling it again in the community plugins panel, or using the command palette as detailed in part 5 of this step.  
 

@@ -7,8 +7,8 @@ import { Plugin } from 'obsidian';
 
 export default class ExamplePlugin extends Plugin {
   async onload() {
-    this.registerEvent(this.app.vault.on('create', () => {
-      console.log('a new file has entered the arena')
+    this.registerEvent(this.app.vault.on('create', (file) => {
+      console.log(`${file.path} has entered the arena`);
     }));
   }
 }

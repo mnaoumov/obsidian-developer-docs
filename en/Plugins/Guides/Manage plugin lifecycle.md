@@ -23,8 +23,9 @@ Here's a simple (but incorrect!) implementation:
 ```ts
 // Bad: the listener is never removed!
 class MyPlugin extends Plugin {
-	onResize() {
-		console.debug("Window resized!");
+	onResize(evt: UIEvent) {
+		const win = evt.target as Window;
+		console.debug(`Window resized to ${win.innerWidth}x${win.innerHeight}`);
 	}
 
 	onload() {
@@ -40,8 +41,9 @@ A more responsible solution would be to manually remove the listener during `onu
 ```ts
 // Better: but more tedious and error-prone.
 class MyPlugin extends Plugin {
-	onResize() {
-		console.debug("Window resized!");
+	onResize(evt: UIEvent) {
+		const win = evt.target as Window;
+		console.debug(`Window resized to ${win.innerWidth}x${win.innerHeight}`);
 	}
 
 	onload() {
@@ -65,8 +67,9 @@ The `Plugin` class (which extends `Component`), provides access to several helpe
 ```ts
 // Best: the listener is automatically cleaned up!
 class MyPlugin extends Plugin {
-	onResize() {
-		console.debug("Window resized!");
+	onResize(evt: UIEvent) {
+		const win = evt.target as Window;
+		console.debug(`Window resized to ${win.innerWidth}x${win.innerHeight}`);
 	}
 
 	onload() {
@@ -107,8 +110,9 @@ this.registerInterval(id);
 Registers a DOM event listener, automatically removed on unload.
 
 ```ts
-this.registerDomEvent(window, "resize", () => {
-	console.debug("Window resized!");
+this.registerDomEvent(window, "resize", (evt) => {
+	const win = evt.target as Window;
+	console.debug(`Window resized to ${win.innerWidth}x${win.innerHeight}`);
 });
 ```
 
@@ -138,8 +142,8 @@ class MyView extends ItemView {
 }
 
 class MyModal extends Modal {
-	onKeyDown() {
-		console.debug("Key pressed!");
+	onKeyDown(evt: KeyboardEvent) {
+		console.debug("Key pressed:", evt.key);
 	}
 
 	onOpen() {
@@ -159,8 +163,8 @@ Here's the corrected modal:
 
 ```ts
 class MyModal extends Modal {
-	onKeyDown() {
-		console.debug("Key pressed!");
+	onKeyDown(evt: KeyboardEvent) {
+		console.debug("Key pressed:", evt.key);
 	}
 	
 	onOpen() {
@@ -293,8 +297,9 @@ class MyWidget extends Component {
 		this.lib.initialize();
 
 		// Register an event listener
-		this.registerDomEvent(window, "resize", () => {
-			this.lib.resize(window.innerWidth, window.innerHeight);
+		this.registerDomEvent(window, "resize", (evt) => {
+			const win = evt.target as Window;
+			this.lib.resize(win.innerWidth, win.innerHeight);
 		});
 	}
 	

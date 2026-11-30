@@ -88,6 +88,8 @@ The menu where you changed the view layout can also contain additional configura
 
 In your IDE, you can view the definition of `ViewOption` to see the different controls available. Each control will create an entry in the view configuration menu, and user input will automatically be stored in the Bases configuration file.
 
+The `options` function receives the view's configuration, so an option can depend on how the view is set up. The separator below only matters when the view shows more than one property, so it's hidden otherwise.
+
 ```typescript
 export default class MyPlugin extends Plugin {
   async onload() {
@@ -98,7 +100,7 @@ export default class MyPlugin extends Plugin {
       factory: (controller, containerEl) => {
         return new MyBasesView(controller, containerEl)
       },
-      options: () => ([
+      options: (config) => ([
         {
           // The type of option. 'text' is a text input.
           type: 'text',
@@ -108,6 +110,8 @@ export default class MyPlugin extends Plugin {
           key: 'separator',
           // The default value for this option.
           default: ' - ',
+          // Hide the option while there is nothing to separate.
+          shouldHide: () => config.getOrder().length < 2,
         },
         // ...
     ]),

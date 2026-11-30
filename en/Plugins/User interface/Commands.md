@@ -60,14 +60,17 @@ this.addCommand({
 
 If your command needs access to the editor, you can also use the [[editorCallback|editorCallback()]], which provides the active editor and its view as arguments.
 
+The following command copies the selected text, followed by a link to the note it came from:
+
 ```ts
 this.addCommand({
-  id: 'example-command',
-  name: 'Example command',
-  editorCallback: (editor: Editor, ctx: MarkdownView | MarkdownFileInfo) => {
-    const sel = editor.getSelection()
+  id: 'copy-selection-with-link',
+  name: 'Copy selection with link',
+  editorCallback: async (editor: Editor, ctx: MarkdownView | MarkdownFileInfo) => {
+    const sel = editor.getSelection();
+    const link = ctx.file ? this.app.fileManager.generateMarkdownLink(ctx.file, '') : '';
 
-    console.log(`You have selected: ${sel}`);
+    await navigator.clipboard.writeText(`${sel}\n\n${link}`);
   },
 });
 ```
@@ -77,16 +80,19 @@ this.addCommand({
 
 If the editor callback can only run under certain conditions, consider using [[editorCheckCallback|editorCheckCallback()]] instead. For more information, refer to [[#Conditional commands]].
 
+The following command is only available when some text is selected in an editor that belongs to a note:
+
 ```ts
 this.addCommand({
-  id: 'example-command',
-  name: 'Example command',
+  id: 'extract-selection',
+  name: 'Extract selection to a new note',
   editorCheckCallback: (checking: boolean, editor: Editor, ctx: MarkdownView | MarkdownFileInfo) => {
-    const value = getRequiredValue();
+    const selection = editor.getSelection();
+    const file = ctx.file;
 
-    if (value) {
+    if (selection && file) {
       if (!checking) {
-        doCommand(value);
+        extractToNewNote(editor, selection, file);
       }
 
       return true

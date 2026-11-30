@@ -55,8 +55,12 @@ export default class ExamplePlugin extends Plugin {
       (leaf) => new ExampleView(leaf)
     );
 
-    this.addRibbonIcon('dice', 'Activate view', () => {
-      this.activateView();
+    this.addCommand({
+      id: 'open-example-view',
+      name: 'Open example view',
+      callback: () => {
+        void this.activateView();
+      },
     });
   }
 

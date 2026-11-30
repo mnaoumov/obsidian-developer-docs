@@ -37,7 +37,7 @@ Our modal in the previous example only displayed some information. Let's look at
 ![[modal-input.png]]
 
 ```ts
-import { App, Modal, Setting } from 'obsidian';
+import { App, Modal, Setting, TextComponent } from 'obsidian';
 
 export class ExampleModal extends Modal {
   constructor(app: App, onSubmit: (result: string) => void) {
@@ -45,27 +45,37 @@ export class ExampleModal extends Modal {
 	this.setTitle('What\'s your name?');
 
 	let name = '';
+	let nameInput: TextComponent | undefined;
     new Setting(this.contentEl)
       .setName('Name')
-      .addText((text) =>
+      .addText((text) => {
+        nameInput = text;
         text.onChange((value) => {
           name = value;
-        }));
+        });
+      });
 
     new Setting(this.contentEl)
       .addButton((btn) =>
         btn
           .setButtonText('Submit')
           .setCta()
-          .onClick(() => {
-            this.close();
+          .onClick((evt) => {
             onSubmit(name);
+
+            // Shift-click submits and keeps the modal open for the next name.
+            if (evt.shiftKey) {
+              name = '';
+              nameInput?.setValue('');
+            } else {
+              this.close();
+            }
           }));
   }
 }
 ```
 
-The result is passed into the `onSubmit` callback when the user clicks **Submit**:
+The result is passed into the `onSubmit` callback when the user clicks **Submit**. The button's click handler receives the mouse event, so a Shift-click can submit and keep the modal open:
 
 ```ts
 new ExampleModal(this.app, (result) => {
@@ -80,7 +90,7 @@ new ExampleModal(this.app, (result) => {
 ![[suggest-modal.gif]]
 
 ```ts
-import { App, Notice, SuggestModal } from 'obsidian';
+import { Keymap, SuggestModal } from 'obsidian';
 
 interface Book {
   title: string;
@@ -116,9 +126,10 @@ export class ExampleModal extends SuggestModal<Book> {
     el.createEl('small', { text: book.author });
   }
 
-  // Perform action on the selected suggestion.
+  // Perform action on the selected suggestion: open the book's note.
+  // Ctrl (Cmd on macOS) opens it in a new tab.
   onChooseSuggestion(book: Book, evt: MouseEvent | KeyboardEvent) {
-    new Notice(`Selected ${book.title}`);
+    void this.app.workspace.openLinkText(book.title, '', Keymap.isModEvent(evt));
   }
 }
 ```
@@ -130,7 +141,7 @@ In addition to `SuggestModal`, the Obsidian API provides an even more specialize
 ![[fuzzy-suggestion-modal.png]]
 
 ```ts
-import {FuzzySuggestModal, Notice} from "obsidian";
+import {FuzzySuggestModal, Keymap} from "obsidian";
 
 export class ExampleSuggestModal extends FuzzySuggestModal<Book> {
   getItems(): Book[] {
@@ -141,8 +152,9 @@ export class ExampleSuggestModal extends FuzzySuggestModal<Book> {
     return book.title;
   }
 
+  // Open the book's note. Ctrl (Cmd on macOS) opens it in a new tab.
   onChooseItem(book: Book, evt: MouseEvent | KeyboardEvent) {
-    new Notice(`Selected ${book.title}`);
+    void this.app.workspace.openLinkText(book.title, '', Keymap.isModEvent(evt));
   }
 }
 ```
@@ -156,7 +168,7 @@ The [[renderResults]] method is responsible for rendering the different strings 
 
 
 ```ts
-import {FuzzyMatch, FuzzySuggestModal, Notice, renderResults} from "obsidian";
+import {FuzzyMatch, FuzzySuggestModal, Keymap, renderResults} from "obsidian";
 
 export class ExampleSuggestModal extends FuzzySuggestModal<Book> {  
   
@@ -179,8 +191,9 @@ export class ExampleSuggestModal extends FuzzySuggestModal<Book> {
        renderResults(authorEl, match.item.author, match.match, offset);  
     }  
   
+    // Open the book's note. Ctrl (Cmd on macOS) opens it in a new tab.
     onChooseItem(book: Book, evt: MouseEvent | KeyboardEvent): void {  
-       new Notice(`Selected ${book.title}`);  
+       void this.app.workspace.openLinkText(book.title, '', Keymap.isModEvent(evt));
     }  
   
 }
