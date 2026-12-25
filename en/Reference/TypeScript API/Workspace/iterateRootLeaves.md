@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Iterate through all leaves in the main area of the workspace.
 
- 0.9.7
-
 **Signature:**
 
 ```typescript
@@ -23,7 +21,7 @@ iterateRootLeaves(callback: (leaf: WorkspaceLeaf) => any): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>callback</code> | <code>(leaf: </code>[`WorkspaceLeaf`](WorkspaceLeaf)<code>) =&gt; any</code> |  |
+|  <code>callback</code> | <code>(leaf: </code>[`WorkspaceLeaf`](WorkspaceLeaf)<code>) =&gt; any</code> | <p>Called for each leaf.</p><p> 0.9.7</p> |
 
 **Returns:**
 

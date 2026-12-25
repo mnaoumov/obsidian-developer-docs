@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## sortSearchResults() function
 
+Sort search results.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ export function sortSearchResults(results: SearchResultContainer[]): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>results</code> | [`SearchResultContainer`](SearchResultContainer)<code>[]</code> |  |
+|  <code>results</code> | [`SearchResultContainer`](SearchResultContainer)<code>[]</code> | The search results. |
 
 **Returns:**
 

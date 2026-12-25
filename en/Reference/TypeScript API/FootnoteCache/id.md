@@ -9,9 +9,19 @@ cssclasses: hide-title
 
 ## FootnoteCache.id property
 
+The footnote ID.
 
 **Signature:**
 
 ```typescript
 id: string;
 ```
+
+## Example
+
+
+```ts
+console.log(footnoteCache.id); // 1
+console.log(footnoteCache.id); // qux
+```
+

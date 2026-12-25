@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## ProgressBarComponent.getValue() method
 
+Get the current value of the progress bar (0-100).
 
 **Signature:**
 

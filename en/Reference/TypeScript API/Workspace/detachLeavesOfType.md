@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Remove all leaves of the given type.
 
- 0.9.7
-
 **Signature:**
 
 ```typescript
@@ -23,7 +21,7 @@ detachLeavesOfType(viewType: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>viewType</code> | <code>string</code> |  |
+|  <code>viewType</code> | <code>string</code> | <p>The view type.</p><p> 0.9.7</p> |
 
 **Returns:**
 

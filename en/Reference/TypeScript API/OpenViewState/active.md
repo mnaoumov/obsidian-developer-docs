@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## OpenViewState.active property
 
+Whether to make the leaf active. Omit to follow the user's preference.
 
 **Signature:**
 

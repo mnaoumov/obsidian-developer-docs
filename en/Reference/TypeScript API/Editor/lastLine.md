@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Editor.lastLine() method
 
+Get the index of the last line (0-indexed).
+
  0.11.11
 
 **Signature:**

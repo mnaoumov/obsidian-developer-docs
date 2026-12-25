@@ -9,6 +9,17 @@ cssclasses: hide-title
 
 ## FootnoteRefCache interface
 
+A footnote reference in the note.
+
+```markdown
+foo [^1]
+
+[^1]: bar
+
+baz [^qux]
+
+[^qux]: quux
+```
 
 **Signature:**
 
@@ -21,6 +32,6 @@ export interface FootnoteRefCache extends CacheItem
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`id`](FootnoteRefCache/id) |  | <code>string</code> |  |
+|  [`id`](FootnoteRefCache/id) |  | <code>string</code> | The footnote ID. |
 |  [`position`](CacheItem/position) |  | [`Pos`](Pos) | <p>Position of this item in the note.</p><p>(Inherited from [CacheItem](CacheItem)<!-- -->)</p> |
 

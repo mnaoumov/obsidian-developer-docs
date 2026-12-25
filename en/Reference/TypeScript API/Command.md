@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Command interface
 
+A command that can be executed from the command palette or toolbar buttons.
 
 **Signature:**
 
@@ -21,13 +22,13 @@ export interface Command
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
 |  [`callback?`](Command/callback) |  | <code>() =&gt; any</code> | _(Optional)_ Simple callback, triggered globally. |
-|  [`checkCallback?`](Command/checkCallback) |  | <code>(checking: boolean) =&gt; boolean &#124; void</code> | _(Optional)_ Complex callback, overrides the simple callback. Used to 'check' whether your command can be performed in the current circumstances. For example, if your command requires the active focused pane to be a MarkdownView, then you should only return true if the condition is satisfied. Returning false or undefined causes the command to be hidden from the command palette. |
+|  [`checkCallback?`](Command/checkCallback) |  | <code>(checking: boolean) =&gt; boolean &#124; void</code> | _(Optional)_ Complex callback, overrides the simple callback. Used to 'check' whether your command can be performed in the current circumstances. For example, if your command requires the active focused pane to be a MarkdownView, then you should only return <code>true</code> if the condition is satisfied. Returning <code>false</code> or <code>undefined</code> causes the command to be hidden from the command palette. |
 |  [`editorCallback?`](Command/editorCallback) |  | <code>(editor: </code>[`Editor`](Editor)<code>, ctx: </code>[`MarkdownView`](MarkdownView)<code> &#124; </code>[`MarkdownFileInfo`](MarkdownFileInfo)<code>) =&gt; any</code> | _(Optional)_ A command callback that is only triggered when the user is in an editor. Overrides <code>callback</code> and <code>checkCallback</code> |
 |  [`editorCheckCallback?`](Command/editorCheckCallback) |  | <code>(checking: boolean, editor: </code>[`Editor`](Editor)<code>, ctx: </code>[`MarkdownView`](MarkdownView)<code> &#124; </code>[`MarkdownFileInfo`](MarkdownFileInfo)<code>) =&gt; boolean &#124; void</code> | _(Optional)_ A command callback that is only triggered when the user is in an editor. Overrides <code>editorCallback</code>, <code>callback</code> and <code>checkCallback</code> |
 |  [`hotkeys?`](Command/hotkeys) |  | [`Hotkey`](Hotkey)<code>[]</code> | _(Optional)_ Sets the default hotkey. It is recommended for plugins to avoid setting default hotkeys if possible, to avoid conflicting hotkeys with one that's set by the user, even though customized hotkeys have higher priority. |
 |  [`icon?`](Command/icon) |  | [`IconName`](IconName) | _(Optional)_ Icon ID to be used in the toolbar. See [https://docs.obsidian.md/Plugins/User+interface/Icons](https://docs.obsidian.md/Plugins/User+interface/Icons) for available icons and how to add your own. |
 |  [`id`](Command/id) |  | <code>string</code> | Globally unique ID to identify this command. |
-|  [`mobileOnly?`](Command/mobileOnly) |  | <code>boolean</code> | _(Optional)_ |
+|  [`mobileOnly?`](Command/mobileOnly) |  | <code>boolean</code> | _(Optional)_ Whether the command is only available on mobile. |
 |  [`name`](Command/name) |  | <code>string</code> | Human friendly name for searching. |
 |  [`repeatable?`](Command/repeatable) |  | <code>boolean</code> | _(Optional)_ Whether holding the hotkey should repeatedly trigger this command. |
 

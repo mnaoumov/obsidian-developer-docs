@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## RGB.r property
 
-Red integer value between 0 and 255
+Red integer value between 0 and 255.
 
 **Signature:**
 

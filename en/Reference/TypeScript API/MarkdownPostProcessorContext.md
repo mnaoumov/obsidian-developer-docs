@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownPostProcessorContext interface
 
+The context of the Markdown post processor.
 
 **Signature:**
 
@@ -20,8 +21,8 @@ export interface MarkdownPostProcessorContext
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`docId`](MarkdownPostProcessorContext/docId) |  | <code>string</code> |  |
-|  [`frontmatter`](MarkdownPostProcessorContext/frontmatter) |  | <code>any &#124; null &#124; undefined</code> |  |
+|  [`docId`](MarkdownPostProcessorContext/docId) |  | <code>string</code> | A random ID given to a specific rendering of this entire document, to uniquely identify it within the current running app instance. |
+|  [`frontmatter`](MarkdownPostProcessorContext/frontmatter) |  | <code>any &#124; null &#124; undefined</code> | The frontmatter of the document. |
 |  [`sourcePath`](MarkdownPostProcessorContext/sourcePath) |  | <code>string</code> | The path to the associated file. Any links are assumed to be relative to the <code>sourcePath</code>. |
 
 ## Methods
@@ -29,5 +30,5 @@ export interface MarkdownPostProcessorContext
 |  Method | Description |
 |  --- | --- |
 |  [`addChild(child)`](MarkdownPostProcessorContext/addChild) | <p>Adds a child component that will have its lifecycle managed by the renderer.</p><p>Use this to add a dependent child to the renderer such that if the containerEl of the child is ever removed, the component's unload will be called.</p> |
-|  [`getSectionInfo(el)`](MarkdownPostProcessorContext/getSectionInfo) | Gets the section information of this element at this point in time. Only call this function right before you need this information to get the most up-to-date version. This function may also return null in many circumstances; if you use it, you must be prepared to deal with nulls. |
+|  [`getSectionInfo(el)`](MarkdownPostProcessorContext/getSectionInfo) | Gets the section information of this element at this point in time. Only call this function right before you need this information to get the most up-to-date version. This function may also return <code>null</code> in many circumstances; if you use it, you must be prepared to deal with <code>null</code>s. |
 

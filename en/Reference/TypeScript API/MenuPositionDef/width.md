@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MenuPositionDef.width property
 
+The width of the element the menu is shown next to, starting at `x`<!-- -->.
 
 **Signature:**
 

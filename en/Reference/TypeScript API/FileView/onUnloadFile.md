@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## FileView.onUnloadFile() method
 
+Called when the file is unloaded.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ onUnloadFile(file: TFile): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TFile`](TFile) |  |
+|  <code>file</code> | [`TFile`](TFile) | The file. |
 
 **Returns:**
 

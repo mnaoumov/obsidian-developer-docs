@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## TFolder class
 
+A folder.
+
  0.9.7
 
 **Signature:**
@@ -22,15 +24,15 @@ export class TFolder extends TAbstractFile
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`children`](TFolder/children) |  | [`TAbstractFile`](TAbstractFile)<code>[]</code> |  0.9.7 |
-|  [`name`](TAbstractFile/name) |  | <code>string</code> | <p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
-|  [`parent`](TAbstractFile/parent) |  | [`TFolder`](TFolder)<code> &#124; null</code> | <p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
-|  [`path`](TAbstractFile/path) |  | <code>string</code> | <p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
-|  [`vault`](TAbstractFile/vault) |  | [`Vault`](Vault) | <p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
+|  [`children`](TFolder/children) |  | [`TAbstractFile`](TAbstractFile)<code>[]</code> | <p>The files and folders directly inside this folder.</p><p> 0.9.7</p> |
+|  [`name`](TAbstractFile/name) |  | <code>string</code> | <p>The name of the file.</p><p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
+|  [`parent`](TAbstractFile/parent) |  | [`TFolder`](TFolder)<code> &#124; null</code> | <p>The parent folder of the file.</p><p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
+|  [`path`](TAbstractFile/path) |  | <code>string</code> | <p>The path of the file.</p><p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
+|  [`vault`](TAbstractFile/vault) |  | [`Vault`](Vault) | <p>The vault.</p><p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`isRoot()`](TFolder/isRoot) |  |  0.9.7 |
+|  [`isRoot()`](TFolder/isRoot) |  | <p>Check if the folder is the root folder.</p><p> 0.9.7</p> |
 

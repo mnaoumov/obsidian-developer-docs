@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## View.setState() method
 
- 0.9.7
+Set the state of the view.
 
 **Signature:**
 
@@ -21,10 +21,24 @@ setState(state: unknown, result: ViewStateResult): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>state</code> | <code>unknown</code> |  |
-|  <code>result</code> | [`ViewStateResult`](ViewStateResult) |  |
+|  <code>state</code> | <code>unknown</code> | The state. |
+|  <code>result</code> | [`ViewStateResult`](ViewStateResult) | Set <code>result.history</code> to <code>true</code> to record the state change in the navigation history. |
 
 **Returns:**
 
 `Promise<void>`
+
+## Example
+
+
+```ts
+class MyView extends ItemView {
+    public override async setState(state: any, result: ViewStateResult): Promise<void> {
+        this.foo = state.foo;
+        result.history = true;
+        await super.setState(state, result);
+    }
+}
+```
+ 0.9.7
 

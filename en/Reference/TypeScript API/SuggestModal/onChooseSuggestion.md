@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## SuggestModal.onChooseSuggestion() method
 
- 1.5.7
+Called when the user chooses a suggestion.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ abstract onChooseSuggestion(item: T, evt: MouseEvent | KeyboardEvent): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>item</code> | <code>T</code> |  |
-|  <code>evt</code> | <code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code> |  |
+|  <code>item</code> | <code>T</code> | The chosen suggestion. |
+|  <code>evt</code> | <code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code> | <p>The event that triggered the choice.</p><p> 1.5.7</p> |
 
 **Returns:**
 

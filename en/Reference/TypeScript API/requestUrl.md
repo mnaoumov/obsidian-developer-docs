@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## requestUrl() function
 
-Similar to `fetch()`<!-- -->, request a URL using HTTP/HTTPS, without any CORS restrictions.
+Similar to , request a URL using HTTP/HTTPS, without any CORS restrictions.
 
 **Signature:**
 
@@ -21,9 +21,21 @@ export function requestUrl(request: RequestUrlParam | string): RequestUrlRespons
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>request</code> | [`RequestUrlParam`](RequestUrlParam)<code> &#124; string</code> |  |
+|  <code>request</code> | [`RequestUrlParam`](RequestUrlParam)<code> &#124; string</code> | The request parameters, or the URL to request. |
 
 **Returns:**
 
 [`RequestUrlResponsePromise`](RequestUrlResponsePromise)
+
+## Example
+
+
+```ts
+const response = requestUrl({ url: 'https://google.com' });
+console.log(await response);
+console.log(await response.arrayBuffer);
+console.log(await response.json);
+console.log(await response.text);
+console.log(await requestUrl('https://google.com'));
+```
 

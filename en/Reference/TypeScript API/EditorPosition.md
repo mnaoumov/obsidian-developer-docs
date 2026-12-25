@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## EditorPosition interface
 
+Represents a position in the editor.
+
  0.12.11
 
 **Signature:**
@@ -21,6 +23,6 @@ export interface EditorPosition
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`ch`](EditorPosition/ch) |  | <code>number</code> |  |
-|  [`line`](EditorPosition/line) |  | <code>number</code> |  |
+|  [`ch`](EditorPosition/ch) |  | <code>number</code> | Index of the character on the line (0-based). |
+|  [`line`](EditorPosition/line) |  | <code>number</code> | The line number (0-based). |
 

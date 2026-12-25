@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## FootnoteSubpathResult.type property
 
+The type of the subpath result.
 
 **Signature:**
 

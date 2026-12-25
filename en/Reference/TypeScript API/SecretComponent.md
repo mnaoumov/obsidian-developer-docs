@@ -28,14 +28,14 @@ export class SecretComponent extends BaseComponent
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p>Whether the component is disabled.</p><p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
 |  [`onChange(cb)`](SecretComponent/onChange) |  |  1.11.4 |
-|  [`setDisabled(disabled)`](BaseComponent/setDisabled) |  | <p> 1.2.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`setDisabled(disabled)`](BaseComponent/setDisabled) |  | <p>Set whether the component is disabled.</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 |  [`setValue(value)`](SecretComponent/setValue) |  |  1.11.4 |
-|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining</p><p> 0.9.7</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining.</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 

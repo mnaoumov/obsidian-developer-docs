@@ -9,6 +9,13 @@ cssclasses: hide-title
 
 ## CachedMetadata.links property
 
+The links in the note.
+
+```markdown
+[[wikilink]]
+[[wikilink|alias]]
+[alias](markdown-l)
+```
 
 **Signature:**
 

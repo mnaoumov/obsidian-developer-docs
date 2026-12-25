@@ -21,5 +21,5 @@ constructor(inputEl: T);
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>inputEl</code> | <code>T</code> |  |
+|  <code>inputEl</code> | <code>T</code> | The input element. |
 

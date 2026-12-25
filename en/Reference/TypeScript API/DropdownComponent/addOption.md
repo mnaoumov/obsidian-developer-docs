@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## DropdownComponent.addOption() method
 
- 0.9.7
+Add an option to the dropdown.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ addOption(value: string, display: string): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>value</code> | <code>string</code> |  |
-|  <code>display</code> | <code>string</code> |  |
+|  <code>value</code> | <code>string</code> | The option value. |
+|  <code>display</code> | <code>string</code> | <p>The display text.</p><p> 0.9.7</p> |
 
 **Returns:**
 

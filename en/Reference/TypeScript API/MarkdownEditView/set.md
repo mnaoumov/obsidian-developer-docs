@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownEditView.set() method
 
+Set the Markdown content.
 
 **Signature:**
 
@@ -20,8 +21,8 @@ set(data: string, clear: boolean): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>data</code> | <code>string</code> |  |
-|  <code>clear</code> | <code>boolean</code> |  |
+|  <code>data</code> | <code>string</code> | The content. |
+|  <code>clear</code> | <code>boolean</code> | Whether to clear first. |
 
 **Returns:**
 

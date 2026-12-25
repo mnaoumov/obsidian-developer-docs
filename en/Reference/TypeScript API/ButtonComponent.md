@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## ButtonComponent class
 
+A button component.
+
  0.9.7
 
 **Signature:**
@@ -28,21 +30,23 @@ export class ButtonComponent extends BaseComponent
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`buttonEl`](ButtonComponent/buttonEl) |  | <code>HTMLButtonElement</code> |  0.9.7 |
-|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`buttonEl`](ButtonComponent/buttonEl) |  | <code>HTMLButtonElement</code> | <p>The <code>&lt;button&gt;</code> element.</p><p> 0.9.7</p> |
+|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p>Whether the component is disabled.</p><p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`onClick(callback)`](ButtonComponent/onClick) |  |  0.12.16 |
-|  [`removeCta()`](ButtonComponent/removeCta) |  |  0.9.20 |
-|  [`setButtonText(name)`](ButtonComponent/setButtonText) |  |  0.9.7 |
-|  [`setClass(cls)`](ButtonComponent/setClass) |  |  0.9.7 |
-|  [`setCta()`](ButtonComponent/setCta) |  |  0.9.7 |
-|  [`setDisabled(disabled)`](ButtonComponent/setDisabled) |  |  1.2.3 |
-|  [`setIcon(icon)`](ButtonComponent/setIcon) |  |  1.1.0 |
-|  [`setTooltip(tooltip, options)`](ButtonComponent/setTooltip) |  |  1.1.0 |
-|  [`setWarning()`](ButtonComponent/setWarning) |  |  0.11.0 |
-|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining</p><p> 0.9.7</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`onClick(callback)`](ButtonComponent/onClick) |  | Sets the callback to be called when the button is clicked. |
+|  [`removeCta()`](ButtonComponent/removeCta) |  | <p>Removes the call to action style from the button.</p><p> 0.9.20</p> |
+|  [`removeDestructive()`](ButtonComponent/removeDestructive) |  |  1.13.0 |
+|  [`setButtonText(name)`](ButtonComponent/setButtonText) |  | Sets the text of the button. |
+|  [`setClass(cls)`](ButtonComponent/setClass) |  | Adds a CSS class to the button. |
+|  [`setCta()`](ButtonComponent/setCta) |  | <p>Styles the button as a call to action (CTA), to make it stand out from other buttons nearby. Use it sparingly.</p><p> 0.9.7</p> |
+|  [`setDestructive()`](ButtonComponent/setDestructive) |  | <p>Style the button as destructive (e.g. for actions that delete data or are otherwise hard to undo). Compose with  for a destructive primary action.</p><p> 1.13.0</p> |
+|  [`setDisabled(disabled)`](ButtonComponent/setDisabled) |  | Set whether the button is disabled. |
+|  [`setIcon(icon)`](ButtonComponent/setIcon) |  | Sets the icon of the button. |
+|  [`setTooltip(tooltip, options)`](ButtonComponent/setTooltip) |  | Sets the tooltip of the button. |
+|  [`setWarning()`](ButtonComponent/setWarning) |  | Styles the button as a warning, usually for destructive actions such as deleting the user's data. |
+|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining.</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.getCursor() method
 
- 0.11.11
+Get the cursor position.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ abstract getCursor(side?: 'from' | 'to' | 'head' | 'anchor'): EditorPosition;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>side</code> | <code>'from' &#124; 'to' &#124; 'head' &#124; 'anchor'</code> | _(Optional)_ |
+|  <code>side</code> | <code>'from' &#124; 'to' &#124; 'head' &#124; 'anchor'</code> | <p>_(Optional)_ Which end of the main selection to get. Defaults to <code>'head'</code>.</p><p> 0.11.11</p> |
 
 **Returns:**
 

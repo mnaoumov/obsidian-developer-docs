@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## sanitizeHTMLToDom() function
 
+Sanitize HTML to a DOM fragment.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ export function sanitizeHTMLToDom(html: string): DocumentFragment;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>html</code> | <code>string</code> |  |
+|  <code>html</code> | <code>string</code> | The HTML. |
 
 **Returns:**
 

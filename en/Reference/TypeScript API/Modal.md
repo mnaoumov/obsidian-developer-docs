@@ -9,13 +9,14 @@ cssclasses: hide-title
 
 ## Modal class
 
+Modal dialog component.
 
 **Signature:**
 
 ```typescript
-export class Modal implements CloseableComponent 
+export class Modal implements HistoryHandler 
 ```
-**Implements:** [`CloseableComponent`](CloseableComponent)
+**Implements:** [`HistoryHandler`](HistoryHandler)
 
 ## Constructors
 
@@ -27,23 +28,24 @@ export class Modal implements CloseableComponent
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`app`](Modal/app) |  | [`App`](App) |  |
-|  [`containerEl`](Modal/containerEl) |  | <code>HTMLElement</code> |  |
-|  [`contentEl`](Modal/contentEl) |  | <code>HTMLElement</code> |  |
-|  [`modalEl`](Modal/modalEl) |  | <code>HTMLElement</code> |  |
-|  [`scope`](Modal/scope) |  | [`Scope`](Scope) |  |
-|  [`shouldRestoreSelection`](Modal/shouldRestoreSelection) |  | <code>boolean</code> |  0.9.16 |
-|  [`titleEl`](Modal/titleEl) |  | <code>HTMLElement</code> |  |
+|  [`app`](Modal/app) |  | [`App`](App) | The app instance. |
+|  [`containerEl`](Modal/containerEl) |  | <code>HTMLElement</code> | The outermost element of the modal. Contains the modal (<code>.modal</code>) and the modal background element (<code>.modal-bg</code>). |
+|  [`contentEl`](Modal/contentEl) |  | <code>HTMLElement</code> | The content element. |
+|  [`modalEl`](Modal/modalEl) |  | <code>HTMLElement</code> | The outermost element of the popup itself. |
+|  [`scope`](Modal/scope) |  | [`Scope`](Scope) | The keymap scope that is active while the modal is open. |
+|  [`shouldRestoreSelection`](Modal/shouldRestoreSelection) |  | <code>boolean</code> | <p>Whether to save the text selection when the modal is opened, and restore it when the modal is closed.</p><p> 0.9.16</p> |
+|  [`titleEl`](Modal/titleEl) |  | <code>HTMLElement</code> | The title element. |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`close()`](Modal/close) |  | Hide the modal. |
-|  [`onClose()`](Modal/onClose) |  |  |
-|  [`onOpen()`](Modal/onOpen) |  |  |
-|  [`open()`](Modal/open) |  | Show the modal on the active window. On mobile, the modal will animate on screen. |
+|  [`close()`](Modal/close) |  | Close the modal. |
+|  [`onClose()`](Modal/onClose) |  | Called when the modal is closed. |
+|  [`onHistoryBack()`](Modal/onHistoryBack) |  |  |
+|  [`onOpen()`](Modal/onOpen) |  | Called when the modal is opened. |
+|  [`open()`](Modal/open) |  | Show the modal on the active window. On phones, the modal will animate on screen. |
 |  [`setCloseCallback(callback)`](Modal/setCloseCallback) |  |  1.10.0 |
-|  [`setContent(content)`](Modal/setContent) |  |  |
-|  [`setTitle(title)`](Modal/setTitle) |  |  |
+|  [`setContent(content)`](Modal/setContent) |  | Set the content of the modal. |
+|  [`setTitle(title)`](Modal/setTitle) |  | Set the title of the modal. |
 

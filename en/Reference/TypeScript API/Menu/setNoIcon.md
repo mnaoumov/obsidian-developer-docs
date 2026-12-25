@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Menu.setNoIcon() method
 
+Remove the space reserved for icons from the menu.
 
 **Signature:**
 

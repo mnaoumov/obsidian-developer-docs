@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Component.load() method
 
-Load this component and its children
+Load this component and its children.
 
  0.9.7
 

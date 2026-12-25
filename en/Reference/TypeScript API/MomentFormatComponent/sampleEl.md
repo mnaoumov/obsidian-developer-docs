@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## MomentFormatComponent.sampleEl property
 
+The element that shows a sample of the current date in the selected format.
+
  0.9.7
 
 **Signature:**

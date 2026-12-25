@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## PopoverSuggest.selectSuggestion() method
 
+Select the suggestion.
 
 **Signature:**
 
@@ -20,8 +21,8 @@ abstract selectSuggestion(value: T, evt: MouseEvent | KeyboardEvent): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>value</code> | <code>T</code> |  |
-|  <code>evt</code> | <code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code> |  |
+|  <code>value</code> | <code>T</code> | The suggestion. |
+|  <code>evt</code> | <code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code> | The event that triggered the selection.  |
 
 **Returns:**
 

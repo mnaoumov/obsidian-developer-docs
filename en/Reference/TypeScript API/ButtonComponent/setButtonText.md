@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## ButtonComponent.setButtonText() method
 
- 0.9.7
+Sets the text of the button.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setButtonText(name: string): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>name</code> | <code>string</code> |  |
+|  <code>name</code> | <code>string</code> | <p>The text.</p><p> 0.9.7</p> |
 
 **Returns:**
 

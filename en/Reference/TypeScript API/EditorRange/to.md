@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorRange.to property
 
+The end position.
 
 **Signature:**
 

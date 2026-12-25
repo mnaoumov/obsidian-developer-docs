@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Setting.setClass() method
 
- 0.9.7
+Add one or more CSS classes to the setting element.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setClass(cls: string): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cls</code> | <code>string</code> |  |
+|  <code>cls</code> | <code>string</code> | <p>The classes, separated by spaces.</p><p> 0.9.7</p> |
 
 **Returns:**
 

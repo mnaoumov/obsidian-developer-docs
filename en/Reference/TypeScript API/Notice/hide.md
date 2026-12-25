@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Notice.hide() method
 
+Hide the notice.
+
  0.9.7
 
 **Signature:**

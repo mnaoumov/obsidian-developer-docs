@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## EditorTransaction.selections property
 
-Multiple selections, overrides `selection`<!-- -->.
+List of selections for multiple cursors.
 
 **Signature:**
 

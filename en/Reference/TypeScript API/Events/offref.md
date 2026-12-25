@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Events.offref() method
 
- 0.9.7
+Remove an event listener by reference.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ offref(ref: EventRef): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>ref</code> | [`EventRef`](EventRef) |  |
+|  <code>ref</code> | [`EventRef`](EventRef) | <p>The event reference.</p><p> 0.9.7</p> |
 
 **Returns:**
 

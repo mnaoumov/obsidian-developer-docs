@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## MenuItem.setIsLabel() method
 
- 0.15.0
+Set the menu item to be a label.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setIsLabel(isLabel: boolean): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>isLabel</code> | <code>boolean</code> |  |
+|  <code>isLabel</code> | <code>boolean</code> | <p>Whether the item is a label.</p><p> 0.15.0</p> |
 
 **Returns:**
 

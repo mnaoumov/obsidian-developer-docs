@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## renderResults() function
 
+Render text with the matches of a search result highlighted.
 
 **Signature:**
 
@@ -20,12 +21,22 @@ export function renderResults(el: HTMLElement, text: string, result: SearchResul
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>el</code> | <code>HTMLElement</code> |  |
-|  <code>text</code> | <code>string</code> |  |
-|  <code>result</code> | [`SearchResult`](SearchResult) |  |
-|  <code>offset</code> | <code>number</code> | _(Optional)_ |
+|  <code>el</code> | <code>HTMLElement</code> | The element to append the rendered text to. |
+|  <code>text</code> | <code>string</code> | The text that was searched. |
+|  <code>result</code> | [`SearchResult`](SearchResult) | The search result. |
+|  <code>offset</code> | <code>number</code> | _(Optional)_ An offset to add to each match position before highlighting. |
 
 **Returns:**
 
 `void`
+
+## Example
+
+
+```ts
+renderResults(document.body, 'Hello, world', {
+    score: 0.5,
+    matches: [[0, 5]],
+}); // <span class="suggestion-highlight">Hello</span>, world
+```
 

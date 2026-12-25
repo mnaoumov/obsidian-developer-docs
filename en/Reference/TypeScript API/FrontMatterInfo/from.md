@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## FrontMatterInfo.from property
 
-Start of the frontmatter contents (excluding the \-\-\-)
+Start offset of the frontmatter contents (excluding the \-\-\-).
 
 **Signature:**
 

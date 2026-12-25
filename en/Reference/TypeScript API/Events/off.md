@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Events.off() method
 
- 0.9.7
+Remove an event listener.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ off(name: string, callback: (...data: unknown[]) => unknown): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>name</code> | <code>string</code> |  |
-|  <code>callback</code> | <code>(...data: unknown[]) =&gt; unknown</code> |  |
+|  <code>name</code> | <code>string</code> | The event name. |
+|  <code>callback</code> | <code>(...data: unknown[]) =&gt; unknown</code> | <p>The listener.</p><p> 0.9.7</p> |
 
 **Returns:**
 

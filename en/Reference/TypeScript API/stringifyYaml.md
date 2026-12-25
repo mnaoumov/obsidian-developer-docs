@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## stringifyYaml() function
 
+Converts an object to a YAML string.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ export function stringifyYaml(obj: any): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>obj</code> | <code>any</code> |  |
+|  <code>obj</code> | <code>any</code> | The object. |
 
 **Returns:**
 

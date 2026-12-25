@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## moment variable
 
+The `Moment.js` library.
 
 **Signature:**
 

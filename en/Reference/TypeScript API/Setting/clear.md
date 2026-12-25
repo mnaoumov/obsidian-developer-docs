@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Setting.clear() method
 
+Remove all controls from the setting.
+
  0.13.8
 
 **Signature:**

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Plugin.onload() method
 
+Called when the plugin is loaded.
+
  0.9.7
 
 **Signature:**

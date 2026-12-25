@@ -21,14 +21,14 @@ getAvailablePathForAttachment(filename: string, sourcePath?: string): Promise<st
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>filename</code> | <code>string</code> | Name of the attachment being saved |
+|  <code>filename</code> | <code>string</code> | Name of the attachment being saved. |
 |  <code>sourcePath</code> | <code>string</code> | _(Optional)_ The path to the note associated with this attachment, defaults to the workspace's active file. |
 
 **Returns:**
 
 `Promise<string>`
 
-Full path for where the attachment should be saved, according to the user's settings
+The full path, according to the user's attachment settings.
 
  1.5.7
 

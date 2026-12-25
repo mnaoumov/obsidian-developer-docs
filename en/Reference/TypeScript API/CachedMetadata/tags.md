@@ -9,6 +9,17 @@ cssclasses: hide-title
 
 ## CachedMetadata.tags property
 
+The tags in the note.
+
+```markdown
+---
+tags:
+  - foo
+  - bar
+---
+
+#baz
+```
 
 **Signature:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## getBlobArrayBuffer() function
 
+Converts a Blob to an ArrayBuffer.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ export function getBlobArrayBuffer(blob: Blob): Promise<ArrayBuffer>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>blob</code> | <code>Blob</code> |  |
+|  <code>blob</code> | <code>Blob</code> | The blob. |
 
 **Returns:**
 

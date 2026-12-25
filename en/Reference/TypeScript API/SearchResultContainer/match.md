@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## SearchResultContainer.match property
 
+The search result.
 
 **Signature:**
 

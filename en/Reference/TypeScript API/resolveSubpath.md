@@ -21,10 +21,12 @@ export function resolveSubpath(cache: CachedMetadata, subpath: string): HeadingS
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cache</code> | [`CachedMetadata`](CachedMetadata) |  |
-|  <code>subpath</code> | <code>string</code> |  |
+|  <code>cache</code> | [`CachedMetadata`](CachedMetadata) | The cached metadata of the note. |
+|  <code>subpath</code> | <code>string</code> | The subpath, starting with <code>#</code>. |
 
 **Returns:**
 
 [`HeadingSubpathResult`](HeadingSubpathResult)` | `[`BlockSubpathResult`](BlockSubpathResult)` | `[`FootnoteSubpathResult`](FootnoteSubpathResult)` | null`
+
+The result, or `null` if the subpath is not found.
 

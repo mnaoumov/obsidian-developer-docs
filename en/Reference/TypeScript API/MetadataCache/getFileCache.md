@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## MetadataCache.getFileCache() method
 
- 0.9.21
+Get the cached metadata for a file.
 
 **Signature:**
 
@@ -21,9 +21,13 @@ getFileCache(file: TFile): CachedMetadata | null;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TFile`](TFile) |  |
+|  <code>file</code> | [`TFile`](TFile) | The file. |
 
 **Returns:**
 
 [`CachedMetadata`](CachedMetadata)` | null`
+
+The cached metadata, or `null` if it is not cached.
+
+ 0.9.21
 

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## KeymapInfo.modifiers property
 
+The modifier keys of the key combination, separated by commas, such as `'Mod,Shift'`<!-- -->.
+
  0.10.4
 
 **Signature:**

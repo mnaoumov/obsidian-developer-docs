@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## TFile.extension property
 
+The extension, without the leading dot.
+
  0.9.7
 
 **Signature:**

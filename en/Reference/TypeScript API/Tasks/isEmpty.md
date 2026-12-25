@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Tasks.isEmpty() method
 
+Check if there are no tasks.
+
  0.10.2
 
 **Signature:**

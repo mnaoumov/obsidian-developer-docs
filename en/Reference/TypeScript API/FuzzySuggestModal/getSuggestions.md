@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## FuzzySuggestModal.getSuggestions() method
 
- 0.9.20
+Get the suggestions by fuzzy matching the query against the text of each item from [FuzzySuggestModal.getItems()](FuzzySuggestModal/getItems)<!-- -->.
 
 **Signature:**
 
@@ -21,9 +21,23 @@ getSuggestions(query: string): FuzzyMatch<T>[];
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>query</code> | <code>string</code> |  |
+|  <code>query</code> | <code>string</code> | The query. |
 
 **Returns:**
 
 [`FuzzyMatch`](FuzzyMatch)`<T>[]`
+
+The matching items, sorted by score.
+
+## Example
+
+
+```ts
+class MyFuzzySuggestModal extends FuzzySuggestModal<string> {
+    public override getSuggestions(query: string): FuzzyMatch<string>[] {
+        return [{ item: 'foo' + query, match: { score: 1, matches: [[0, 3]] } }];
+    }
+}
+```
+ 0.9.20
 

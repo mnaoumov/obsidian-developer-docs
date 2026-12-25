@@ -21,8 +21,8 @@ rename(file: TAbstractFile, newPath: string): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TAbstractFile`](TAbstractFile) | the file to rename/move |
-|  <code>newPath</code> | <code>string</code> | <p>vault absolute path to move file to.</p><p> 0.9.11</p> |
+|  <code>file</code> | [`TAbstractFile`](TAbstractFile) | The file or folder. |
+|  <code>newPath</code> | <code>string</code> | <p>The new vault absolute path.</p><p> 0.9.11</p> |
 
 **Returns:**
 

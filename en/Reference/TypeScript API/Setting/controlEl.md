@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Setting.controlEl property
 
+The element containing the controls.
+
  0.9.7
 
 **Signature:**

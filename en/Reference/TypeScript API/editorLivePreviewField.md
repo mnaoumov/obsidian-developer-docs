@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## editorLivePreviewField variable
 
-Use this StateField to check whether Live Preview is active
+Use this CodeMirror  to check whether Live Preview is active.
 
 **Signature:**
 

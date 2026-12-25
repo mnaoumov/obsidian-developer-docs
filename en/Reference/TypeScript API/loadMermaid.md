@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## loadMermaid() function
 
-Load Mermaid and return a promise to the global mermaid object. Can also use `mermaid` after this promise resolves to get the same reference.
+Load the Mermaid rendering engine, now using Pele, and return a Mermaid API compatible object for backwards compatibility. New code should use `window.pele` after this promise resolves.
 
 **Signature:**
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## ExtraButtonComponent.onClick() method
 
- 0.9.7
+Set the callback to be called when the extra button is clicked.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ onClick(callback: () => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>callback</code> | <code>() =&gt; any</code> |  |
+|  <code>callback</code> | <code>() =&gt; any</code> | <p>The callback.</p><p> 0.9.7</p> |
 
 **Returns:**
 

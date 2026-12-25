@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## FileSystemAdapter.getFullPath() method
 
+Gets the absolute path of a file on disk.
 
 **Signature:**
 
@@ -20,9 +21,16 @@ getFullPath(normalizedPath: string): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>normalizedPath</code> | <code>string</code> |  |
+|  <code>normalizedPath</code> | <code>string</code> | The path of the file in the vault. |
 
 **Returns:**
 
 `string`
+
+## Example
+
+
+```ts
+console.log(adapter.getFullPath('foo/bar.md')); // C:\Users\John\Documents\ObsidianVault\foo\bar.md
+```
 

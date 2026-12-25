@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceMobileDrawer.expand() method
 
+Expand the mobile drawer.
 
 **Signature:**
 

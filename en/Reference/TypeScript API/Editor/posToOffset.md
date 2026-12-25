@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.posToOffset() method
 
- 0.11.11
+Convert a position to an offset.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ abstract posToOffset(pos: EditorPosition): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>pos</code> | [`EditorPosition`](EditorPosition) |  |
+|  <code>pos</code> | [`EditorPosition`](EditorPosition) | <p>The position.</p><p> 0.11.11</p> |
 
 **Returns:**
 

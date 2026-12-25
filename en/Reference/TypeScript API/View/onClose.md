@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## View.onClose() method
 
+Called when the view is closed.
+
  0.9.7
 
 **Signature:**

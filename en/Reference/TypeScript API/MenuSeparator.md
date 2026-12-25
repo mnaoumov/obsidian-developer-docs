@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## MenuSeparator class
 
+A separator for the menu.
+
  0.15.3
 
 **Signature:**

@@ -9,12 +9,19 @@ cssclasses: hide-title
 
 ## SettingTab.display() method
 
-Called when the settings tab should be rendered.
+> Warning: This API is now obsolete.
+> 
+> Since 1.13.0. Use  instead.
+> 
+
+Override to render the tab imperatively.
+
+Not called when  returns a non-empty array; the tab is rendered declaratively from those definitions instead. Only implement display() as a fallback for plugins that need to support Obsidian versions older than 1.13.0.
 
 **Signature:**
 
 ```typescript
-abstract display(): void;
+display(): void;
 ```
 **Returns:**
 

@@ -23,7 +23,7 @@ scope: Scope | null;
 ```ts
 this.scope = new Scope(this.app.scope);
 ```
- null
+ `null`
 
  1.5.7
 

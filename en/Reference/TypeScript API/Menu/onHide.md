@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Menu.onHide() method
 
+Set the callback to be called when the menu is hidden.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ onHide(callback: () => any): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>callback</code> | <code>() =&gt; any</code> |  |
+|  <code>callback</code> | <code>() =&gt; any</code> | The callback. |
 
 **Returns:**
 

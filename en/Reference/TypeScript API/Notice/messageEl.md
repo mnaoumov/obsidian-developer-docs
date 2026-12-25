@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Notice.messageEl property
 
+The message element.
+
  1.8.7
 
 **Signature:**

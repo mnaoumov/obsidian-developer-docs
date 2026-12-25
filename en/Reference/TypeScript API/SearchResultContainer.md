@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## SearchResultContainer interface
 
+An object that contains a search result.
+
  0.9.21
 
 **Signature:**
@@ -21,5 +23,5 @@ export interface SearchResultContainer
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`match`](SearchResultContainer/match) |  | [`SearchResult`](SearchResult) |  |
+|  [`match`](SearchResultContainer/match) |  | [`SearchResult`](SearchResult) | The search result. |
 

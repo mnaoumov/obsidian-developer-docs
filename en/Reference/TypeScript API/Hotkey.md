@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Hotkey interface
 
+A hotkey.
 
 **Signature:**
 
@@ -16,10 +17,17 @@ cssclasses: hide-title
 export interface Hotkey 
 ```
 
+## Example
+
+
+```ts
+const hotkey: Hotkey = { modifiers: ['Mod'], key: 'a' };
+```
+
 ## Properties
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`key`](Hotkey/key) |  | <code>string</code> |  |
-|  [`modifiers`](Hotkey/modifiers) |  | [`Modifier`](Modifier)<code>[]</code> |  |
+|  [`key`](Hotkey/key) |  | <code>string</code> | The main key. |
+|  [`modifiers`](Hotkey/modifiers) |  | [`Modifier`](Modifier)<code>[]</code> | The modifier keys. |
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EventRef interface
 
+A reference to an event listener, returned by [Events.on()](Events/on)<!-- -->.
 
 **Signature:**
 

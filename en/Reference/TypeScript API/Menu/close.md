@@ -9,6 +9,12 @@ cssclasses: hide-title
 
 ## Menu.close() method
 
+> Warning: This API is now obsolete.
+> 
+> Previously existed to satisfy ClosableComponent.
+> 
+
+An alias for [Menu.hide()](Menu/hide)<!-- -->. No longer used.
 
 **Signature:**
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Component.onunload() method
 
-Override this to unload your component
+Override this to unload your component.
 
  0.9.7
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.setSelections() method
 
- 0.12.11
+Set the selections.
 
 **Signature:**
 
@@ -21,10 +21,21 @@ abstract setSelections(ranges: EditorSelectionOrCaret[], main?: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>ranges</code> | [`EditorSelectionOrCaret`](EditorSelectionOrCaret)<code>[]</code> |  |
-|  <code>main</code> | <code>number</code> | _(Optional)_ |
+|  <code>ranges</code> | [`EditorSelectionOrCaret`](EditorSelectionOrCaret)<code>[]</code> | The selections. |
+|  <code>main</code> | <code>number</code> | _(Optional)_ The index of the main selection. |
 
 **Returns:**
 
 `void`
+
+## Example
+
+
+```ts
+editor.setSelections([
+    { anchor: { line: 12, ch: 3 }, head: { line: 23, ch: 4 } },
+    { anchor: { line: 34, ch: 5 }, head: { line: 45, ch: 6 } }
+], 1);
+```
+ 0.12.11
 

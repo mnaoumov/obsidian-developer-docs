@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## ColorComponent.getValueHsl() method
 
+Get the current value of the color picker as an HSL object.
+
  1.0.0
 
 **Signature:**

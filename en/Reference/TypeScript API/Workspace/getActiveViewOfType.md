@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Get the currently active view of a given type.
 
- 0.9.16
-
 **Signature:**
 
 ```typescript
@@ -23,9 +21,13 @@ getActiveViewOfType<T extends View>(type: Constructor<T>): T | null;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>type</code> | [`Constructor`](Constructor)<code>&lt;T&gt;</code> |  |
+|  <code>type</code> | [`Constructor`](Constructor)<code>&lt;T&gt;</code> | The view class. |
 
 **Returns:**
 
 `T | null`
+
+The view, or `null` if the active view is not of this type.
+
+ 0.9.16
 

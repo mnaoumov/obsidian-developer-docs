@@ -9,6 +9,17 @@ cssclasses: hide-title
 
 ## CachedMetadata.footnotes property
 
+The footnotes in the note.
+
+```markdown
+foo [^1]
+
+[^1]: bar
+
+baz [^qux]
+
+[^qux]: quux
+```
  1.6.6
 
 **Signature:**

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## ItemView.addAction() method
 
- 1.1.0
+Add an action to the item view.
 
 **Signature:**
 
@@ -21,9 +21,9 @@ addAction(icon: IconName, title: string, callback: (evt: MouseEvent) => any): HT
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>icon</code> | [`IconName`](IconName) |  |
-|  <code>title</code> | <code>string</code> |  |
-|  <code>callback</code> | <code>(evt: </code><code>MouseEvent</code><code>) =&gt; any</code> |  |
+|  <code>icon</code> | [`IconName`](IconName) | The icon. |
+|  <code>title</code> | <code>string</code> | The title, shown in a tooltip. |
+|  <code>callback</code> | <code>(evt: </code><code>MouseEvent</code><code>) =&gt; any</code> | <p>Called when the action is clicked.</p><p> 1.1.0</p> |
 
 **Returns:**
 

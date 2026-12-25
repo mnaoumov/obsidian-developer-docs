@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## FrontMatterInfo.exists property
 
-Whether this file has a frontmatter block
+Whether this file has a frontmatter block.
 
 **Signature:**
 

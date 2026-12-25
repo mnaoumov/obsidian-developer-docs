@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## MetadataCache.on('deleted') method
 
-Called when a file has been deleted. A best-effort previous version of the cached metadata is presented, but it could be null in case the file was not successfully cached previously.
+Called when a file has been deleted. A best-effort previous version of the cached metadata is presented, but it could be `null` in case the file was not successfully cached previously.
 
 **Signature:**
 

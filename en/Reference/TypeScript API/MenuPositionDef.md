@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## MenuPositionDef interface
 
+The position to show a menu at.
+
  1.1.0
 
 **Signature:**
@@ -21,9 +23,9 @@ export interface MenuPositionDef
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`left?`](MenuPositionDef/left) |  | <code>boolean</code> | _(Optional)_ |
-|  [`overlap?`](MenuPositionDef/overlap) |  | <code>boolean</code> | _(Optional)_ |
-|  [`width?`](MenuPositionDef/width) |  | <code>number</code> | _(Optional)_ |
-|  [`x`](MenuPositionDef/x) |  | <code>number</code> |  |
-|  [`y`](MenuPositionDef/y) |  | <code>number</code> |  |
+|  [`left?`](MenuPositionDef/left) |  | <code>boolean</code> | _(Optional)_ Whether to prefer opening the menu towards the left. |
+|  [`overlap?`](MenuPositionDef/overlap) |  | <code>boolean</code> | _(Optional)_ Whether the menu should overlap the element described by <code>x</code> and <code>width</code>, instead of opening beside it. |
+|  [`width?`](MenuPositionDef/width) |  | <code>number</code> | _(Optional)_ The width of the element the menu is shown next to, starting at <code>x</code>. |
+|  [`x`](MenuPositionDef/x) |  | <code>number</code> | The x coordinate. |
+|  [`y`](MenuPositionDef/y) |  | <code>number</code> | The y coordinate. |
 

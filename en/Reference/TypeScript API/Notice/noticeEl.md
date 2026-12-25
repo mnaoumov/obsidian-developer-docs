@@ -14,6 +14,8 @@ cssclasses: hide-title
 > Use `messageEl` instead  0.9.7
 > 
 
+The notice element.
+
 **Signature:**
 
 ```typescript

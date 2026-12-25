@@ -27,7 +27,7 @@ promptForDeletion(file: TAbstractFile): Promise<boolean>;
 
 `Promise<boolean>`
 
-A promise that resolves to true if the prompt was confirmed or false if it was canceled
+A promise that resolves to true if the file was deleted.
 
  0.15.0
 

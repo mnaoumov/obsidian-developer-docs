@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Push a scope onto the scope stack, setting it as the active scope to handle all key events.
 
- 0.13.9
-
 **Signature:**
 
 ```typescript
@@ -23,7 +21,7 @@ pushScope(scope: Scope): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>scope</code> | [`Scope`](Scope) |  |
+|  <code>scope</code> | [`Scope`](Scope) | <p>The scope.</p><p> 0.13.9</p> |
 
 **Returns:**
 

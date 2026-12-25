@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Setting.addButton() method
 
- 0.9.7
+Add a button to the setting.
 
 **Signature:**
 
@@ -21,9 +21,19 @@ addButton(cb: (component: ButtonComponent) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>(component: </code>[`ButtonComponent`](ButtonComponent)<code>) =&gt; any</code> |  |
+|  <code>cb</code> | <code>(component: </code>[`ButtonComponent`](ButtonComponent)<code>) =&gt; any</code> | Called with the new component. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+setting.addButton((button) => {
+    button.setButtonText('foo');
+});
+```
+ 0.9.7
 

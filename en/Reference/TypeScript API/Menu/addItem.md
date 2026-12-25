@@ -21,9 +21,19 @@ addItem(cb: (item: MenuItem) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>(item: </code>[`MenuItem`](MenuItem)<code>) =&gt; any</code> |  |
+|  <code>cb</code> | <code>(item: </code>[`MenuItem`](MenuItem)<code>) =&gt; any</code> | Called with the new menu item. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+menu.addItem((item) => {
+    item.setTitle('foo');
+});
+```
+ 0.15.3
 

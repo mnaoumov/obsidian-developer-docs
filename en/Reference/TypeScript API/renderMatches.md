@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## renderMatches() function
 
+Render text with the given matches highlighted.
 
 **Signature:**
 
@@ -20,12 +21,19 @@ export function renderMatches(el: HTMLElement | DocumentFragment, text: string, 
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>el</code> | <code>HTMLElement</code><code> &#124; </code><code>DocumentFragment</code> |  |
-|  <code>text</code> | <code>string</code> |  |
-|  <code>matches</code> | [`SearchMatches`](SearchMatches)<code> &#124; null</code> |  |
-|  <code>offset</code> | <code>number</code> | _(Optional)_ |
+|  <code>el</code> | <code>HTMLElement</code><code> &#124; </code><code>DocumentFragment</code> | The element to append the rendered text to. |
+|  <code>text</code> | <code>string</code> | The text that was searched. |
+|  <code>matches</code> | [`SearchMatches`](SearchMatches)<code> &#124; null</code> | The matches. |
+|  <code>offset</code> | <code>number</code> | _(Optional)_ An offset to add to each match position before highlighting. |
 
 **Returns:**
 
 `void`
+
+## Example
+
+
+```ts
+renderMatches(document.body, 'Hello, world', [[0, 5]]); // <span class="suggestion-highlight">Hello</span>, world
+```
 

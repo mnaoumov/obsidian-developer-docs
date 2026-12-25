@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownRenderer.file property
 
+The file being rendered.
 
 **Signature:**
 

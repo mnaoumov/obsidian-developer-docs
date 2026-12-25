@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Tasks.promise() method
 
+Get a promise that resolves when all tasks have completed.
+
  0.10.2
 
 **Signature:**

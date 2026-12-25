@@ -9,11 +9,7 @@ cssclasses: hide-title
 
 ## displayTooltip() function
 
-Manually trigger a tooltip that will appear over the provided element.
-
-To display a tooltip on hover, use [setTooltip()](setTooltip) instead.
-
- 1.8.7
+Manually trigger a tooltip that will appear over the provided element. To display a tooltip on hover, use [setTooltip()](setTooltip) instead.
 
 **Signature:**
 
@@ -25,9 +21,9 @@ export function displayTooltip(newTargetEl: HTMLElement, content: string | Docum
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>newTargetEl</code> | <code>HTMLElement</code> |  |
-|  <code>content</code> | <code>string &#124; </code><code>DocumentFragment</code> |  |
-|  <code>options</code> | [`TooltipOptions`](TooltipOptions) | _(Optional)_ |
+|  <code>newTargetEl</code> | <code>HTMLElement</code> | The element. |
+|  <code>content</code> | <code>string &#124; </code><code>DocumentFragment</code> | The content. |
+|  <code>options</code> | [`TooltipOptions`](TooltipOptions) | <p>_(Optional)_ The tooltip options.</p><p> 1.8.7</p> |
 
 **Returns:**
 

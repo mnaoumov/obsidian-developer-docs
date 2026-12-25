@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## FileView.allowNoFile property
 
+Whether the view may be run without an attached file.
 
 **Signature:**
 

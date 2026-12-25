@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## MomentFormatComponent.onChanged() method
 
+Called when the value changes.
+
  0.9.7
 
 **Signature:**

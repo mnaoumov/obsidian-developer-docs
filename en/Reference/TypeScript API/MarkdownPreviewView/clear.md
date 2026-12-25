@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownPreviewView.clear() method
 
+Clear the content.
 
 **Signature:**
 

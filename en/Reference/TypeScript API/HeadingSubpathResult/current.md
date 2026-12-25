@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## HeadingSubpathResult.current property
 
+The heading.
+
  0.9.16
 
 **Signature:**

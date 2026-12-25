@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Workspace.getLayout() method
 
+Get the layout of the workspace.
+
  0.9.7
 
 **Signature:**

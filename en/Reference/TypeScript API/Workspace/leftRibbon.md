@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Workspace.leftRibbon property
 
+The left ribbon.
+
  0.9.7
 
 **Signature:**

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## DropdownComponent.getValue() method
 
+Get the selected value of the dropdown.
+
  0.9.7
 
 **Signature:**

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## DropdownComponent.selectEl property
 
+The `<select>` element.
+
  0.9.7
 
 **Signature:**

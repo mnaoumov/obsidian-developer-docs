@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## ViewStateResult interface
 
+The result of [View.setState()](View/setState)<!-- -->, which the view fills in.
 
 **Signature:**
 
@@ -20,5 +21,5 @@ export interface ViewStateResult
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`history`](ViewStateResult/history) |  | <code>boolean</code> | Set this to true to indicate that there is a state change which should be recorded in the navigation history. |
+|  [`history`](ViewStateResult/history) |  | <code>boolean</code> | Set this to <code>true</code> to indicate that there is a state change which should be recorded in the navigation history. |
 

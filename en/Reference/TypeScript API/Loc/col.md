@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Loc.col property
 
-Column number.
+Column number. 0-based.
 
 **Signature:**
 

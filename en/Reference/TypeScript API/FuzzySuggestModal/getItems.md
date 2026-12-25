@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## FuzzySuggestModal.getItems() method
 
- 0.9.20
+Get the items to be used in the fuzzy search.
 
 **Signature:**
 
@@ -19,4 +19,16 @@ abstract getItems(): T[];
 **Returns:**
 
 `T[]`
+
+## Example
+
+
+```ts
+class MyFuzzySuggestModal extends FuzzySuggestModal<string> {
+    public override getItems(): string[] {
+        return ['foo', 'bar', 'baz'];
+    }
+}
+```
+ 0.9.20
 

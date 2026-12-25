@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Modal.shouldRestoreSelection property
 
+Whether to save the text selection when the modal is opened, and restore it when the modal is closed.
+
  0.9.16
 
 **Signature:**

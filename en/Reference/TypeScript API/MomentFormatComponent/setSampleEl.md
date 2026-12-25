@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## MomentFormatComponent.setSampleEl() method
 
- 0.9.7
+Sets the element that shows a sample of the current date in the selected format.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setSampleEl(sampleEl: HTMLElement): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>sampleEl</code> | <code>HTMLElement</code> |  |
+|  <code>sampleEl</code> | <code>HTMLElement</code> | <p>The element.</p><p> 0.9.7</p> |
 
 **Returns:**
 

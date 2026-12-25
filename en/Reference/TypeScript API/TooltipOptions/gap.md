@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## TooltipOptions.gap property
 
+The gap between the tooltip and the element, in pixels.
+
  1.8.7
 
 **Signature:**

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## SuggestModal.getSuggestions() method
 
- 1.5.7
+Get the suggestions.
 
 **Signature:**
 
@@ -21,9 +21,32 @@ abstract getSuggestions(query: string): T[] | Promise<T[]>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>query</code> | <code>string</code> |  |
+|  <code>query</code> | <code>string</code> | The query. |
 
 **Returns:**
 
 `T[] | ``Promise<T[]>`
+
+## Example 1
+
+
+```ts
+class MySuggestModal extends SuggestModal<string> {
+    public override getSuggestions(query: string): string[] {
+        return ['foo', 'bar'];
+    }
+}
+```
+
+## Example 2
+
+
+```ts
+class MySuggestModal extends SuggestModal<string> {
+    public override async getSuggestions(query: string): Promise<string[]> {
+        return Promise.resolve(['foo', 'bar']);
+    }
+}
+```
+ 1.5.7
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorCommandName type
 
+The name of a command you can execute with [Editor.exec()](Editor/exec)<!-- -->.
 
 **Signature:**
 

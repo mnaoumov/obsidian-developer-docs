@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## BaseComponent.disabled property
 
+Whether the component is disabled.
+
  0.10.3
 
 **Signature:**

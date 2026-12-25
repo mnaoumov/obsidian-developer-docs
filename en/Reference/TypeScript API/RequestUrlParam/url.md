@@ -9,9 +9,15 @@ cssclasses: hide-title
 
 ## RequestUrlParam.url property
 
+The URL.
 
 **Signature:**
 
 ```typescript
 url: string;
 ```
+
+## Example
+
+https://md
+

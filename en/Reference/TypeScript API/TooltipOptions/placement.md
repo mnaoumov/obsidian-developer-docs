@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## TooltipOptions.placement property
 
+The placement.
 
 **Signature:**
 

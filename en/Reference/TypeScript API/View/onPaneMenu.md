@@ -13,8 +13,6 @@ Populates the pane menu.
 
 (Replaces the previously removed `onHeaderMenu` and `onMoreOptionsMenu`<!-- -->)
 
- 0.15.3
-
 **Signature:**
 
 ```typescript
@@ -25,8 +23,8 @@ onPaneMenu(menu: Menu, source: 'more-options' | 'tab-header' | string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>menu</code> | [`Menu`](Menu) |  |
-|  <code>source</code> | <code>'more-options' &#124; 'tab-header' &#124; string</code> |  |
+|  <code>menu</code> | [`Menu`](Menu) | The menu. |
+|  <code>source</code> | <code>'more-options' &#124; 'tab-header' &#124; string</code> | <p>Where the menu was opened from, such as <code>'more-options'</code> or <code>'tab-header'</code>.</p><p> 0.15.3</p> |
 
 **Returns:**
 

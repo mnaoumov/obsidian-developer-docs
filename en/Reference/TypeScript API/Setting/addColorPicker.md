@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Setting.addColorPicker() method
 
- 0.16.0
+Add a color picker component to the setting.
 
 **Signature:**
 
@@ -21,9 +21,19 @@ addColorPicker(cb: (component: ColorComponent) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>(component: </code>[`ColorComponent`](ColorComponent)<code>) =&gt; any</code> |  |
+|  <code>cb</code> | <code>(component: </code>[`ColorComponent`](ColorComponent)<code>) =&gt; any</code> | Called with the new component. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+setting.addColorPicker((colorPicker) => {
+    colorPicker.setValue('#000000');
+});
+```
+ 0.16.0
 

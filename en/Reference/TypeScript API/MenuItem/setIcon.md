@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## MenuItem.setIcon() method
 
+Set the icon of the menu item.
+
 **Signature:**
 
 ```typescript

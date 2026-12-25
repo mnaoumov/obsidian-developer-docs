@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## PopoverSuggest.close() method
 
+Closes the popover.
 
 **Signature:**
 

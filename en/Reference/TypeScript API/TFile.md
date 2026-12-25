@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## TFile class
 
+A file.
+
  0.9.7
 
 **Signature:**
@@ -22,11 +24,11 @@ export class TFile extends TAbstractFile
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`basename`](TFile/basename) |  | <code>string</code> |  0.9.7 |
-|  [`extension`](TFile/extension) |  | <code>string</code> |  0.9.7 |
-|  [`name`](TAbstractFile/name) |  | <code>string</code> | <p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
-|  [`parent`](TAbstractFile/parent) |  | [`TFolder`](TFolder)<code> &#124; null</code> | <p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
-|  [`path`](TAbstractFile/path) |  | <code>string</code> | <p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
-|  [`stat`](TFile/stat) |  | [`FileStats`](FileStats) |  0.9.7 |
-|  [`vault`](TAbstractFile/vault) |  | [`Vault`](Vault) | <p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
+|  [`basename`](TFile/basename) |  | <code>string</code> | <p>The name of the file without the extension.</p><p> 0.9.7</p> |
+|  [`extension`](TFile/extension) |  | <code>string</code> | <p>The extension, without the leading dot.</p><p> 0.9.7</p> |
+|  [`name`](TAbstractFile/name) |  | <code>string</code> | <p>The name of the file.</p><p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
+|  [`parent`](TAbstractFile/parent) |  | [`TFolder`](TFolder)<code> &#124; null</code> | <p>The parent folder of the file.</p><p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
+|  [`path`](TAbstractFile/path) |  | <code>string</code> | <p>The path of the file.</p><p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
+|  [`stat`](TFile/stat) |  | [`FileStats`](FileStats) | <p>The file stats.</p><p> 0.9.7</p> |
+|  [`vault`](TAbstractFile/vault) |  | [`Vault`](Vault) | <p>The vault.</p><p> 0.9.7</p><p>(Inherited from [TAbstractFile](TAbstractFile)<!-- -->)</p> |
 

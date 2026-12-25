@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Returns a URI for the browser engine to use, for example to embed an image.
 
- 0.9.7
-
 **Signature:**
 
 ```typescript
@@ -23,7 +21,7 @@ getResourcePath(file: TFile): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TFile`](TFile) |  |
+|  <code>file</code> | [`TFile`](TFile) | <p>The file.</p><p> 0.9.7</p> |
 
 **Returns:**
 

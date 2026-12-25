@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## FrontMatterInfo interface
 
+Information about the frontmatter of a note.
 
 **Signature:**
 
@@ -20,9 +21,9 @@ export interface FrontMatterInfo
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`contentStart`](FrontMatterInfo/contentStart) |  | <code>number</code> | Offset where the frontmatter block ends (including the \-\-\-) |
-|  [`exists`](FrontMatterInfo/exists) |  | <code>boolean</code> | Whether this file has a frontmatter block |
-|  [`from`](FrontMatterInfo/from) |  | <code>number</code> | Start of the frontmatter contents (excluding the \-\-\-) |
-|  [`frontmatter`](FrontMatterInfo/frontmatter) |  | <code>string</code> | String representation of the frontmatter |
-|  [`to`](FrontMatterInfo/to) |  | <code>number</code> | End of the frontmatter contents (excluding the \-\-\-) |
+|  [`contentStart`](FrontMatterInfo/contentStart) |  | <code>number</code> | Offset where the frontmatter block ends (including the \-\-\-). |
+|  [`exists`](FrontMatterInfo/exists) |  | <code>boolean</code> | Whether this file has a frontmatter block. |
+|  [`from`](FrontMatterInfo/from) |  | <code>number</code> | Start offset of the frontmatter contents (excluding the \-\-\-). |
+|  [`frontmatter`](FrontMatterInfo/frontmatter) |  | <code>string</code> | String representation of the frontmatter. |
+|  [`to`](FrontMatterInfo/to) |  | <code>number</code> | End offset of the frontmatter contents (excluding the \-\-\-). |
 

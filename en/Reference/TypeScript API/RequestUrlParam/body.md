@@ -9,9 +9,19 @@ cssclasses: hide-title
 
 ## RequestUrlParam.body property
 
+The request body.
 
 **Signature:**
 
 ```typescript
 body?: string | ArrayBuffer;
 ```
+
+## Example
+
+
+```ts
+'foo'
+new Uint8Array([1, 2, 3]).buffer
+```
+

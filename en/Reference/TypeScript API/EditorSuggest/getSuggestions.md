@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Generate suggestion items based on this context. Can be async, but preferably sync. When generating async suggestions, you should pass the context along.
 
- 0.12.17
-
 **Signature:**
 
 ```typescript
@@ -23,9 +21,32 @@ abstract getSuggestions(context: EditorSuggestContext): T[] | Promise<T[]>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>context</code> | [`EditorSuggestContext`](EditorSuggestContext) |  |
+|  <code>context</code> | [`EditorSuggestContext`](EditorSuggestContext) | The suggestion context. |
 
 **Returns:**
 
 `T[] | ``Promise<T[]>`
+
+## Example 1
+
+
+```ts
+class MyEditorSuggest extends EditorSuggest<string> {
+    public override getSuggestions(context: EditorSuggestContext): string[] {
+        return ['Item 1', 'Item 2', 'Item 3'];
+    }
+}
+```
+
+## Example 2
+
+
+```ts
+class MyEditorSuggest extends EditorSuggest<string> {
+    public override getSuggestions(context: EditorSuggestContext): Promise<string[]> {
+        return Promise.resolve(['Item 1', 'Item 2', 'Item 3']);
+    }
+}
+```
+ 0.12.17
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## AbstractTextComponent.onChange() method
 
- 0.9.7
+Set the callback to be called when the value changes.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ onChange(callback: (value: string) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>callback</code> | <code>(value: string) =&gt; any</code> |  |
+|  <code>callback</code> | <code>(value: string) =&gt; any</code> | <p>Called with the new value.</p><p> 0.9.7</p> |
 
 **Returns:**
 

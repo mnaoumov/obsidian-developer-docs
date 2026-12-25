@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## TFile.basename property
 
+The name of the file without the extension.
+
  0.9.7
 
 **Signature:**

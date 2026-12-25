@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Modal.scope property
 
+The keymap scope that is active while the modal is open.
 
 **Signature:**
 

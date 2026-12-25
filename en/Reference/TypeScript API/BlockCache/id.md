@@ -9,9 +9,18 @@ cssclasses: hide-title
 
 ## BlockCache.id property
 
+The block ID.
 
 **Signature:**
 
 ```typescript
 id: string;
 ```
+
+## Example
+
+
+```ts
+console.log(blockCache.id); // bar
+```
+

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## TooltipOptions.classes property
 
+Extra CSS classes to add to the tooltip.
+
  1.8.7
 
 **Signature:**

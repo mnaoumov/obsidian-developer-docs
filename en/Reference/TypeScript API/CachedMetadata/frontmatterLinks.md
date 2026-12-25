@@ -9,6 +9,14 @@ cssclasses: hide-title
 
 ## CachedMetadata.frontmatterLinks property
 
+The links in the frontmatter.
+
+```markdown
+---
+key1: "[[wikilink]]"
+key2: "[[wikilink|alias]]"
+---
+```
  1.4.0
 
 **Signature:**

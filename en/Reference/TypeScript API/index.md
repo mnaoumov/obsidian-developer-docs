@@ -12,26 +12,29 @@ cssclasses: hide-title
 
 |  Class | Description |
 |  --- | --- |
-|  [`AbstractTextComponent`](AbstractTextComponent) |  0.9.21 |
-|  [`App`](App) |  0.9.7 |
+|  [`AbstractTextComponent`](AbstractTextComponent) | <p>Component for a text input or text area.</p><p> 0.9.21</p> |
+|  [`App`](App) | <p>The main app object.</p><p> 0.9.7</p> |
 |  [`BasesEntry`](BasesEntry) | <p>Represent a single "row" or file in a base.</p><p> 1.10.0</p> |
 |  [`BasesEntryGroup`](BasesEntryGroup) | <p>A group of BasesEntry objects for a given value of the groupBy key. If there are entries in the results which do not have a value for the groupBy key, the key will be the [NullValue](NullValue)<!-- -->.</p><p> 1.10.0</p> |
 |  [`BasesQueryResult`](BasesQueryResult) | <p>The BasesQueryResult contains all of the available information from executing the bases query, applying filters, and evaluating formulas. The <code>data</code> or <code>groupedData</code> should be displayed by your view.</p><p> 1.10.0</p> |
 |  [`BasesViewConfig`](BasesViewConfig) | <p>The in-memory representation of a single entry in the "views" section of a Bases file. Contains settings and configuration options set by the user from the toolbar menus and view options.</p><p> 1.10.0</p> |
 |  [`BooleanValue`](BooleanValue) | <p>[Value](Value) wrapping a boolean.</p><p> 1.10.0</p> |
-|  [`ButtonComponent`](ButtonComponent) |  0.9.7 |
+|  [`ButtonComponent`](ButtonComponent) | <p>A button component.</p><p> 0.9.7</p> |
 |  [`CapacitorAdapter`](CapacitorAdapter) | <p>Implementation of the vault adapter for mobile devices.</p><p> 1.7.2</p> |
 |  [`ColorComponent`](ColorComponent) | <p>Color picker component. Values are by default 6-digit hash-prefixed hex strings like <code>#000000</code>.</p><p> 1.0.0</p> |
-|  [`Component`](Component) |  0.9.7 |
+|  [`Component`](Component) | <p>A component that can be loaded and unloaded.</p><p> 0.9.7</p> |
+|  [`ConfirmationButton`](ConfirmationButton) | <p>A button inside a [ConfirmationModal](ConfirmationModal)<!-- -->'s button row. Clicking the button closes the modal after the click handler resolves; return a truthy value from the handler to keep the modal open (for example, to surface a validation error).</p><p> 1.13.0</p> |
+|  [`ConfirmationModal`](ConfirmationModal) | <p>A modal that asks the user to confirm an action. Use [ConfirmationModal.addButton()](ConfirmationModal/addButton) to add each option to the button row, and [ConfirmationModal.addCancelButton()](ConfirmationModal/addCancelButton) for the dismissal button. Buttons auto-close the modal on click unless the handler returns truthy.</p><p> 1.13.0</p> |
 |  [`DateValue`](DateValue) | <p>[Value](Value) wrapping a Date.</p><p> 1.10.0</p> |
-|  [`DropdownComponent`](DropdownComponent) |  0.9.7 |
+|  [`DisplayValueComponent`](DisplayValueComponent) | <p>A read-only display value for a setting row: a value label and an optional status indicator. On a navigable row, it surfaces the value edited on the page the row opens, so the user can see it without opening that page.</p><p> 1.13.1</p> |
+|  [`DropdownComponent`](DropdownComponent) | <p>Dropdown component.</p><p> 0.9.7</p> |
 |  [`DurationValue`](DurationValue) | <p>[Value](Value) wrapping a duration. Durations can be used to modify a [DateValue](DateValue) or can result from subtracting a DateValue from another.</p><p> 1.10.0</p> |
-|  [`Events`](Events) |  0.9.7 |
-|  [`ExtraButtonComponent`](ExtraButtonComponent) |  0.9.7 |
+|  [`Events`](Events) | <p>A base class for any module that emits events for components to listen to. Emitters fire events with <code>trigger()</code> and consumers listen for events with <code>on()</code>.</p><p> 0.9.7</p> |
+|  [`ExtraButtonComponent`](ExtraButtonComponent) | <p>Extra button component, for secondary actions.</p><p> 0.9.7</p> |
 |  [`FileManager`](FileManager) | <p>Manage the creation, deletion and renaming of files from the UI.</p><p> 0.9.7</p> |
 |  [`FileSystemAdapter`](FileSystemAdapter) | Implementation of the vault adapter for desktop. |
 |  [`FileValue`](FileValue) | <p>[Value](Value) wrapping a file in Obsidian.</p><p> 1.10.0</p> |
-|  [`HoverPopover`](HoverPopover) |  0.15.0 |
+|  [`HoverPopover`](HoverPopover) | <p>A hover popover.</p><p> 0.15.0</p> |
 |  [`HTMLValue`](HTMLValue) | <p>[Value](Value) wrapping raw HTML.</p><p> 1.10.0</p> |
 |  [`IconValue`](IconValue) | <p>[Value](Value) wrapping a renderable icon.</p><p> 1.10.0</p> |
 |  [`ImageValue`](ImageValue) | <p>[Value](Value) wrapping a path to an image resource in the vault.</p><p> 1.10.0</p> |
@@ -39,138 +42,141 @@ cssclasses: hide-title
 |  [`LinkValue`](LinkValue) | <p>[Value](Value) wrapping an internal wikilink.</p><p> 1.10.0</p> |
 |  [`ListValue`](ListValue) | <p>[Value](Value) wrapping an array of Values. Values do not all need to be of the same type.</p><p> 1.10.0</p> |
 |  [`MarkdownEditView`](MarkdownEditView) | This is the editor for Obsidian Mobile as well as the WYSIWYG editor. |
-|  [`MarkdownPreviewRenderer`](MarkdownPreviewRenderer) |  0.9.7 |
-|  [`MarkdownPreviewView`](MarkdownPreviewView) |  |
-|  [`MarkdownRenderChild`](MarkdownRenderChild) |  |
-|  [`MarkdownView`](MarkdownView) |  |
-|  [`Menu`](Menu) |  |
-|  [`MenuItem`](MenuItem) |  |
-|  [`MenuSeparator`](MenuSeparator) |  0.15.3 |
-|  [`MetadataCache`](MetadataCache) | Linktext is any internal link that is composed of a path and a subpath, such as 'My note\#Heading' Linkpath (or path) is the path part of a linktext Subpath is the heading/block ID part of a linktext. |
-|  [`Modal`](Modal) |  |
-|  [`MomentFormatComponent`](MomentFormatComponent) |  0.9.7 |
+|  [`MarkdownPreviewRenderer`](MarkdownPreviewRenderer) | <p>The renderer of the Markdown preview.</p><p> 0.9.7</p> |
+|  [`MarkdownPreviewView`](MarkdownPreviewView) | The reading mode of a [MarkdownView](MarkdownView)<!-- -->. |
+|  [`MarkdownRenderChild`](MarkdownRenderChild) | A component to register as a child component for the Markdown preview. |
+|  [`MarkdownView`](MarkdownView) | A view for Markdown files. |
+|  [`Menu`](Menu) | A component for context menus. |
+|  [`MenuItem`](MenuItem) | A menu item. |
+|  [`MenuSeparator`](MenuSeparator) | <p>A separator for the menu.</p><p> 0.15.3</p> |
+|  [`MetadataCache`](MetadataCache) | <p>Provides access to the cached metadata of the files in the vault.</p><p>Linktext is any internal link that is composed of a path and a subpath, such as 'My note\#Heading' Linkpath (or path) is the path part of a linktext Subpath is the heading/block ID part of a linktext.</p> |
+|  [`Modal`](Modal) | Modal dialog component. |
+|  [`MomentFormatComponent`](MomentFormatComponent) | <p>A component that allows you to format dates using <code>Moment.js</code>.</p><p> 0.9.7</p> |
 |  [`Notice`](Notice) | <p>Notification component. Use to present timely, high-value information.</p><p> 0.9.7</p> |
 |  [`NullValue`](NullValue) | <p>[Value](Value) which represents null. NullValue is a singleton and <code>NullValue.value</code> should be used instead of calling the constructor.</p><p> 1.10.0</p> |
 |  [`NumberValue`](NumberValue) | <p>[Value](Value) wrapping a number.</p><p> 1.10.0</p> |
 |  [`ObjectValue`](ObjectValue) | <p>[Value](Value) wrapping an object.</p><p> 1.10.0</p> |
-|  [`ProgressBarComponent`](ProgressBarComponent) |  1.4.4 |
+|  [`ProgressBarComponent`](ProgressBarComponent) | <p>A component that displays a progress bar.</p><p> 1.4.4</p> |
 |  [`QueryController`](QueryController) | <p>Responsible for executing the Bases query and evaluating filters and formulas. Notifies views of updated results.</p><p> 1.10.0</p> |
 |  [`RegExpValue`](RegExpValue) | <p>[Value](Value) wrapping a RegExp pattern.</p><p> 1.10.0</p> |
 |  [`RelativeDateValue`](RelativeDateValue) | <p>[Value](Value) wrapping a Date. RelativeDateValue behaves the same as a [DateValue](DateValue) however it renders as a time relative to now.</p><p> 1.10.0</p> |
 |  [`RenderContext`](RenderContext) | <p>Utility functions for rendering Values within the app.</p><p> 1.10.0</p> |
 |  [`Scope`](Scope) | A scope receives keyboard events and binds callbacks to given hotkeys. Only one scope is active at a time, but scopes may define parent scopes (in the constructor) and inherit their hotkeys. |
-|  [`SearchComponent`](SearchComponent) |  0.9.21 |
+|  [`SearchComponent`](SearchComponent) | <p>A search component.</p><p> 0.9.21</p> |
 |  [`SecretComponent`](SecretComponent) |  1.11.1 |
 |  [`SecretStorage`](SecretStorage) |  1.11.4 |
-|  [`Setting`](Setting) |  0.9.7 |
+|  [`Setting`](Setting) | <p>A single setting row, with a name, a description and controls.</p><p> 0.9.7</p> |
 |  [`SettingGroup`](SettingGroup) |  1.11.0 |
-|  [`SliderComponent`](SliderComponent) |  0.9.7 |
+|  [`SliderComponent`](SliderComponent) | <p>A slider component.</p><p> 0.9.7</p> |
 |  [`StringValue`](StringValue) | <p>[Value](Value) wrapping a string.</p><p> 1.10.0</p> |
 |  [`TagValue`](TagValue) | <p>[Value](Value) wrapping an Obsidian tag.</p><p> 1.10.0</p> |
-|  [`Tasks`](Tasks) |  0.10.2 |
-|  [`TextAreaComponent`](TextAreaComponent) |  0.9.7 |
-|  [`TextComponent`](TextComponent) |  0.9.21 |
-|  [`TFile`](TFile) |  0.9.7 |
-|  [`TFolder`](TFolder) |  0.9.7 |
-|  [`ToggleComponent`](ToggleComponent) |  0.9.7 |
+|  [`Tasks`](Tasks) | <p>A collection of tasks to wait for, such as cleanup work before the app quits.</p><p> 0.10.2</p> |
+|  [`TextAreaComponent`](TextAreaComponent) | <p>A text area component.</p><p> 0.9.7</p> |
+|  [`TextComponent`](TextComponent) | <p>A text component.</p><p> 0.9.21</p> |
+|  [`TExternalFile`](TExternalFile) | <p>Represents a file that is outside the Vault. Can be used with the vault API just like any other file. Do not create these manually.</p><p> 1.14.4</p> |
+|  [`TFile`](TFile) | <p>A file.</p><p> 0.9.7</p> |
+|  [`TFolder`](TFolder) | <p>A folder.</p><p> 0.9.7</p> |
+|  [`ToggleComponent`](ToggleComponent) | <p>A toggle component.</p><p> 0.9.7</p> |
 |  [`UrlValue`](UrlValue) | <p>[Value](Value) wrapping an external link.</p><p> 1.10.0</p> |
 |  [`Vault`](Vault) | Work with files and folders stored inside a vault. |
-|  [`Workspace`](Workspace) |  0.9.7 |
-|  [`WorkspaceFloating`](WorkspaceFloating) |  0.15.2 |
-|  [`WorkspaceLeaf`](WorkspaceLeaf) |  |
-|  [`WorkspaceMobileDrawer`](WorkspaceMobileDrawer) |  1.6.6 |
-|  [`WorkspaceRibbon`](WorkspaceRibbon) |  |
-|  [`WorkspaceRoot`](WorkspaceRoot) |  0.15.2 |
-|  [`WorkspaceSidedock`](WorkspaceSidedock) |  0.15.4 |
-|  [`WorkspaceSplit`](WorkspaceSplit) |  0.9.7 |
-|  [`WorkspaceTabs`](WorkspaceTabs) |  |
-|  [`WorkspaceWindow`](WorkspaceWindow) |  0.15.4 |
+|  [`Workspace`](Workspace) | <p>The workspace, which manages the splits, tab groups, sidedocks, and leaves of the app.</p><p> 0.9.7</p> |
+|  [`WorkspaceFloating`](WorkspaceFloating) | <p>The workspace item that contains all popout windows.</p><p> 0.15.2</p> |
+|  [`WorkspaceLeaf`](WorkspaceLeaf) | A leaf in the workspace, which holds a single view. |
+|  [`WorkspaceMobileDrawer`](WorkspaceMobileDrawer) | <p>The mobile version of [WorkspaceSidedock](WorkspaceSidedock)<!-- -->, shown as a drawer.</p><p> 1.6.6</p> |
+|  [`WorkspaceRibbon`](WorkspaceRibbon) | The ribbon, which shows action icons along the side of the workspace. |
+|  [`WorkspaceRoot`](WorkspaceRoot) | <p>The root split of the workspace in the main window, which contains the main area.</p><p> 0.15.2</p> |
+|  [`WorkspaceSidedock`](WorkspaceSidedock) | <p>A collapsible split on the left or right side of the workspace.</p><p> 0.15.4</p> |
+|  [`WorkspaceSplit`](WorkspaceSplit) | <p>A workspace item that lays out its children side by side, either horizontally or vertically.</p><p> 0.9.7</p> |
+|  [`WorkspaceTabs`](WorkspaceTabs) | A tab group, which shows one of its leaves at a time. |
+|  [`WorkspaceWindow`](WorkspaceWindow) | <p>A popout window in the workspace.</p><p> 0.15.4</p> |
 
 ## Abstract Classes
 
 |  Abstract Class | Description |
 |  --- | --- |
 |  [`AbstractInputSuggest`](AbstractInputSuggest) | <p>Attach to an <code>&lt;input&gt;</code> element or a <code>&lt;div contentEditable&gt;</code> to add type-ahead support.</p><p> 1.4.10</p> |
-|  [`BaseComponent`](BaseComponent) |  0.10.3 |
+|  [`BaseComponent`](BaseComponent) | <p>The base class for all components.</p><p> 0.10.3</p> |
 |  [`BasesView`](BasesView) | <p>Plugins can create a class which extends this in order to render a Base. Plugins should create a  function, then call <code>plugin.registerView</code> to register the view factory.</p><p> 1.10.0</p> |
-|  [`EditableFileView`](EditableFileView) |  0.9.7 |
+|  [`EditableFileView`](EditableFileView) | <p>A file view whose title can be edited to rename the file. Its content may be read-only, as in the image and PDF views.</p><p> 0.9.7</p> |
 |  [`Editor`](Editor) | <p>A common interface that bridges the gap between CodeMirror 5 and CodeMirror 6.</p><p> 0.11.11</p> |
-|  [`EditorSuggest`](EditorSuggest) |  0.12.17 |
-|  [`FileView`](FileView) |  |
-|  [`FuzzySuggestModal`](FuzzySuggestModal) |  0.9.20 |
-|  [`ItemView`](ItemView) |  0.9.7 |
-|  [`MarkdownRenderer`](MarkdownRenderer) |  0.9.7 |
+|  [`EditorSuggest`](EditorSuggest) | <p>Provides autocomplete suggestions in the editor.</p><p> 0.12.17</p> |
+|  [`FileView`](FileView) | A view that works with a file. If the view displays the file, then it should use EditableFileView (or a descendant of it). |
+|  [`FuzzySuggestModal`](FuzzySuggestModal) | Suggest modal for fuzzy search. |
+|  [`ItemView`](ItemView) | <p>A view with a header and a content area. Most custom views should extend this class.</p><p> 0.9.7</p> |
+|  [`MarkdownRenderer`](MarkdownRenderer) | <p>A renderer for Markdown.</p><p> 0.9.7</p> |
 |  [`NotNullValue`](NotNullValue) | <p>Base type for all non-null .</p><p> 1.10.0</p> |
-|  [`Plugin`](Plugin) |  0.9.7 |
+|  [`Plugin`](Plugin) | <p>Base class for all plugins.</p><p> 0.9.7</p> |
 |  [`PluginSettingTab`](PluginSettingTab) | Provides a unified interface for users to configure the plugin. |
 |  [`PopoverSuggest`](PopoverSuggest) | Base class for adding a type-ahead popover. |
 |  [`PrimitiveValue`](PrimitiveValue) | <p>Base type for  which wrap a single primitive.</p><p> 1.10.0</p> |
-|  [`SettingTab`](SettingTab) |  |
-|  [`SuggestModal`](SuggestModal) |  0.9.20 |
-|  [`TAbstractFile`](TAbstractFile) | <p>This can be either a <code>TFile</code> or a <code>TFolder</code>.</p><p> 0.9.7</p> |
+|  [`SettingPage`](SettingPage) | <p>Base class for a sub-page within a [SettingTab](SettingTab)<!-- -->. Use with the <code>page</code> factory on [SettingDefinitionPage](SettingDefinitionPage) to render a sub-page imperatively — useful when the page's content is dynamic or doesn't fit cleanly into a list of definitions.</p><p>For declarative sub-pages, use the <code>items</code> field on [SettingDefinitionPage](SettingDefinitionPage) instead.</p><p> 1.13.0</p> |
+|  [`SettingTab`](SettingTab) | A setting tab. |
+|  [`SuggestModal`](SuggestModal) | <p>A modal that lets the user choose from a list of suggestions.</p><p> 0.9.20</p> |
+|  [`TAbstractFile`](TAbstractFile) | <p>This can be either a [TFile](TFile) or a [TFolder](TFolder)<!-- -->.</p><p> 0.9.7</p> |
 |  [`TextFileView`](TextFileView) | <p>This class implements a plaintext-based editable file view, which can be loaded and saved given an editor.</p><p>Note that by default, this view only saves when it's closing. To implement auto-save, your editor should call <code>this.requestSave()</code> when the content is changed.</p><p> 0.10.12</p> |
 |  [`Value`](Value) | <p>Container type for data which can expose functions for retrieving, comparing, and rendering the data. Most commonly used in conjunction with formulas for Bases. Values can be used as formula parameters, intermediate values, and the result of evaluation.</p><p> 1.10.0</p> |
-|  [`ValueComponent`](ValueComponent) |  0.9.7 |
-|  [`View`](View) |  0.9.7 |
-|  [`WorkspaceContainer`](WorkspaceContainer) |  0.15.4 |
-|  [`WorkspaceItem`](WorkspaceItem) |  0.10.2 |
-|  [`WorkspaceParent`](WorkspaceParent) |  0.9.7 |
+|  [`ValueComponent`](ValueComponent) | <p>The base class for components that hold a value.</p><p> 0.9.7</p> |
+|  [`View`](View) | <p>Base class for all views.</p><p> 0.9.7</p> |
+|  [`WorkspaceContainer`](WorkspaceContainer) | <p>A top-level split of the workspace, which belongs to a single window.</p><p> 0.15.4</p> |
+|  [`WorkspaceItem`](WorkspaceItem) | <p>An item in the workspace layout, such as a leaf or a parent containing other items.</p><p> 0.10.2</p> |
+|  [`WorkspaceParent`](WorkspaceParent) | <p>A workspace item that contains other items.</p><p> 0.9.7</p> |
 
 ## Enumerations
 
 |  Enumeration | Description |
 |  --- | --- |
-|  [`PopoverState`](PopoverState) |  |
+|  [`PopoverState`](PopoverState) | The state of a popover. |
 
 ## Functions
 
 |  Function | Description |
 |  --- | --- |
 |  [`addIcon(iconId, svgContent)`](addIcon) | Adds an icon to the library. |
-|  [`arrayBufferToBase64(buffer)`](arrayBufferToBase64) |  |
-|  [`arrayBufferToHex(data)`](arrayBufferToHex) |  |
-|  [`base64ToArrayBuffer(base64)`](base64ToArrayBuffer) |  |
+|  [`arrayBufferToBase64(buffer)`](arrayBufferToBase64) | Converts an <code>ArrayBuffer</code> to a base64 string. |
+|  [`arrayBufferToHex(data)`](arrayBufferToHex) | Converts an <code>ArrayBuffer</code> to a hex string. |
+|  [`base64ToArrayBuffer(base64)`](base64ToArrayBuffer) | Converts a base64 string to an <code>ArrayBuffer</code>. |
 |  [`debounce(cb, timeout, resetTimer)`](debounce) | A standard debounce function. Use this to have a time-delayed function only be called once in a given timeframe. |
-|  [`displayTooltip(newTargetEl, content, options)`](displayTooltip) | <p>Manually trigger a tooltip that will appear over the provided element.</p><p>To display a tooltip on hover, use [setTooltip()](setTooltip) instead.</p><p> 1.8.7</p> |
+|  [`displayTooltip(newTargetEl, content, options)`](displayTooltip) | Manually trigger a tooltip that will appear over the provided element. To display a tooltip on hover, use [setTooltip()](setTooltip) instead. |
 |  [`finishRenderMath()`](finishRenderMath) | Flush the MathJax stylesheet. |
 |  [`getAllTags(cache)`](getAllTags) | Combines all tags from frontmatter and note content into a single array. |
-|  [`getBlobArrayBuffer(blob)`](getBlobArrayBuffer) |  |
-|  [`getFrontMatterInfo(content)`](getFrontMatterInfo) | <p>Given the contents of a file, get information about the frontmatter of the file, including whether there is a frontmatter block, the offsets of where it starts and ends, and the frontmatter text.</p><p> 1.5.7</p> |
-|  [`getIcon(iconId)`](getIcon) | Create an SVG from an iconId. Returns null if no icon associated with the iconId. |
+|  [`getBlobArrayBuffer(blob)`](getBlobArrayBuffer) | Converts a Blob to an ArrayBuffer. |
+|  [`getFrontMatterInfo(content)`](getFrontMatterInfo) | Given the contents of a file, get information about the frontmatter of the file, including whether there is a frontmatter block, the offsets of where it starts and ends, and the frontmatter text. |
+|  [`getIcon(iconId)`](getIcon) | Create an SVG from an iconId. Returns <code>null</code> if no icon associated with the iconId. |
 |  [`getIconIds()`](getIconIds) | Get the list of registered icons. |
 |  [`getLanguage()`](getLanguage) | <p>Get the ISO code for the currently configured app language. Defaults to 'en'. See [https://github.com/obsidianmd/obsidian-translations?tab=readme-ov-file\#existing-languages](https://github.com/obsidianmd/obsidian-translations?tab=readme-ov-file#existing-languages) for list of options.</p><p> 1.8.7</p> |
 |  [`getLinkpath(linktext)`](getLinkpath) | Converts the linktext to a linkpath. |
-|  [`hexToArrayBuffer(hex)`](hexToArrayBuffer) |  |
+|  [`hexToArrayBuffer(hex)`](hexToArrayBuffer) | Converts a hex string to an ArrayBuffer. |
 |  [`htmlToMarkdown(html)`](htmlToMarkdown) | Converts HTML to a Markdown string. |
 |  [`iterateCacheRefs(cache, cb)`](iterateCacheRefs) | Iterate links and embeds. If callback returns true, the iteration process will be interrupted. |
 |  [`iterateRefs(refs, cb)`](iterateRefs) | If callback returns true, the iteration process will be interrupted. |
 |  [`loadMathJax()`](loadMathJax) | Load MathJax. |
-|  [`loadMermaid()`](loadMermaid) | Load Mermaid and return a promise to the global mermaid object. Can also use <code>mermaid</code> after this promise resolves to get the same reference. |
+|  [`loadMermaid()`](loadMermaid) | Load the Mermaid rendering engine, now using Pele, and return a Mermaid API compatible object for backwards compatibility. New code should use <code>window.pele</code> after this promise resolves. |
 |  [`loadPdfJs()`](loadPdfJs) | Load PDF.js and return a promise to the global pdfjsLib object. Can also use <code>window.pdfjsLib</code> after this promise resolves to get the same reference. |
-|  [`loadPrism()`](loadPrism) | Load Prism.js and return a promise to the global Prism object. Can also use <code>Prism</code> after this promise resolves to get the same reference. |
-|  [`normalizePath(path)`](normalizePath) |  |
-|  [`parseFrontMatterAliases(frontmatter)`](parseFrontMatterAliases) |  |
-|  [`parseFrontMatterEntry(frontmatter, key)`](parseFrontMatterEntry) |  |
-|  [`parseFrontMatterStringArray(frontmatter, key)`](parseFrontMatterStringArray) |  |
-|  [`parseFrontMatterTags(frontmatter)`](parseFrontMatterTags) |  |
+|  [`loadPixi()`](loadPixi) | Load PixiJS and return a promise to the global PIXI object. Can also use <code>window.PIXI</code> after this promise resolves to get the same reference. |
+|  [`loadPrism()`](loadPrism) | Load Prism.js and return a promise to the global Prism object. Can also use <code>window.Prism</code> after this promise resolves to get the same reference. |
+|  [`normalizePath(path)`](normalizePath) | Normalizes a path: uses forward slashes, removes duplicate, leading and trailing slashes, replaces non-breaking spaces with regular spaces, and applies Unicode NFC normalization. |
+|  [`parseFrontMatterAliases(frontmatter)`](parseFrontMatterAliases) | Gets the aliases from the frontmatter object. |
+|  [`parseFrontMatterEntry(frontmatter, key)`](parseFrontMatterEntry) | Gets an entry from the frontmatter object. |
+|  [`parseFrontMatterStringArray(frontmatter, key)`](parseFrontMatterStringArray) | Parses a frontmatter entry as an array of strings. A single string value is returned as a one-element array. |
+|  [`parseFrontMatterTags(frontmatter)`](parseFrontMatterTags) | Gets the tags from the frontmatter object. |
 |  [`parseLinktext(linktext)`](parseLinktext) | Parses the linktext of a wikilink into its component parts. |
 |  [`parsePropertyId(propertyId)`](parsePropertyId) | <p>Split a Bases property ID into constituent parts.</p><p> 1.10.0</p> |
-|  [`parseYaml(yaml)`](parseYaml) |  |
+|  [`parseYaml(yaml)`](parseYaml) | Parses a YAML string into an object. |
 |  [`prepareFuzzySearch(query)`](prepareFuzzySearch) | Construct a fuzzy search callback that runs on a target string. Performance may be an issue if you are running the search for more than a few thousand times. If performance is a problem, consider using <code>prepareSimpleSearch</code> instead. |
 |  [`prepareSimpleSearch(query)`](prepareSimpleSearch) | Construct a simple search callback that runs on a target string. |
 |  [`removeIcon(iconId)`](removeIcon) | Remove a custom icon from the library. |
-|  [`renderMatches(el, text, matches, offset)`](renderMatches) |  |
+|  [`renderMatches(el, text, matches, offset)`](renderMatches) | Render text with the given matches highlighted. |
 |  [`renderMath(source, display)`](renderMath) | Render some LaTeX math using the MathJax engine. Returns an HTMLElement. Requires calling <code>finishRenderMath</code> when rendering is all done to flush the MathJax stylesheet. |
-|  [`renderResults(el, text, result, offset)`](renderResults) |  |
-|  [`request(request)`](request) | <p>Similar to <code>fetch()</code>, request a URL using HTTP/HTTPS, without any CORS restrictions. Returns the text value of the response.</p><p> 0.12.11</p> |
-|  [`requestUrl(request)`](requestUrl) | Similar to <code>fetch()</code>, request a URL using HTTP/HTTPS, without any CORS restrictions. |
-|  [`requireApiVersion(version)`](requireApiVersion) | Returns true if the API version is equal or higher than the requested version. Use this to limit functionality that require specific API versions to avoid crashing on older Obsidian builds. |
+|  [`renderResults(el, text, result, offset)`](renderResults) | Render text with the matches of a search result highlighted. |
+|  [`request(request)`](request) | Similar to , request a URL using HTTP/HTTPS, without any CORS restrictions. |
+|  [`requestUrl(request)`](requestUrl) | Similar to , request a URL using HTTP/HTTPS, without any CORS restrictions. |
+|  [`requireApiVersion(version)`](requireApiVersion) | Returns <code>true</code> if the API version is equal to or higher than the requested version. Use this to limit functionality that require specific API versions to avoid crashing on older Obsidian builds. |
 |  [`resolveSubpath(cache, subpath)`](resolveSubpath) | Resolve the given subpath to a reference in the MetadataCache. |
-|  [`sanitizeHTMLToDom(html)`](sanitizeHTMLToDom) |  |
+|  [`sanitizeHTMLToDom(html)`](sanitizeHTMLToDom) | Sanitize HTML to a DOM fragment. |
 |  [`setIcon(parent, iconId)`](setIcon) | Insert an SVG into the element from an iconId. Does nothing if no icon associated with the iconId. |
-|  [`setTooltip(el, tooltip, options)`](setTooltip) |  |
-|  [`sortSearchResults(results)`](sortSearchResults) |  |
-|  [`stringifyYaml(obj)`](stringifyYaml) |  |
+|  [`setTooltip(el, tooltip, options)`](setTooltip) | Set a tooltip on an element. |
+|  [`sortSearchResults(results)`](sortSearchResults) | Sort search results. |
+|  [`stringifyYaml(obj)`](stringifyYaml) | Converts an object to a YAML string. |
 |  [`stripHeading(heading)`](stripHeading) | Normalizes headings for link matching by stripping out special characters and shrinking consecutive spaces. |
 |  [`stripHeadingForLink(heading)`](stripHeadingForLink) | Prepares headings for linking by stripping out some bad combinations of special characters that could break links. |
 
@@ -193,96 +199,208 @@ cssclasses: hide-title
 |  [`BasesTextOption`](BasesTextOption) |  1.10.0 |
 |  [`BasesToggleOption`](BasesToggleOption) |  1.10.0 |
 |  [`BasesViewRegistration`](BasesViewRegistration) | <p>Container for options when registering a new Bases view type.</p><p> 1.10.0</p> |
-|  [`BlockCache`](BlockCache) |  0.11.13 |
-|  [`BlockSubpathResult`](BlockSubpathResult) |  0.13.26 |
-|  [`CachedMetadata`](CachedMetadata) |  |
-|  [`CacheItem`](CacheItem) |  |
+|  [`BlockCache`](BlockCache) | <p>A block with an ID in the note.</p>
+```markdown
+foo ^bar
+```
+<p> 0.11.13</p> |
+|  [`BlockSubpathResult`](BlockSubpathResult) | Subpath result for a block from [resolveSubpath()](resolveSubpath)<!-- -->. |
+|  [`CachedMetadata`](CachedMetadata) | Cached metadata for a note. |
+|  [`CacheItem`](CacheItem) | A cache item with a position within a note. |
 |  [`CliData`](CliData) |  1.12.2 |
 |  [`CliFlag`](CliFlag) |  1.12.2 |
-|  [`CloseableComponent`](CloseableComponent) | A closeable component that can get dismissed via the Android 'back' button. |
-|  [`Command`](Command) |  |
+|  [`Command`](Command) | A command that can be executed from the command palette or toolbar buttons. |
 |  [`DataAdapter`](DataAdapter) | Work directly with files and folders inside a vault. If possible prefer using the [Vault](Vault) API over this. |
-|  [`DataWriteOptions`](DataWriteOptions) |  |
-|  [`Debouncer`](Debouncer) |  |
-|  [`EditorChange`](EditorChange) |  0.12.11 |
-|  [`EditorPosition`](EditorPosition) |  0.12.11 |
-|  [`EditorRange`](EditorRange) |  0.12.11 |
-|  [`EditorRangeOrCaret`](EditorRangeOrCaret) |  0.12.11 |
-|  [`EditorScrollInfo`](EditorScrollInfo) |  0.15.0 |
-|  [`EditorSelection`](EditorSelection) |  0.12.11 |
-|  [`EditorSelectionOrCaret`](EditorSelectionOrCaret) |  0.12.11 |
-|  [`EditorSuggestContext`](EditorSuggestContext) |  0.12.17 |
-|  [`EditorSuggestTriggerInfo`](EditorSuggestTriggerInfo) |  0.12.17 |
-|  [`EditorTransaction`](EditorTransaction) |  |
-|  [`EmbedCache`](EmbedCache) |  0.9.7 |
-|  [`EventRef`](EventRef) |  |
-|  [`FileStats`](FileStats) |  |
-|  [`FootnoteCache`](FootnoteCache) |  |
-|  [`FootnoteRefCache`](FootnoteRefCache) |  |
-|  [`FootnoteSubpathResult`](FootnoteSubpathResult) |  1.7.2 |
+|  [`DataWriteOptions`](DataWriteOptions) | Options for writing to a file. |
+|  [`Debouncer`](Debouncer) | A debouncer wrapper for a function. |
+|  [`EditorChange`](EditorChange) | <p>Represents a change to the editor.</p><p> 0.12.11</p> |
+|  [`EditorPosition`](EditorPosition) | <p>Represents a position in the editor.</p><p> 0.12.11</p> |
+|  [`EditorRange`](EditorRange) | <p>Represents a range in the editor.</p><p> 0.12.11</p> |
+|  [`EditorRangeOrCaret`](EditorRangeOrCaret) | <p>Represents a range or caret in the editor.</p><p> 0.12.11</p> |
+|  [`EditorScrollInfo`](EditorScrollInfo) | <p>Scroll info for the editor.</p><p> 0.15.0</p> |
+|  [`EditorSelection`](EditorSelection) | <p>Represents a selection in the editor.</p><p> 0.12.11</p> |
+|  [`EditorSelectionOrCaret`](EditorSelectionOrCaret) | <p>Represents a selection or caret in the editor.</p><p> 0.12.11</p> |
+|  [`EditorSuggestContext`](EditorSuggestContext) | <p>The context of the suggestion.</p><p> 0.12.17</p> |
+|  [`EditorSuggestTriggerInfo`](EditorSuggestTriggerInfo) | <p>The trigger info for the suggestion.</p><p> 0.12.17</p> |
+|  [`EditorTransaction`](EditorTransaction) | A set of changes to apply to the editor in one transaction. |
+|  [`EmbedCache`](EmbedCache) | <p>An embed in the note.</p>
+```markdown
+![[wikilink]]
+![[wikilink|alias]]
+![alias](markdown-l)
+```
+<p> 0.9.7</p> |
+|  [`EventRef`](EventRef) | A reference to an event listener, returned by [Events.on()](Events/on)<!-- -->. |
+|  [`FileStats`](FileStats) | Metadata about the file on disk. |
+|  [`FootnoteCache`](FootnoteCache) | <p>A footnote in the note.</p>
+```markdown
+foo [^1]
+
+[^1]: bar
+
+baz [^qux]
+
+[^qux]: quux
+```
+ |
+|  [`FootnoteRefCache`](FootnoteRefCache) | <p>A footnote reference in the note.</p>
+```markdown
+foo [^1]
+
+[^1]: bar
+
+baz [^qux]
+
+[^qux]: quux
+```
+ |
+|  [`FootnoteSubpathResult`](FootnoteSubpathResult) | <p>Subpath result for a footnote from [resolveSubpath()](resolveSubpath)<!-- -->.</p><p> 1.7.2</p> |
 |  [`FormulaContext`](FormulaContext) | <p>The context in which a formula is evaluated. In most cases, [BasesEntry](BasesEntry) is the specific type to use.</p><p> 1.10.0</p> |
-|  [`FrontMatterCache`](FrontMatterCache) |  |
-|  [`FrontMatterInfo`](FrontMatterInfo) |  |
-|  [`FrontmatterLinkCache`](FrontmatterLinkCache) |  |
-|  [`FuzzyMatch`](FuzzyMatch) |  0.9.20 |
-|  [`HeadingCache`](HeadingCache) |  |
-|  [`HeadingSubpathResult`](HeadingSubpathResult) |  0.9.16 |
-|  [`Hotkey`](Hotkey) |  |
-|  [`HoverLinkSource`](HoverLinkSource) |  |
-|  [`HoverParent`](HoverParent) |  0.11.13 |
-|  [`HSL`](HSL) |  0.16.0 |
-|  [`Instruction`](Instruction) |  0.9.20 |
-|  [`ISuggestOwner`](ISuggestOwner) |  |
-|  [`KeymapContext`](KeymapContext) |  |
-|  [`KeymapEventHandler`](KeymapEventHandler) |  |
-|  [`KeymapInfo`](KeymapInfo) |  0.10.4 |
-|  [`LinkCache`](LinkCache) |  0.9.7 |
-|  [`ListedFiles`](ListedFiles) |  |
-|  [`ListItemCache`](ListItemCache) |  |
-|  [`LivePreviewStateType`](LivePreviewStateType) | The object stored in the view plugin [livePreviewState](livePreviewState) |
-|  [`Loc`](Loc) | Location within a Markdown document |
-|  [`MarkdownFileInfo`](MarkdownFileInfo) |  |
+|  [`FrontMatterCache`](FrontMatterCache) | <p>The frontmatter of the note.</p>
+```markdown
+---
+key1: "value1"
+key2: 42
+---
+```
+ |
+|  [`FrontMatterInfo`](FrontMatterInfo) | Information about the frontmatter of a note. |
+|  [`FrontmatterLinkCache`](FrontmatterLinkCache) | <p>A link in the frontmatter.</p>
+```markdown
+---
+key1: "[[wikilink]]"
+key2: "[[wikilink|alias]]"
+---
+```
+ |
+|  [`FuzzyMatch`](FuzzyMatch) | <p>The result of a fuzzy search.</p><p> 0.9.20</p> |
+|  [`HeadingCache`](HeadingCache) | <p>A heading in the note.</p>
+```markdown
+# foo
+## bar
+### baz
+```
+ |
+|  [`HeadingSubpathResult`](HeadingSubpathResult) | Subpath result for a heading from [resolveSubpath()](resolveSubpath)<!-- -->. |
+|  [`HistoryHandler`](HistoryHandler) |  |
+|  [`Hotkey`](Hotkey) | A hotkey. |
+|  [`HoverLinkSource`](HoverLinkSource) | A source for hover links. |
+|  [`HoverParent`](HoverParent) | <p>An object that can own a hover popover.</p><p> 0.11.13</p> |
+|  [`HSL`](HSL) | <p>Represents an HSL color.</p><p> 0.16.0</p> |
+|  [`Instruction`](Instruction) | An instruction shown in a suggestion modal. |
+|  [`ISuggestOwner`](ISuggestOwner) | An owner that controls UI suggestions. |
+|  [`KeymapContext`](KeymapContext) | The context passed to a keymap event listener. |
+|  [`KeymapEventHandler`](KeymapEventHandler) | A keymap event handler registered with [Scope.register()](Scope/register)<!-- -->. |
+|  [`KeymapInfo`](KeymapInfo) | <p>Information about the key combination.</p><p> 0.10.4</p> |
+|  [`LinkCache`](LinkCache) | <p>A link in the note.</p>
+```markdown
+[[wikilink]]
+[[wikilink|alias]]
+[alias](markdown-l)
+```
+<p> 0.9.7</p> |
+|  [`ListedFiles`](ListedFiles) | The contents of a folder. |
+|  [`ListItemCache`](ListItemCache) | <p>A list item in the note.</p>
+```markdown
+- Unordered List Item 1
+- Unordered List Item 2
+- Unordered List Item 3
+
+1. Ordered List Item 1
+2. Ordered List Item 2
+3. Ordered List Item 3
+```
+ |
+|  [`LivePreviewStateType`](LivePreviewStateType) | The object stored in the view plugin [livePreviewState](livePreviewState)<!-- -->. |
+|  [`Loc`](Loc) | Location within a Markdown document. |
+|  [`MarkdownFileInfo`](MarkdownFileInfo) | Information about a Markdown editor, such as its file and its editor. |
 |  [`MarkdownPostProcessor`](MarkdownPostProcessor) | <p>A post processor receives an element which is a section of the preview.</p><p>Post processors can mutate the DOM to render various things, such as mermaid graphs, latex equations, or custom controls.</p><p>If your post processor requires lifecycle management, for example, to clear an interval, kill a subprocess, etc when this element is removed from the app, look into [MarkdownPostProcessorContext.addChild()](MarkdownPostProcessorContext/addChild)</p><p> 0.10.12</p> |
-|  [`MarkdownPostProcessorContext`](MarkdownPostProcessorContext) |  |
-|  [`MarkdownPreviewEvents`](MarkdownPreviewEvents) | \* |
-|  [`MarkdownSectionInformation`](MarkdownSectionInformation) |  |
-|  [`MarkdownSubView`](MarkdownSubView) |  |
-|  [`MenuPositionDef`](MenuPositionDef) |  1.1.0 |
-|  [`ObsidianProtocolData`](ObsidianProtocolData) |  |
-|  [`OpenViewState`](OpenViewState) |  |
+|  [`MarkdownPostProcessorContext`](MarkdownPostProcessorContext) | The context of the Markdown post processor. |
+|  [`MarkdownPreviewEvents`](MarkdownPreviewEvents) | The events of the Markdown preview. |
+|  [`MarkdownSectionInformation`](MarkdownSectionInformation) | Markdown section information. |
+|  [`MarkdownSubView`](MarkdownSubView) | A sub view of the Markdown view. |
+|  [`MenuPositionDef`](MenuPositionDef) | <p>The position to show a menu at.</p><p> 1.1.0</p> |
+|  [`NewNoteOptions`](NewNoteOptions) | <p>Options for [FileManager.createNewNote()](FileManager/createNewNote)<!-- -->.</p><p> 1.16.0</p> |
+|  [`ObsidianProtocolData`](ObsidianProtocolData) | A parsed data object for <code>obsidian://</code> URLs. |
+|  [`OpenViewState`](OpenViewState) | Options for opening a file in a leaf. |
 |  [`PluginManifest`](PluginManifest) | Metadata about a Community plugin. |
-|  [`Point`](Point) |  |
+|  [`Point`](Point) | Represents a point in a 2D coordinate system. |
 |  [`Pos`](Pos) | Describes a text range in a Markdown document. |
 |  [`Reference`](Reference) | Base interface for items that point to a different location. |
-|  [`ReferenceCache`](ReferenceCache) |  |
-|  [`ReferenceLinkCache`](ReferenceLinkCache) |  1.8.7 |
-|  [`RequestUrlParam`](RequestUrlParam) |  |
-|  [`RequestUrlResponse`](RequestUrlResponse) |  |
-|  [`RequestUrlResponsePromise`](RequestUrlResponsePromise) |  |
-|  [`RGB`](RGB) |  0.16.0 |
-|  [`SearchResult`](SearchResult) |  0.9.21 |
-|  [`SearchResultContainer`](SearchResultContainer) |  0.9.21 |
-|  [`SectionCache`](SectionCache) |  |
-|  [`Stat`](Stat) |  |
-|  [`SubpathResult`](SubpathResult) |  |
-|  [`TagCache`](TagCache) |  0.9.7 |
-|  [`TooltipOptions`](TooltipOptions) |  |
-|  [`ViewState`](ViewState) |  |
-|  [`ViewStateResult`](ViewStateResult) |  |
-|  [`WorkspaceWindowInitData`](WorkspaceWindowInitData) |  |
+|  [`ReferenceCache`](ReferenceCache) | A [Reference](Reference) with a position in the note. |
+|  [`ReferenceLinkCache`](ReferenceLinkCache) | <p>A reference link in the note.</p>
+```markdown
+[google]
+
+[google]: https://google.com
+```
+<p> 1.8.7</p> |
+|  [`RequestUrlParam`](RequestUrlParam) | The parameters for the [requestUrl()](requestUrl) function. |
+|  [`RequestUrlResponse`](RequestUrlResponse) | The response from the [requestUrl()](requestUrl) function. |
+|  [`RequestUrlResponsePromise`](RequestUrlResponsePromise) | The promise returned by the [requestUrl()](requestUrl) function, with shortcuts to the body of the response. |
+|  [`RGB`](RGB) | <p>A color in RGB format.</p><p> 0.16.0</p> |
+|  [`SearchResult`](SearchResult) | <p>A search result.</p><p> 0.9.21</p> |
+|  [`SearchResultContainer`](SearchResultContainer) | <p>An object that contains a search result.</p><p> 0.9.21</p> |
+|  [`SectionCache`](SectionCache) | <p>A section of the note. Sections are root level Markdown blocks, which can be used to divide the document up.</p>
+```markdown
+# Heading section
+
+Paragraph section
+
+> [!NOTE]
+> Callout section
+```
+ |
+|  [`SettingColorControl`](SettingColorControl) |  1.13.0 |
+|  [`SettingControlBase`](SettingControlBase) |  1.13.0 |
+|  [`SettingDefinitionAction`](SettingDefinitionAction) |  1.13.0 |
+|  [`SettingDefinitionAddItem`](SettingDefinitionAddItem) | <p>Configuration for a [SettingDefinitionList](SettingDefinitionList)<!-- -->'s <code>addItem</code> affordance.</p><p> 1.13.0</p> |
+|  [`SettingDefinitionBase`](SettingDefinitionBase) |  1.13.0 |
+|  [`SettingDefinitionControl`](SettingDefinitionControl) |  1.13.0 |
+|  [`SettingDefinitionEmpty`](SettingDefinitionEmpty) |  1.13.0 |
+|  [`SettingDefinitionGroup`](SettingDefinitionGroup) | <p>A group of settings rendered under a shared heading. Used as an inline group in the array returned by <code>getSettingDefinitions()</code>. For collections of mutable data (with add/delete/reorder affordances), use [SettingDefinitionList](SettingDefinitionList) instead.</p><p> 1.13.0</p> |
+|  [`SettingDefinitionList`](SettingDefinitionList) | <p>A specialized [SettingDefinitionGroup](SettingDefinitionGroup) for collections of mutable data: entries the user adds, reorders, or removes. Rendered with a more compact visual style than a group, and supports <code>emptyState</code>, <code>onReorder</code>, and <code>onDelete</code> for the mutation affordances.</p><p> 1.13.0</p> |
+|  [`SettingDefinitionPage`](SettingDefinitionPage) | <p>A declarative page of settings rendered as a navigable entry. Used as an inline page in the array returned by <code>getSettingDefinitions()</code>.</p><p> 1.13.0</p> |
+|  [`SettingDefinitionRender`](SettingDefinitionRender) |  1.13.0 |
+|  [`SettingDropdownControl`](SettingDropdownControl) |  1.13.0 |
+|  [`SettingFileControl`](SettingFileControl) | <p>File-path input with a vault file suggester. Persists the selected file's full path including extension (e.g. <code>folder/note.md</code>). Resolve the saved path with <code>Vault.getFileByPath()</code>.</p><p> 1.13.0</p> |
+|  [`SettingFolderControl`](SettingFolderControl) | <p>Folder-path input with a vault folder suggester. Persists the selected folder's path (a string).</p><p> 1.13.0</p> |
+|  [`SettingNumberControl`](SettingNumberControl) | <p>Numeric text input. Persists a number; falls back to <code>defaultValue</code> (or <code>0</code>) if the input cannot be parsed.</p><p> 1.13.0</p> |
+|  [`SettingSecretControl`](SettingSecretControl) | <p>Links the setting to a secret stored in SecretStorage. Persists the secret's key (a string reference), not the secret itself; the value is read from and managed through <code>app.secretStorage</code>.</p><p> 1.13.2</p> |
+|  [`SettingSliderControl`](SettingSliderControl) |  1.13.0 |
+|  [`SettingTextAreaControl`](SettingTextAreaControl) | <p>Multi-line text input. Persists a string.</p><p> 1.13.0</p> |
+|  [`SettingTextControl`](SettingTextControl) |  1.13.0 |
+|  [`SettingToggleControl`](SettingToggleControl) |  1.13.0 |
+|  [`Stat`](Stat) | Information about a file or folder on disk. |
+|  [`SubpathResult`](SubpathResult) | The result of resolving a subpath. |
+|  [`TagCache`](TagCache) | <p>A tag in the note.</p>
+```markdown
+---
+tags:
+  - foo
+  - bar
+---
+
+#baz
+```
+<p> 0.9.7</p> |
+|  [`TooltipOptions`](TooltipOptions) | Options for the tooltip. |
+|  [`ViewState`](ViewState) | The state of the view. |
+|  [`ViewStateResult`](ViewStateResult) | The result of [View.setState()](View/setState)<!-- -->, which the view fills in. |
+|  [`WorkspaceWindowInitData`](WorkspaceWindowInitData) | Options for creating a popout window. |
 
 ## Variables
 
 |  Variable | Description |
 |  --- | --- |
 |  [`apiVersion`](apiVersion) | This is the API version of the app, which follows the release cycle of the desktop app. Example: '0.13.21' |
-|  [`editorEditorField`](editorEditorField) | Use this StateField to get a reference to the EditorView |
-|  [`editorInfoField`](editorInfoField) | Use this StateField to get information about this Markdown editor, such as the associated file, or the Editor. |
-|  [`editorLivePreviewField`](editorLivePreviewField) | Use this StateField to check whether Live Preview is active |
-|  [`editorViewField`](editorViewField) | This is now deprecated - it is now mapped directly to <code>editorInfoField</code>, which return a MarkdownFileInfo, which may be a MarkdownView but not necessarily. |
-|  [`livePreviewState`](livePreviewState) |  |
-|  [`moment`](moment) |  |
-|  [`Platform`](Platform) |  0.12.2 |
+|  [`editorEditorField`](editorEditorField) | Use this CodeMirror  to get a reference to the . |
+|  [`editorInfoField`](editorInfoField) | Use this CodeMirror  to get [MarkdownFileInfo](MarkdownFileInfo) about this Markdown editor, such as the associated file, or the Editor. |
+|  [`editorLivePreviewField`](editorLivePreviewField) | Use this CodeMirror  to check whether Live Preview is active. |
+|  [`editorViewField`](editorViewField) | This is now deprecated - it is now mapped directly to [editorInfoField](editorInfoField)<!-- -->, which returns a [MarkdownFileInfo](MarkdownFileInfo)<!-- -->, which may be a [MarkdownView](MarkdownView) but not necessarily. |
+|  [`livePreviewState`](livePreviewState) | CodeMirror  for Live Preview. |
+|  [`moment`](moment) | The <code>Moment.js</code> library. |
+|  [`Platform`](Platform) | <p>Information about the current platform.</p><p> 0.12.2</p> |
 
 ## Type Aliases
 
@@ -297,20 +415,25 @@ cssclasses: hide-title
 |  [`BasesViewFactory`](BasesViewFactory) | Implement this factory function in a [BasesViewRegistration](BasesViewRegistration) to create a new instance of a custom Bases view. |
 |  [`CliFlags`](CliFlags) |  1.12.2 |
 |  [`CliHandler`](CliHandler) |  1.12.2 |
-|  [`Constructor`](Constructor) |  |
-|  [`EditorCommandName`](EditorCommandName) |  |
-|  [`HexString`](HexString) | Hex strings are 6-digit hash-prefixed rgb strings in lowercase form. Example: \#ffffff |
+|  [`Constructor`](Constructor) | Abstract constructor type. |
+|  [`EditorCommandName`](EditorCommandName) | The name of a command you can execute with [Editor.exec()](Editor/exec)<!-- -->. |
+|  [`FrontmatterValue`](FrontmatterValue) | All possible types that can be emitted from parsing or writing to frontmatter. |
+|  [`HexString`](HexString) | Hex strings are 6-digit hash-prefixed rgb strings in lowercase form. |
 |  [`IconName`](IconName) | Can be any Lucide icon name or an internal icon name. |
-|  [`KeymapEventListener`](KeymapEventListener) | Return <code>false</code> to automatically preventDefault |
-|  [`MarkdownViewModeType`](MarkdownViewModeType) |  |
+|  [`KeymapEventListener`](KeymapEventListener) | A keymap event listener. Return <code>false</code> to automatically preventDefault. |
+|  [`MarkdownViewModeType`](MarkdownViewModeType) | The mode of the Markdown view. |
 |  [`Modifier`](Modifier) | Mod = Cmd on MacOS and Ctrl on other OS Ctrl = Ctrl key for every OS Meta = Cmd on MacOS and Win key on other OS |
-|  [`ObsidianProtocolHandler`](ObsidianProtocolHandler) |  |
-|  [`PaneType`](PaneType) |  |
-|  [`SearchMatches`](SearchMatches) |  |
-|  [`SearchMatchPart`](SearchMatchPart) | Text position offsets within text file. Represents a text range \[from offset, to offset\]. |
-|  [`Side`](Side) |  |
-|  [`SplitDirection`](SplitDirection) |  |
-|  [`TooltipPlacement`](TooltipPlacement) |  |
-|  [`UserEvent`](UserEvent) |  |
-|  [`ViewCreator`](ViewCreator) |  |
+|  [`ObsidianProtocolHandler`](ObsidianProtocolHandler) | A handler for <code>obsidian://</code> URLs. |
+|  [`PaneType`](PaneType) | Where to open a new leaf: in a new tab, a new split, or a new popout window. |
+|  [`SearchMatches`](SearchMatches) | A list of matched text ranges. |
+|  [`SearchMatchPart`](SearchMatchPart) | Text position offsets within text file. Represents a text range <code>[fromOffset, toOffset]</code>. |
+|  [`SettingControl`](SettingControl) |  1.13.0 |
+|  [`SettingDefinition`](SettingDefinition) |  1.13.0 |
+|  [`SettingDefinitionItem`](SettingDefinitionItem) | <p>A single item in the array returned by <code>getSettingDefinitions()</code>.</p><p> 1.13.0</p> |
+|  [`SettingGroupItem`](SettingGroupItem) | <p>A single item within a SettingDefinitionGroup — either a setting or a navigable page.</p><p> 1.13.0</p> |
+|  [`Side`](Side) | Logical sidedock identity, independent of screen position. In LTR, <code>'primary'</code> renders on the left and <code>'secondary'</code> on the right; RTL mirrors them. <code>'left'</code> and <code>'right'</code> are legacy aliases for <code>'primary'</code> and <code>'secondary'</code>. |
+|  [`SplitDirection`](SplitDirection) | The direction to split a leaf in. |
+|  [`TooltipPlacement`](TooltipPlacement) | Where to show a tooltip relative to its element. |
+|  [`UserEvent`](UserEvent) | An event triggered by the user, such as a mouse or keyboard event. |
+|  [`ViewCreator`](ViewCreator) | A function that creates a view in the given leaf. |
 

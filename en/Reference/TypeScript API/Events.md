@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Events class
 
+A base class for any module that emits events for components to listen to. Emitters fire events with `trigger()` and consumers listen for events with `on()`<!-- -->.
+
  0.9.7
 
 **Signature:**
@@ -21,9 +23,9 @@ export class Events
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`off(name, callback)`](Events/off) |  |  0.9.7 |
-|  [`offref(ref)`](Events/offref) |  |  0.9.7 |
-|  [`on(name: string, callback, ctx)`](Events/on) |  |  0.9.7 |
-|  [`trigger(name, data)`](Events/trigger) |  |  0.9.7 |
-|  [`tryTrigger(evt, args)`](Events/tryTrigger) |  |  0.9.7 |
+|  [`off(name, callback)`](Events/off) |  | Remove an event listener. |
+|  [`offref(ref)`](Events/offref) |  | Remove an event listener by reference. |
+|  [`on(name: string, callback, ctx)`](Events/on) |  | Add an event listener. |
+|  [`trigger(name, data)`](Events/trigger) |  | Trigger an event, executing all the listeners in order even if some of them throw an error. |
+|  [`tryTrigger(evt, args)`](Events/tryTrigger) |  | Call a single event listener. If the listener throws, the error is rethrown asynchronously so it doesn't interrupt the caller. |
 

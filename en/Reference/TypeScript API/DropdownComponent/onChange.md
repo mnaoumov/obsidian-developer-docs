@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## DropdownComponent.onChange() method
 
- 0.9.7
+Set the callback to be called when the value changes.
 
 **Signature:**
 
@@ -21,9 +21,17 @@ onChange(callback: (value: string) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>callback</code> | <code>(value: string) =&gt; any</code> |  |
+|  <code>callback</code> | <code>(value: string) =&gt; any</code> | Called with the new value. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+dropdown.onChange((value) => console.log(value));
+```
+ 0.9.7
 

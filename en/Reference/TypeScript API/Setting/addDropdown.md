@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Setting.addDropdown() method
 
- 0.9.7
+Add a dropdown component to the setting.
 
 **Signature:**
 
@@ -21,9 +21,19 @@ addDropdown(cb: (component: DropdownComponent) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>(component: </code>[`DropdownComponent`](DropdownComponent)<code>) =&gt; any</code> |  |
+|  <code>cb</code> | <code>(component: </code>[`DropdownComponent`](DropdownComponent)<code>) =&gt; any</code> | Called with the new component. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+setting.addDropdown((dropdown) => {
+    dropdown.addOption('foo', 'bar');
+});
+```
+ 0.9.7
 

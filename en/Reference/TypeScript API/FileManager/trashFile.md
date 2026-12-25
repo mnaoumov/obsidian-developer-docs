@@ -9,21 +9,34 @@ cssclasses: hide-title
 
 ## FileManager.trashFile() method
 
-Remove a file or a folder from the vault according the user's preferred 'trash' options (either moving the file to .trash/ or the OS trash bin).
+Remove a file or a folder from the vault according to the user's preferred 'trash' options (either moving the file to .trash/ or the OS trash bin).
 
 **Signature:**
 
 ```typescript
-trashFile(file: TAbstractFile): Promise<void>;
+trashFile(file: TAbstractFile): Promise<boolean>;
 ```
 
 ## Parameters
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TAbstractFile`](TAbstractFile) |  1.6.6 |
+|  <code>file</code> | [`TAbstractFile`](TAbstractFile) | the file or folder. |
 
 **Returns:**
 
-`Promise<void>`
+`Promise<boolean>`
+
+true if the file was removed.
+
+## Example
+
+
+```ts
+const file = vault.getFileByPath('foo/bar.md');
+if (file) {
+    await fileManager.trashFile(file);
+}
+```
+ 1.6.6
 

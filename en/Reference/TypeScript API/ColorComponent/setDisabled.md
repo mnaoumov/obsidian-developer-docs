@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## ColorComponent.setDisabled() method
 
- 1.2.3
+Set whether the color picker is disabled.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setDisabled(disabled: boolean): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>disabled</code> | <code>boolean</code> |  |
+|  <code>disabled</code> | <code>boolean</code> | <p><code>true</code> to disable, <code>false</code> to enable.</p><p> 1.2.3</p> |
 
 **Returns:**
 

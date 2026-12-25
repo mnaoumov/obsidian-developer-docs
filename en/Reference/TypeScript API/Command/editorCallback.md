@@ -24,7 +24,7 @@ editorCallback?: (editor: Editor, ctx: MarkdownView | MarkdownFileInfo) => any;
 this.addCommand({
   id: 'example-command',
   name: 'Example command',
-  editorCallback: (editor: Editor, view: MarkdownView) => {
+  editorCallback: (editor: Editor, ctx: MarkdownView | MarkdownFileInfo) => {
     const sel = editor.getSelection();
 
     console.log(`You have selected: ${sel}`);

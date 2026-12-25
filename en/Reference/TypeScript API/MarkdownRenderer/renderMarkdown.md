@@ -26,10 +26,10 @@ static renderMarkdown(markdown: string, el: HTMLElement, sourcePath: string, com
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>markdown</code> | <code>string</code> |  |
-|  <code>el</code> | <code>HTMLElement</code> |  |
-|  <code>sourcePath</code> | <code>string</code> |  |
-|  <code>component</code> | [`Component`](Component) |  |
+|  <code>markdown</code> | <code>string</code> | The Markdown source code. |
+|  <code>el</code> | <code>HTMLElement</code> | The element to append to. |
+|  <code>sourcePath</code> | <code>string</code> | The normalized path of this Markdown file, used to resolve relative internal links. |
+|  <code>component</code> | [`Component`](Component) | A parent component to manage the lifecycle of the rendered child components. |
 
 **Returns:**
 

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## ExtraButtonComponent.setIcon() method
 
+Set the icon of the extra button.
+
 **Signature:**
 
 ```typescript

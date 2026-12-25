@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorRangeOrCaret.to property
 
+The end position. If omitted, this represents a caret at `from`<!-- -->.
 
 **Signature:**
 

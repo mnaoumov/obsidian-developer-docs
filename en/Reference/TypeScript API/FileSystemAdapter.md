@@ -26,22 +26,22 @@ export class FileSystemAdapter implements DataAdapter
 |  [`appendBinary(normalizedPath, data, options)`](FileSystemAdapter/appendBinary) |  |  1.12.3 |
 |  [`copy(normalizedPath, normalizedNewPath)`](FileSystemAdapter/copy) |  |  |
 |  [`exists(normalizedPath, sensitive)`](FileSystemAdapter/exists) |  |  |
-|  [`getBasePath()`](FileSystemAdapter/getBasePath) |  |  |
-|  [`getFilePath(normalizedPath)`](FileSystemAdapter/getFilePath) |  | <p>Returns the file:// path of this file</p><p> 0.14.3</p> |
-|  [`getFullPath(normalizedPath)`](FileSystemAdapter/getFullPath) |  |  |
+|  [`getBasePath()`](FileSystemAdapter/getBasePath) |  | Get the absolute path to the vault. |
+|  [`getFilePath(normalizedPath)`](FileSystemAdapter/getFilePath) |  | Returns the <code>file://</code> URL of a file. |
+|  [`getFullPath(normalizedPath)`](FileSystemAdapter/getFullPath) |  | Gets the absolute path of a file on disk. |
 |  [`getName()`](FileSystemAdapter/getName) |  |  |
 |  [`getResourcePath(normalizedPath)`](FileSystemAdapter/getResourcePath) |  |  |
 |  [`list(normalizedPath)`](FileSystemAdapter/list) |  |  |
 |  [`mkdir(normalizedPath)`](FileSystemAdapter/mkdir) |  |  |
-|  [`mkdir(path)`](FileSystemAdapter/mkdir) | <code>static</code> |  |
+|  [`mkdir(path)`](FileSystemAdapter/mkdir) | <code>static</code> | Create a new directory, including any missing parent directories. |
 |  [`process(normalizedPath, fn, options)`](FileSystemAdapter/process) |  |  |
 |  [`read(normalizedPath)`](FileSystemAdapter/read) |  |  |
 |  [`readBinary(normalizedPath)`](FileSystemAdapter/readBinary) |  |  |
-|  [`readLocalFile(path)`](FileSystemAdapter/readLocalFile) | <code>static</code> |  |
+|  [`readLocalFile(path)`](FileSystemAdapter/readLocalFile) | <code>static</code> | Read a local file. |
 |  [`remove(normalizedPath)`](FileSystemAdapter/remove) |  |  |
 |  [`rename(normalizedPath, normalizedNewPath)`](FileSystemAdapter/rename) |  |  |
 |  [`rmdir(normalizedPath, recursive)`](FileSystemAdapter/rmdir) |  |  |
-|  [`stat(normalizedPath)`](FileSystemAdapter/stat) |  |  0.12.2 |
+|  [`stat(normalizedPath)`](FileSystemAdapter/stat) |  | <p> 0.12.2</p> |
 |  [`trashLocal(normalizedPath)`](FileSystemAdapter/trashLocal) |  |  |
 |  [`trashSystem(normalizedPath)`](FileSystemAdapter/trashSystem) |  |  |
 |  [`write(normalizedPath, data, options)`](FileSystemAdapter/write) |  |  |

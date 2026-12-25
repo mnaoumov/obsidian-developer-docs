@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorPosition.ch property
 
+Index of the character on the line (0-based).
 
 **Signature:**
 

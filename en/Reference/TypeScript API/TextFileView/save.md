@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## TextFileView.save() method
 
- 0.10.12
+Save the file.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ save(clear?: boolean): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>clear</code> | <code>boolean</code> | _(Optional)_ |
+|  <code>clear</code> | <code>boolean</code> | <p>_(Optional)_ Whether to clear the view after saving.</p><p> 0.10.12</p> |
 
 **Returns:**
 

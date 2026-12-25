@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## BaseComponent class
 
+The base class for all components.
+
  0.10.3
 
 **Signature:**
@@ -21,12 +23,12 @@ export abstract class BaseComponent
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> |  0.10.3 |
+|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p>Whether the component is disabled.</p><p> 0.10.3</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`setDisabled(disabled)`](BaseComponent/setDisabled) |  |  1.2.3 |
-|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining</p><p> 0.9.7</p> |
+|  [`setDisabled(disabled)`](BaseComponent/setDisabled) |  | Set whether the component is disabled. |
+|  [`then(cb)`](BaseComponent/then) |  | Facilitates chaining. |
 

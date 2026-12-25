@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## ButtonComponent.removeCta() method
 
+Removes the call to action style from the button.
+
  0.9.20
 
 **Signature:**

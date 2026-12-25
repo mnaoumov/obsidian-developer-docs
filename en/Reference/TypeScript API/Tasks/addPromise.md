@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Tasks.addPromise() method
 
- 0.10.2
+Add a promise to wait for.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ addPromise(promise: Promise<any>): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>promise</code> | <code>Promise</code><code>&lt;any&gt;</code> |  |
+|  <code>promise</code> | <code>Promise</code><code>&lt;any&gt;</code> | <p>The promise.</p><p> 0.10.2</p> |
 
 **Returns:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## RequestUrlResponse.json property
 
+The body, parsed as JSON.
 
 **Signature:**
 

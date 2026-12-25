@@ -9,6 +9,13 @@ cssclasses: hide-title
 
 ## HeadingCache interface
 
+A heading in the note.
+
+```markdown
+# foo
+## bar
+### baz
+```
 
 **Signature:**
 
@@ -21,7 +28,7 @@ export interface HeadingCache extends CacheItem
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`heading`](HeadingCache/heading) |  | <code>string</code> |  |
+|  [`heading`](HeadingCache/heading) |  | <code>string</code> | The heading text. |
 |  [`level`](HeadingCache/level) |  | <code>number</code> | Number between 1 and 6. |
 |  [`position`](CacheItem/position) |  | [`Pos`](Pos) | <p>Position of this item in the note.</p><p>(Inherited from [CacheItem](CacheItem)<!-- -->)</p> |
 

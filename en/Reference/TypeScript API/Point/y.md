@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Point.y property
 
+The y coordinate.
 
 **Signature:**
 

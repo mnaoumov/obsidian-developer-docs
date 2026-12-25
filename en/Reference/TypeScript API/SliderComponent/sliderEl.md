@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## SliderComponent.sliderEl property
 
+The slider `<input>` element.
 
 **Signature:**
 

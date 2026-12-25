@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Read the content of a binary file stored inside the vault.
 
- 0.9.7
-
 **Signature:**
 
 ```typescript
@@ -23,7 +21,7 @@ readBinary(file: TFile): Promise<ArrayBuffer>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TFile`](TFile) |  |
+|  <code>file</code> | [`TFile`](TFile) | <p>The file.</p><p> 0.9.7</p> |
 
 **Returns:**
 

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## DataAdapter.readBinary() method
 
+Read the contents of a binary file.
+
 **Signature:**
 
 ```typescript

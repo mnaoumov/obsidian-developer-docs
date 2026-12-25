@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.getIcon() method
 
+Get the icon of this leaf.
 
 **Signature:**
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownPreviewEvents interface
 
-\*
+The events of the Markdown preview.
 
 **Signature:**
 

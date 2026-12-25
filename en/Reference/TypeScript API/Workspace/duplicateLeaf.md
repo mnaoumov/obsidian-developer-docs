@@ -14,6 +14,8 @@ cssclasses: hide-title
 > - Use the new form of this method instead  0.13.8
 > 
 
+Duplicate a leaf.
+
 **Signature:**
 
 ```typescript
@@ -24,8 +26,8 @@ duplicateLeaf(leaf: WorkspaceLeaf, direction?: SplitDirection): Promise<Workspac
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) |  |
-|  <code>direction</code> | [`SplitDirection`](SplitDirection) | _(Optional)_ |
+|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) | The leaf. |
+|  <code>direction</code> | [`SplitDirection`](SplitDirection) | _(Optional)_ The direction to split in. |
 
 **Returns:**
 

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## ToggleComponent.onClick() method
 
+Toggle the value, unless the toggle is disabled.
+
  0.9.7
 
 **Signature:**

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## FuzzyMatch.match property
 
+The search result.
+
  0.9.20
 
 **Signature:**

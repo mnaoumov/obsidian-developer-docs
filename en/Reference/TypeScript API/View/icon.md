@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## View.icon property
 
+The icon of the view.
+
  1.1.0
 
 **Signature:**

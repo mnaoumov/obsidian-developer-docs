@@ -9,9 +9,19 @@ cssclasses: hide-title
 
 ## FrontmatterLinkCache.key property
 
+The frontmatter property that contains the link.
 
 **Signature:**
 
 ```typescript
 key: string;
 ```
+
+## Example
+
+
+```ts
+console.log(frontmatterLinkCache.key); // key1
+console.log(frontmatterLinkCache.key); // key2
+```
+

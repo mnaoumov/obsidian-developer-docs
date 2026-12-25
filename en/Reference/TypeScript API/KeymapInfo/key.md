@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## KeymapInfo.key property
 
+The main key of the key combination.
+
  0.10.4
 
 **Signature:**

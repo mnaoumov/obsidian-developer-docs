@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MenuItem.setChecked() method
 
+Set the checked state of the menu item.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ setChecked(checked: boolean | null): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>checked</code> | <code>boolean &#124; null</code> |  |
+|  <code>checked</code> | <code>boolean &#124; null</code> | <p>Whether the item is checked.</p><p> 0.16.2</p> |
 
 **Returns:**
 

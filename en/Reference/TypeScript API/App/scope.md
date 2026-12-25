@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## App.scope property
 
+The root keymap scope of the app.
+
  0.9.7
 
 **Signature:**

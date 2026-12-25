@@ -21,5 +21,5 @@ constructor(app: App);
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>app</code> | [`App`](App) |  |
+|  <code>app</code> | [`App`](App) | The app instance. |
 

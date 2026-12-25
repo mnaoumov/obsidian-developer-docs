@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.setViewState() method
 
+Set the view state of this leaf.
 
 **Signature:**
 
@@ -20,8 +21,8 @@ setViewState(viewState: ViewState, eState?: any): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>viewState</code> | [`ViewState`](ViewState) |  |
-|  <code>eState</code> | <code>any</code> | _(Optional)_ |
+|  <code>viewState</code> | [`ViewState`](ViewState) | The view state. |
+|  <code>eState</code> | <code>any</code> | _(Optional)_ The ephemeral state. |
 
 **Returns:**
 

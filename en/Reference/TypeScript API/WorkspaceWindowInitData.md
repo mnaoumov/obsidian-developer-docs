@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceWindowInitData interface
 
+Options for creating a popout window.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ export interface WorkspaceWindowInitData
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`size?`](WorkspaceWindowInitData/size) |  | <code>{         width: number;         height: number;     }</code> | _(Optional)_ The suggested size |
-|  [`x?`](WorkspaceWindowInitData/x) |  | <code>number</code> | _(Optional)_ |
-|  [`y?`](WorkspaceWindowInitData/y) |  | <code>number</code> | _(Optional)_ |
+|  [`size?`](WorkspaceWindowInitData/size) |  | <code>{         width: number;         height: number;     }</code> | _(Optional)_ The suggested size of the window. |
+|  [`x?`](WorkspaceWindowInitData/x) |  | <code>number</code> | _(Optional)_ The x position of the window on the screen. |
+|  [`y?`](WorkspaceWindowInitData/y) |  | <code>number</code> | _(Optional)_ The y position of the window on the screen. |
 

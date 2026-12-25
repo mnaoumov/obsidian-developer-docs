@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownPostProcessorContext.getSectionInfo() method
 
-Gets the section information of this element at this point in time. Only call this function right before you need this information to get the most up-to-date version. This function may also return null in many circumstances; if you use it, you must be prepared to deal with nulls.
+Gets the section information of this element at this point in time. Only call this function right before you need this information to get the most up-to-date version. This function may also return `null` in many circumstances; if you use it, you must be prepared to deal with `null`<!-- -->s.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ getSectionInfo(el: HTMLElement): MarkdownSectionInformation | null;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>el</code> | <code>HTMLElement</code> |  |
+|  <code>el</code> | <code>HTMLElement</code> | The element. |
 
 **Returns:**
 

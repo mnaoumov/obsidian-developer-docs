@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## RequestUrlResponse.arrayBuffer property
 
+The body as an `ArrayBuffer`<!-- -->.
 
 **Signature:**
 

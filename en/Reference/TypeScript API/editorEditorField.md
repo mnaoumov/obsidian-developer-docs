@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## editorEditorField variable
 
-Use this StateField to get a reference to the EditorView
+Use this CodeMirror  to get a reference to the .
 
 **Signature:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MenuItem class
 
+A menu item.
 
 **Signature:**
 
@@ -20,12 +21,12 @@ export class MenuItem
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`onClick(callback)`](MenuItem/onClick) |  |  |
-|  [`setChecked(checked)`](MenuItem/setChecked) |  |  |
-|  [`setDisabled(disabled)`](MenuItem/setDisabled) |  |  |
-|  [`setIcon(icon)`](MenuItem/setIcon) |  |  |
-|  [`setIsLabel(isLabel)`](MenuItem/setIsLabel) |  |  0.15.0 |
+|  [`onClick(callback)`](MenuItem/onClick) |  | Set the callback to be called when the menu item is clicked. |
+|  [`setChecked(checked)`](MenuItem/setChecked) |  | Set the checked state of the menu item. |
+|  [`setDisabled(disabled)`](MenuItem/setDisabled) |  | Set whether the menu item is disabled. |
+|  [`setIcon(icon)`](MenuItem/setIcon) |  | Set the icon of the menu item. |
+|  [`setIsLabel(isLabel)`](MenuItem/setIsLabel) |  | Set the menu item to be a label. |
 |  [`setSection(section)`](MenuItem/setSection) |  | Sets the section this menu item should belong in. To find the section IDs of an existing menu, inspect the DOM elements to see their <code>data-section</code> attribute. |
-|  [`setTitle(title)`](MenuItem/setTitle) |  |  |
+|  [`setTitle(title)`](MenuItem/setTitle) |  | Set the title of the menu item. |
 |  [`setWarning(isWarning)`](MenuItem/setWarning) |  |  |
 

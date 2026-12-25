@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## View.onOpen() method
 
+Called when the view is opened.
+
  0.9.7
 
 **Signature:**

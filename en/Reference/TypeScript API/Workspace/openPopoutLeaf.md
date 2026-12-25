@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Open a new popout window with a single new leaf and return that leaf. Only works on the desktop app.
 
- 0.15.4
-
 **Signature:**
 
 ```typescript
@@ -23,7 +21,7 @@ openPopoutLeaf(data?: WorkspaceWindowInitData): WorkspaceLeaf;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>data</code> | [`WorkspaceWindowInitData`](WorkspaceWindowInitData) | _(Optional)_ |
+|  <code>data</code> | [`WorkspaceWindowInitData`](WorkspaceWindowInitData) | <p>_(Optional)_ The size and position of the popout window.</p><p> 0.15.4</p> |
 
 **Returns:**
 

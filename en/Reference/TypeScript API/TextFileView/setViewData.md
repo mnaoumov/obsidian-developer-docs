@@ -11,9 +11,7 @@ cssclasses: hide-title
 
 Set the data to the editor. This is used to load the file contents.
 
-If clear is set, then it means we're opening a completely different file. In that case, you should call clear(), or implement a slightly more efficient clearing mechanism given the new data to be set.
-
- 0.10.12
+If `clear` is set, then it means we're opening a completely different file. In that case, you should call [TextFileView.clear()](TextFileView/clear)<!-- -->(), or implement a slightly more efficient clearing mechanism given the new data to be set.
 
 **Signature:**
 
@@ -25,8 +23,8 @@ abstract setViewData(data: string, clear: boolean): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>data</code> | <code>string</code> |  |
-|  <code>clear</code> | <code>boolean</code> |  |
+|  <code>data</code> | <code>string</code> | The data. |
+|  <code>clear</code> | <code>boolean</code> | <p>Whether a different file is being opened.</p><p> 0.10.12</p> |
 
 **Returns:**
 

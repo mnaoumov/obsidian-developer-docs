@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownPostProcessorContext.frontmatter property
 
+The frontmatter of the document.
 
 **Signature:**
 

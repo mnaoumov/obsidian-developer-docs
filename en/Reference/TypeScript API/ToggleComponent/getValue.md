@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## ToggleComponent.getValue() method
 
+Get the value of the toggle.
+
  0.9.7
 
 **Signature:**

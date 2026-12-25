@@ -14,9 +14,9 @@ Base class for adding a type-ahead popover.
 **Signature:**
 
 ```typescript
-export abstract class PopoverSuggest<T> implements ISuggestOwner<T>, CloseableComponent 
+export abstract class PopoverSuggest<T> implements ISuggestOwner<T>, HistoryHandler 
 ```
-**Implements:** [`ISuggestOwner`](ISuggestOwner)`<T>`<!-- -->, [`CloseableComponent`](CloseableComponent)
+**Implements:** [`ISuggestOwner`](ISuggestOwner)`<T>`<!-- -->, [`HistoryHandler`](HistoryHandler)
 
 ## Constructors
 
@@ -28,15 +28,16 @@ export abstract class PopoverSuggest<T> implements ISuggestOwner<T>, CloseableCo
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`app`](PopoverSuggest/app) |  | [`App`](App) |  |
-|  [`scope`](PopoverSuggest/scope) |  | [`Scope`](Scope) |  |
+|  [`app`](PopoverSuggest/app) |  | [`App`](App) | The app instance. |
+|  [`scope`](PopoverSuggest/scope) |  | [`Scope`](Scope) | The keymap scope that is active while the popover is open. |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`close()`](PopoverSuggest/close) |  |  |
-|  [`open()`](PopoverSuggest/open) |  |  |
-|  [`renderSuggestion(value, el)`](PopoverSuggest/renderSuggestion) | <code>abstract</code> |  |
-|  [`selectSuggestion(value, evt)`](PopoverSuggest/selectSuggestion) | <code>abstract</code> |  |
+|  [`close()`](PopoverSuggest/close) |  | Closes the popover. |
+|  [`onHistoryBack()`](PopoverSuggest/onHistoryBack) |  |  |
+|  [`open()`](PopoverSuggest/open) |  | Opens the popover. |
+|  [`renderSuggestion(value, el)`](PopoverSuggest/renderSuggestion) | <code>abstract</code> | Render the suggestion. |
+|  [`selectSuggestion(value, evt)`](PopoverSuggest/selectSuggestion) | <code>abstract</code> | Select the suggestion. |
 

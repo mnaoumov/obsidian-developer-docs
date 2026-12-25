@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## ViewState.type property
 
+The view type.
 
 **Signature:**
 

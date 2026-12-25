@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## SuggestModal class
 
+A modal that lets the user choose from a list of suggestions.
+
  0.9.20
 
 **Signature:**
@@ -30,35 +32,36 @@ export abstract class SuggestModal<T> extends Modal implements ISuggestOwner<T>
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`app`](Modal/app) |  | [`App`](App) | <p>(Inherited from [Modal](Modal)<!-- -->)</p> |
-|  [`containerEl`](Modal/containerEl) |  | <code>HTMLElement</code> | <p>(Inherited from [Modal](Modal)<!-- -->)</p> |
-|  [`contentEl`](Modal/contentEl) |  | <code>HTMLElement</code> | <p>(Inherited from [Modal](Modal)<!-- -->)</p> |
-|  [`emptyStateText`](SuggestModal/emptyStateText) |  | <code>string</code> |  0.9.20 |
-|  [`inputEl`](SuggestModal/inputEl) |  | <code>HTMLInputElement</code> | @<!-- -->0.9.20 |
-|  [`limit`](SuggestModal/limit) |  | <code>number</code> |  0.9.20 |
-|  [`modalEl`](Modal/modalEl) |  | <code>HTMLElement</code> | <p>(Inherited from [Modal](Modal)<!-- -->)</p> |
-|  [`resultContainerEl`](SuggestModal/resultContainerEl) |  | <code>HTMLElement</code> |  0.9.20 |
-|  [`scope`](Modal/scope) |  | [`Scope`](Scope) | <p>(Inherited from [Modal](Modal)<!-- -->)</p> |
-|  [`shouldRestoreSelection`](Modal/shouldRestoreSelection) |  | <code>boolean</code> | <p> 0.9.16</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
-|  [`titleEl`](Modal/titleEl) |  | <code>HTMLElement</code> | <p>(Inherited from [Modal](Modal)<!-- -->)</p> |
+|  [`app`](Modal/app) |  | [`App`](App) | <p>The app instance.</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
+|  [`containerEl`](Modal/containerEl) |  | <code>HTMLElement</code> | <p>The outermost element of the modal. Contains the modal (<code>.modal</code>) and the modal background element (<code>.modal-bg</code>).</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
+|  [`contentEl`](Modal/contentEl) |  | <code>HTMLElement</code> | <p>The content element.</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
+|  [`emptyStateText`](SuggestModal/emptyStateText) |  | <code>string</code> | <p>The text to display when there are no suggestions.</p><p> 0.9.20</p> |
+|  [`inputEl`](SuggestModal/inputEl) |  | <code>HTMLInputElement</code> | <p>The input element.</p><p> 0.9.20</p> |
+|  [`limit`](SuggestModal/limit) |  | <code>number</code> | <p>The maximum number of suggestions to show.</p><p> 0.9.20</p> |
+|  [`modalEl`](Modal/modalEl) |  | <code>HTMLElement</code> | <p>The outermost element of the popup itself.</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
+|  [`resultContainerEl`](SuggestModal/resultContainerEl) |  | <code>HTMLElement</code> | <p>The result container element.</p><p> 0.9.20</p> |
+|  [`scope`](Modal/scope) |  | [`Scope`](Scope) | <p>The keymap scope that is active while the modal is open.</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
+|  [`shouldRestoreSelection`](Modal/shouldRestoreSelection) |  | <code>boolean</code> | <p>Whether to save the text selection when the modal is opened, and restore it when the modal is closed.</p><p> 0.9.16</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
+|  [`titleEl`](Modal/titleEl) |  | <code>HTMLElement</code> | <p>The title element.</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`close()`](Modal/close) |  | <p>Hide the modal.</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
-|  [`getSuggestions(query)`](SuggestModal/getSuggestions) | <code>abstract</code> |  1.5.7 |
-|  [`onChooseSuggestion(item, evt)`](SuggestModal/onChooseSuggestion) | <code>abstract</code> |  1.5.7 |
-|  [`onClose()`](Modal/onClose) |  | <p>(Inherited from [Modal](Modal)<!-- -->)</p> |
-|  [`onNoSuggestion()`](SuggestModal/onNoSuggestion) |  |  0.9.20 |
-|  [`onOpen()`](Modal/onOpen) |  | <p>(Inherited from [Modal](Modal)<!-- -->)</p> |
-|  [`open()`](Modal/open) |  | <p>Show the modal on the active window. On mobile, the modal will animate on screen.</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
-|  [`renderSuggestion(value, el)`](SuggestModal/renderSuggestion) | <code>abstract</code> |  1.5.7 |
-|  [`selectActiveSuggestion(evt)`](SuggestModal/selectActiveSuggestion) |  |  1.7.2 |
-|  [`selectSuggestion(value, evt)`](SuggestModal/selectSuggestion) |  |  0.9.20 |
+|  [`close()`](Modal/close) |  | <p>Close the modal.</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
+|  [`getSuggestions(query)`](SuggestModal/getSuggestions) | <code>abstract</code> | Get the suggestions. |
+|  [`onChooseSuggestion(item, evt)`](SuggestModal/onChooseSuggestion) | <code>abstract</code> | Called when the user chooses a suggestion. |
+|  [`onClose()`](Modal/onClose) |  | <p>Called when the modal is closed.</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
+|  [`onHistoryBack()`](Modal/onHistoryBack) |  | <p>(Inherited from [Modal](Modal)<!-- -->)</p> |
+|  [`onNoSuggestion()`](SuggestModal/onNoSuggestion) |  | <p>Called when there are no suggestions to show. By default, this shows the [SuggestModal.emptyStateText](SuggestModal/emptyStateText)<!-- -->.</p><p> 0.9.20</p> |
+|  [`onOpen()`](Modal/onOpen) |  | <p>Called when the modal is opened.</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
+|  [`open()`](Modal/open) |  | <p>Show the modal on the active window. On phones, the modal will animate on screen.</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
+|  [`renderSuggestion(value, el)`](SuggestModal/renderSuggestion) | <code>abstract</code> | Render a suggestion. |
+|  [`selectActiveSuggestion(evt)`](SuggestModal/selectActiveSuggestion) |  | Select the active suggestion. |
+|  [`selectSuggestion(value, evt)`](SuggestModal/selectSuggestion) |  | Select a suggestion. |
 |  [`setCloseCallback(callback)`](Modal/setCloseCallback) |  | <p> 1.10.0</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
-|  [`setContent(content)`](Modal/setContent) |  | <p>(Inherited from [Modal](Modal)<!-- -->)</p> |
-|  [`setInstructions(instructions)`](SuggestModal/setInstructions) |  |  0.9.20 |
-|  [`setPlaceholder(placeholder)`](SuggestModal/setPlaceholder) |  |  0.9.20 |
-|  [`setTitle(title)`](Modal/setTitle) |  | <p>(Inherited from [Modal](Modal)<!-- -->)</p> |
+|  [`setContent(content)`](Modal/setContent) |  | <p>Set the content of the modal.</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
+|  [`setInstructions(instructions)`](SuggestModal/setInstructions) |  | Set the instructions shown in the modal. |
+|  [`setPlaceholder(placeholder)`](SuggestModal/setPlaceholder) |  | Set the placeholder text. |
+|  [`setTitle(title)`](Modal/setTitle) |  | <p>Set the title of the modal.</p><p>(Inherited from [Modal](Modal)<!-- -->)</p> |
 

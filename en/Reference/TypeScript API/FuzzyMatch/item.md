@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## FuzzyMatch.item property
 
+The matched item.
+
  0.9.20
 
 **Signature:**

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Events.tryTrigger() method
 
- 0.9.7
+Call a single event listener. If the listener throws, the error is rethrown asynchronously so it doesn't interrupt the caller.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ tryTrigger(evt: EventRef, args: unknown[]): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>evt</code> | [`EventRef`](EventRef) |  |
-|  <code>args</code> | <code>unknown[]</code> |  |
+|  <code>evt</code> | [`EventRef`](EventRef) | The event reference. |
+|  <code>args</code> | <code>unknown[]</code> | <p>The arguments for the listener.</p><p> 0.9.7</p> |
 
 **Returns:**
 

@@ -23,36 +23,36 @@ export abstract class Editor
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`blur()`](Editor/blur) | <code>abstract</code> |  0.11.11 |
-|  [`exec(command)`](Editor/exec) | <code>abstract</code> |  0.12.2 |
-|  [`focus()`](Editor/focus) | <code>abstract</code> |  0.11.11 |
-|  [`getCursor(side)`](Editor/getCursor) | <code>abstract</code> |  0.11.11 |
-|  [`getDoc()`](Editor/getDoc) |  |  0.11.11 |
-|  [`getLine(line)`](Editor/getLine) | <code>abstract</code> | <p>Get the text at line (0-indexed)</p><p> 0.11.11</p> |
-|  [`getRange(from, to)`](Editor/getRange) | <code>abstract</code> |  0.11.11 |
-|  [`getScrollInfo()`](Editor/getScrollInfo) | <code>abstract</code> |  0.11.11 |
-|  [`getSelection()`](Editor/getSelection) | <code>abstract</code> |  0.11.11 |
-|  [`getValue()`](Editor/getValue) | <code>abstract</code> |  0.11.11 |
-|  [`hasFocus()`](Editor/hasFocus) | <code>abstract</code> |  0.11.11 |
-|  [`lastLine()`](Editor/lastLine) | <code>abstract</code> |  0.11.11 |
-|  [`lineCount()`](Editor/lineCount) | <code>abstract</code> | <p>Gets the number of lines in the document</p><p> 0.11.11</p> |
-|  [`listSelections()`](Editor/listSelections) | <code>abstract</code> |  0.11.11 |
-|  [`offsetToPos(offset)`](Editor/offsetToPos) | <code>abstract</code> |  0.11.11 |
-|  [`posToOffset(pos)`](Editor/posToOffset) | <code>abstract</code> |  0.11.11 |
-|  [`processLines(read, write, ignoreEmpty)`](Editor/processLines) |  |  0.13.26 |
-|  [`redo()`](Editor/redo) | <code>abstract</code> |  0.11.11 |
-|  [`refresh()`](Editor/refresh) | <code>abstract</code> |  0.11.11 |
-|  [`replaceRange(replacement, from, to, origin)`](Editor/replaceRange) | <code>abstract</code> |  0.11.11 |
+|  [`blur()`](Editor/blur) | <code>abstract</code> | <p>Blur the editor.</p><p> 0.11.11</p> |
+|  [`exec(command)`](Editor/exec) | <code>abstract</code> | Execute a command. |
+|  [`focus()`](Editor/focus) | <code>abstract</code> | <p>Focus the editor.</p><p> 0.11.11</p> |
+|  [`getCursor(side)`](Editor/getCursor) | <code>abstract</code> | Get the cursor position. |
+|  [`getDoc()`](Editor/getDoc) |  |  |
+|  [`getLine(line)`](Editor/getLine) | <code>abstract</code> | Get the text at line index (0-based). |
+|  [`getRange(from, to)`](Editor/getRange) | <code>abstract</code> | Get the text between two positions. |
+|  [`getScrollInfo()`](Editor/getScrollInfo) | <code>abstract</code> | <p>Get the scroll info (horizontal and vertical scroll positions).</p><p> 0.11.11</p> |
+|  [`getSelection()`](Editor/getSelection) | <code>abstract</code> | <p>Get the selected text.</p><p> 0.11.11</p> |
+|  [`getValue()`](Editor/getValue) | <code>abstract</code> | <p>Get the content of the editor.</p><p> 0.11.11</p> |
+|  [`hasFocus()`](Editor/hasFocus) | <code>abstract</code> | <p>Check if the editor is focused.</p><p> 0.11.11</p> |
+|  [`lastLine()`](Editor/lastLine) | <code>abstract</code> | <p>Get the index of the last line (0-indexed).</p><p> 0.11.11</p> |
+|  [`lineCount()`](Editor/lineCount) | <code>abstract</code> | <p>Gets the number of lines in the document.</p><p> 0.11.11</p> |
+|  [`listSelections()`](Editor/listSelections) | <code>abstract</code> | <p>Get the list of selections if multiple cursors are active.</p><p> 0.11.11</p> |
+|  [`offsetToPos(offset)`](Editor/offsetToPos) | <code>abstract</code> | Convert an offset to a position. |
+|  [`posToOffset(pos)`](Editor/posToOffset) | <code>abstract</code> | Convert a position to an offset. |
+|  [`processLines(read, write, ignoreEmpty)`](Editor/processLines) |  | Process every line covered by the current selections. <code>read</code> is called for each line first, then <code>write</code> is called for each line to produce its change. |
+|  [`redo()`](Editor/redo) | <code>abstract</code> | <p>Redo the last action.</p><p> 0.11.11</p> |
+|  [`refresh()`](Editor/refresh) | <code>abstract</code> | <p>Force the editor to refresh and remeasure its content.</p><p> 0.11.11</p> |
+|  [`replaceRange(replacement, from, to, origin)`](Editor/replaceRange) | <code>abstract</code> | Replace the text between two positions. |
 |  [`replaceSelection(replacement, origin)`](Editor/replaceSelection) | <code>abstract</code> |  0.11.11 |
-|  [`scrollIntoView(range, center)`](Editor/scrollIntoView) | <code>abstract</code> |  0.13.0 |
-|  [`scrollTo(x, y)`](Editor/scrollTo) | <code>abstract</code> |  0.11.11 |
-|  [`setCursor(pos, ch)`](Editor/setCursor) |  |  0.11.11 |
-|  [`setLine(n, text)`](Editor/setLine) |  |  0.11.11 |
-|  [`setSelection(anchor, head)`](Editor/setSelection) | <code>abstract</code> |  0.11.11 |
-|  [`setSelections(ranges, main)`](Editor/setSelections) | <code>abstract</code> |  0.12.11 |
-|  [`setValue(content)`](Editor/setValue) | <code>abstract</code> |  0.11.11 |
-|  [`somethingSelected()`](Editor/somethingSelected) |  |  0.11.11 |
+|  [`scrollIntoView(range, center)`](Editor/scrollIntoView) | <code>abstract</code> | Scroll a range into view. |
+|  [`scrollTo(x, y)`](Editor/scrollTo) | <code>abstract</code> | Scroll to a specific position. |
+|  [`setCursor(pos, ch)`](Editor/setCursor) |  | Set the cursor position. |
+|  [`setLine(n, text)`](Editor/setLine) |  | Set the text at line index (0-based). |
+|  [`setSelection(anchor, head)`](Editor/setSelection) | <code>abstract</code> | Set the selection. |
+|  [`setSelections(ranges, main)`](Editor/setSelections) | <code>abstract</code> | Set the selections. |
+|  [`setValue(content)`](Editor/setValue) | <code>abstract</code> | Set the content of the editor. |
+|  [`somethingSelected()`](Editor/somethingSelected) |  | <p>Check if there is a selection.</p><p> 0.11.11</p> |
 |  [`transaction(tx, origin)`](Editor/transaction) | <code>abstract</code> |  0.13.0 |
-|  [`undo()`](Editor/undo) | <code>abstract</code> |  0.11.11 |
-|  [`wordAt(pos)`](Editor/wordAt) | <code>abstract</code> |  0.11.11 |
+|  [`undo()`](Editor/undo) | <code>abstract</code> | <p>Undo the last action.</p><p> 0.11.11</p> |
+|  [`wordAt(pos)`](Editor/wordAt) | <code>abstract</code> | Get the word at a specific position. |
 

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## TAbstractFile.parent property
 
+The parent folder of the file.
+
  0.9.7
 
 **Signature:**

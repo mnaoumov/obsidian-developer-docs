@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Workspace.getLeftLeaf() method
 
-Create a new leaf inside the left sidebar.
+Create a new leaf inside the left sidedock.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ getLeftLeaf(split: boolean): WorkspaceLeaf | null;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>split</code> | <code>boolean</code> | <p>Should the existing split be split up?</p><p> 0.9.7</p> |
+|  <code>split</code> | <code>boolean</code> | <p>Whether to create the leaf in a new tab group instead of as a new tab in the existing one.</p><p> 0.9.7</p> |
 
 **Returns:**
 

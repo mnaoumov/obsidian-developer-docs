@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## View.getDisplayText() method
 
+Get the display text of the view.
+
  0.9.7
 
 **Signature:**

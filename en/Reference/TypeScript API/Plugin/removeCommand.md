@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Manually remove a command from the list of global commands. This should not be needed unless your plugin registers commands dynamically.
 
- 1.7.2
-
 **Signature:**
 
 ```typescript
@@ -23,7 +21,7 @@ removeCommand(commandId: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>commandId</code> | <code>string</code> |  |
+|  <code>commandId</code> | <code>string</code> | <p>The ID you passed to , without the plugin ID prefix.</p><p> 1.7.2</p> |
 
 **Returns:**
 

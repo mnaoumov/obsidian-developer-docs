@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## HoverParent interface
 
+An object that can own a hover popover.
+
  0.11.13
 
 **Signature:**
@@ -21,5 +23,5 @@ export interface HoverParent
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`hoverPopover`](HoverParent/hoverPopover) |  | [`HoverPopover`](HoverPopover)<code> &#124; null</code> |  0.11.13 |
+|  [`hoverPopover`](HoverParent/hoverPopover) |  | [`HoverPopover`](HoverPopover)<code> &#124; null</code> | <p>The hover popover currently owned by this parent, if any.</p><p> 0.11.13</p> |
 

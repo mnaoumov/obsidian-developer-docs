@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceRibbon class
 
+The ribbon, which shows action icons along the side of the workspace.
 
 **Signature:**
 

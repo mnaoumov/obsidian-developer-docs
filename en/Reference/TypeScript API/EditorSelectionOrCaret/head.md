@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorSelectionOrCaret.head property
 
+The position of the cursor, where the selection ends. If omitted, this represents a caret at `anchor`<!-- -->.
 
 **Signature:**
 

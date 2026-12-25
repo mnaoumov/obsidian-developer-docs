@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Plugin.manifest property
 
+The plugin manifest.
+
  0.9.7
 
 **Signature:**

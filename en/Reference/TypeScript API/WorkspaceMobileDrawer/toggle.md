@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceMobileDrawer.toggle() method
 
+Expand the mobile drawer if it is collapsed, or collapse it otherwise.
 
 **Signature:**
 

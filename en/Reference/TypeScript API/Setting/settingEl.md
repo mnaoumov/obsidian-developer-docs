@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Setting.settingEl property
 
+The root element of the setting.
+
  0.9.7
 
 **Signature:**

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## CapacitorAdapter.getFullPath() method
 
- 1.7.2
+Gets the absolute path of a file on the device.
 
 **Signature:**
 
@@ -21,9 +21,17 @@ getFullPath(normalizedPath: string): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>normalizedPath</code> | <code>string</code> |  |
+|  <code>normalizedPath</code> | <code>string</code> | The path of the file in the vault. |
 
 **Returns:**
 
 `string`
+
+## Example
+
+
+```ts
+console.log(adapter.getFullPath('foo/bar.md')); // /storage/emulated/0/path/to/vault/foo/bar.md
+```
+ 1.7.2
 

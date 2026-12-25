@@ -9,9 +9,18 @@ cssclasses: hide-title
 
 ## RequestUrlResponse.headers property
 
+The response headers.
 
 **Signature:**
 
 ```typescript
 headers: Record<string, string>;
 ```
+
+## Example
+
+
+```ts
+{ 'Content-Type': 'application/json' }
+```
+

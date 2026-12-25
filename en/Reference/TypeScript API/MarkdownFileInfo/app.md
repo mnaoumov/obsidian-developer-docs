@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownFileInfo.app property
 
+The app instance.
 
 **Signature:**
 

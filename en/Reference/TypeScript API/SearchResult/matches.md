@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## SearchResult.matches property
 
+The matched text ranges.
 
 **Signature:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## KeymapEventHandler interface
 
+A keymap event handler registered with [Scope.register()](Scope/register)<!-- -->.
 
 **Signature:**
 
@@ -21,7 +22,7 @@ export interface KeymapEventHandler extends KeymapInfo
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`key`](KeymapInfo/key) |  | <code>string &#124; null</code> | <p> 0.10.4</p><p>(Inherited from [KeymapInfo](KeymapInfo)<!-- -->)</p> |
-|  [`modifiers`](KeymapInfo/modifiers) |  | <code>string &#124; null</code> | <p> 0.10.4</p><p>(Inherited from [KeymapInfo](KeymapInfo)<!-- -->)</p> |
-|  [`scope`](KeymapEventHandler/scope) |  | [`Scope`](Scope) |  |
+|  [`key`](KeymapInfo/key) |  | <code>string &#124; null</code> | <p>The main key of the key combination.</p><p> 0.10.4</p><p>(Inherited from [KeymapInfo](KeymapInfo)<!-- -->)</p> |
+|  [`modifiers`](KeymapInfo/modifiers) |  | <code>string &#124; null</code> | <p>The modifier keys of the key combination, separated by commas, such as <code>'Mod,Shift'</code>.</p><p> 0.10.4</p><p>(Inherited from [KeymapInfo](KeymapInfo)<!-- -->)</p> |
+|  [`scope`](KeymapEventHandler/scope) |  | [`Scope`](Scope) | The scope that the handler is registered in. |
 

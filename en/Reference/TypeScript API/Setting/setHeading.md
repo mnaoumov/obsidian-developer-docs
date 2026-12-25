@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Setting.setHeading() method
 
+Make the setting a heading.
+
  0.9.16
 
 **Signature:**

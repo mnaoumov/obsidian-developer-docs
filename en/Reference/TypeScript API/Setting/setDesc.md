@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Setting.setDesc() method
 
- 0.9.7
+Set the description of the setting.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setDesc(desc: string | DocumentFragment): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>desc</code> | <code>string &#124; </code><code>DocumentFragment</code> |  |
+|  <code>desc</code> | <code>string &#124; </code><code>DocumentFragment</code> | <p>The description.</p><p> 0.9.7</p> |
 
 **Returns:**
 

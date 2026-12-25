@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Registers a callback to handle when a suggestion is selected by the user.
 
- 1.4.10
-
 **Signature:**
 
 ```typescript
@@ -23,7 +21,7 @@ onSelect(callback: (value: T, evt: MouseEvent | KeyboardEvent) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>callback</code> | <code>(value: T, evt: </code><code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code><code>) =&gt; any</code> |  |
+|  <code>callback</code> | <code>(value: T, evt: </code><code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code><code>) =&gt; any</code> | <p>Called with the selected suggestion.</p><p> 1.4.10</p> |
 
 **Returns:**
 

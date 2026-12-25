@@ -9,9 +9,19 @@ cssclasses: hide-title
 
 ## RequestUrlParam.method property
 
+The HTTP method.
 
 **Signature:**
 
 ```typescript
 method?: string;
 ```
+
+## Example 1
+
+'GET'
+
+## Example 2
+
+'POST'
+

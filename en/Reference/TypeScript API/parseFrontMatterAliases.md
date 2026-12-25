@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## parseFrontMatterAliases() function
 
+Gets the aliases from the frontmatter object.
 
 **Signature:**
 
@@ -20,9 +21,19 @@ export function parseFrontMatterAliases(frontmatter: any | null): string[] | nul
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>frontmatter</code> | <code>any &#124; null</code> |  |
+|  <code>frontmatter</code> | <code>any &#124; null</code> | The frontmatter object. |
 
 **Returns:**
 
 `string[] | null`
+
+The aliases, or `null` if there are none.
+
+## Example
+
+
+```ts
+console.log(parseFrontMatterAliases({ aliases: ['foo', 'bar'] })); // ['foo', 'bar']
+console.log(parseFrontMatterAliases({ aliases: 'baz' })); // ['baz']
+```
 

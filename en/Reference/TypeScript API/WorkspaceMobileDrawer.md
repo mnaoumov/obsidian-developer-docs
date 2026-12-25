@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## WorkspaceMobileDrawer class
 
+The mobile version of [WorkspaceSidedock](WorkspaceSidedock)<!-- -->, shown as a drawer.
+
  1.6.6
 
 **Signature:**
@@ -22,21 +24,21 @@ export class WorkspaceMobileDrawer extends WorkspaceParent
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`collapsed`](WorkspaceMobileDrawer/collapsed) |  | <code>boolean</code> |  |
-|  [`parent`](WorkspaceMobileDrawer/parent) |  | [`WorkspaceParent`](WorkspaceParent) |  |
+|  [`collapsed`](WorkspaceMobileDrawer/collapsed) |  | <code>boolean</code> | Whether the mobile drawer is collapsed. |
+|  [`parent`](WorkspaceMobileDrawer/parent) |  | [`WorkspaceParent`](WorkspaceParent) | The parent of this drawer. |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`collapse()`](WorkspaceMobileDrawer/collapse) |  |  |
-|  [`expand()`](WorkspaceMobileDrawer/expand) |  |  |
+|  [`collapse()`](WorkspaceMobileDrawer/collapse) |  | Collapse the mobile drawer. |
+|  [`expand()`](WorkspaceMobileDrawer/expand) |  | Expand the mobile drawer. |
 |  [`getContainer()`](WorkspaceItem/getContainer) |  | <p>Get the root container parent item, which can be one of: - [WorkspaceRoot](WorkspaceRoot) - [WorkspaceWindow](WorkspaceWindow)</p><p> 0.15.4</p><p>(Inherited from [WorkspaceItem](WorkspaceItem)<!-- -->)</p> |
-|  [`getRoot()`](WorkspaceItem/getRoot) |  | <p> 0.10.2</p><p>(Inherited from [WorkspaceItem](WorkspaceItem)<!-- -->)</p> |
-|  [`off(name, callback)`](Events/off) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
-|  [`offref(ref)`](Events/offref) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
-|  [`on(name: string, callback, ctx)`](Events/on) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
-|  [`toggle()`](WorkspaceMobileDrawer/toggle) |  |  |
-|  [`trigger(name, data)`](Events/trigger) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
-|  [`tryTrigger(evt, args)`](Events/tryTrigger) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`getRoot()`](WorkspaceItem/getRoot) |  | <p>Get the root container that this item is in.</p><p> 0.10.2</p><p>(Inherited from [WorkspaceItem](WorkspaceItem)<!-- -->)</p> |
+|  [`off(name, callback)`](Events/off) |  | <p>Remove an event listener.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`offref(ref)`](Events/offref) |  | <p>Remove an event listener by reference.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`on(name: string, callback, ctx)`](Events/on) |  | <p>Add an event listener.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`toggle()`](WorkspaceMobileDrawer/toggle) |  | Expand the mobile drawer if it is collapsed, or collapse it otherwise. |
+|  [`trigger(name, data)`](Events/trigger) |  | <p>Trigger an event, executing all the listeners in order even if some of them throw an error.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`tryTrigger(evt, args)`](Events/tryTrigger) |  | <p>Call a single event listener. If the listener throws, the error is rethrown asynchronously so it doesn't interrupt the caller.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
 

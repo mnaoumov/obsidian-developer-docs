@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## MomentFormatComponent.setValue() method
 
- 0.9.7
+Sets the format string and updates the sample.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setValue(value: string): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>value</code> | <code>string</code> |  |
+|  <code>value</code> | <code>string</code> | <p>The <code>Moment.js</code> format string.</p><p> 0.9.7</p> |
 
 **Returns:**
 

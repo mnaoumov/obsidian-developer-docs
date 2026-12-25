@@ -9,9 +9,18 @@ cssclasses: hide-title
 
 ## ReferenceLinkCache.id property
 
+The reference ID.
 
 **Signature:**
 
 ```typescript
 id: string;
 ```
+
+## Example
+
+
+```ts
+console.log(referenceLinkCache.id); // google
+```
+

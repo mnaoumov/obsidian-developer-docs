@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Editor.getScrollInfo() method
 
+Get the scroll info (horizontal and vertical scroll positions).
+
  0.11.11
 
 **Signature:**

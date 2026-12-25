@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownView.currentMode property
 
+The current mode.
 
 **Signature:**
 

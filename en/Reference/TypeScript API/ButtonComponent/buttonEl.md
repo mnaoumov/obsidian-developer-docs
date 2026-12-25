@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## ButtonComponent.buttonEl property
 
+The `<button>` element.
+
  0.9.7
 
 **Signature:**

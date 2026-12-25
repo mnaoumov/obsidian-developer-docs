@@ -14,14 +14,14 @@ cssclasses: hide-title
 **Signature:**
 
 ```typescript
-addClass(cls: string): this;
+addClass(...classes: string[]): this;
 ```
 
 ## Parameters
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cls</code> | <code>string</code> |  |
+|  <code>classes</code> | <code>string[]</code> |  |
 
 **Returns:**
 

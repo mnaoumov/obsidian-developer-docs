@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## View.getEphemeralState() method
 
+Get the ephemeral state of the view.
+
  0.9.7
 
 **Signature:**

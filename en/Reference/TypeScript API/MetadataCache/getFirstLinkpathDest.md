@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Get the best match for a linkpath.
 
- 0.12.5
-
 **Signature:**
 
 ```typescript
@@ -23,10 +21,20 @@ getFirstLinkpathDest(linkpath: string, sourcePath: string): TFile | null;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>linkpath</code> | <code>string</code> |  |
-|  <code>sourcePath</code> | <code>string</code> |  |
+|  <code>linkpath</code> | <code>string</code> | The linkpath. |
+|  <code>sourcePath</code> | <code>string</code> | The path of the file containing the link, used to resolve relative links. |
 
 **Returns:**
 
 [`TFile`](TFile)` | null`
+
+The file, or `null` if no file matches.
+
+## Example
+
+
+```ts
+console.log(metadataCache.getFirstLinkpathDest('foo/bar', 'baz/qux.md')); // `TFile` with path: 'baz/foo/bar.md' or 'some/other/path/foo/bar.md'
+```
+ 0.12.5
 

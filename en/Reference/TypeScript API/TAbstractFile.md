@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## TAbstractFile class
 
-This can be either a `TFile` or a `TFolder`<!-- -->.
+This can be either a [TFile](TFile) or a [TFolder](TFolder)<!-- -->.
 
  0.9.7
 
@@ -23,8 +23,8 @@ export abstract class TAbstractFile
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`name`](TAbstractFile/name) |  | <code>string</code> |  0.9.7 |
-|  [`parent`](TAbstractFile/parent) |  | [`TFolder`](TFolder)<code> &#124; null</code> |  0.9.7 |
-|  [`path`](TAbstractFile/path) |  | <code>string</code> |  0.9.7 |
-|  [`vault`](TAbstractFile/vault) |  | [`Vault`](Vault) |  0.9.7 |
+|  [`name`](TAbstractFile/name) |  | <code>string</code> | <p>The name of the file.</p><p> 0.9.7</p> |
+|  [`parent`](TAbstractFile/parent) |  | [`TFolder`](TFolder)<code> &#124; null</code> | <p>The parent folder of the file.</p><p> 0.9.7</p> |
+|  [`path`](TAbstractFile/path) |  | <code>string</code> | <p>The path of the file.</p><p> 0.9.7</p> |
+|  [`vault`](TAbstractFile/vault) |  | [`Vault`](Vault) | <p>The vault.</p><p> 0.9.7</p> |
 

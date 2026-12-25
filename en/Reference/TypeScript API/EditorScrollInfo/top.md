@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorScrollInfo.top property
 
+The vertical scroll position.
 
 **Signature:**
 

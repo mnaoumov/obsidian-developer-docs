@@ -9,9 +9,7 @@ cssclasses: hide-title
 
 ## Setting.then() method
 
-Facilitates chaining
-
- 0.9.20
+Facilitates chaining.
 
 **Signature:**
 
@@ -23,9 +21,19 @@ then(cb: (setting: this) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>(setting: this) =&gt; any</code> |  |
+|  <code>cb</code> | <code>(setting: this) =&gt; any</code> | Called with this setting. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+setting.then((x) => {
+    x.setName('foo');
+});
+```
+ 0.9.20
 

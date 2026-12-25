@@ -23,11 +23,18 @@ fileToLinktext(file: TFile, sourcePath: string, omitMdExtension?: boolean): stri
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TFile`](TFile) |  |
-|  <code>sourcePath</code> | <code>string</code> |  |
-|  <code>omitMdExtension</code> | <code>boolean</code> | _(Optional)_ |
+|  <code>file</code> | [`TFile`](TFile) | The file. |
+|  <code>sourcePath</code> | <code>string</code> | The path of the file where the link will be inserted, used to generate relative paths. |
+|  <code>omitMdExtension</code> | <code>boolean</code> | _(Optional)_ Whether to omit the <code>.md</code> extension. |
 
 **Returns:**
 
 `string`
+
+## Example
+
+
+```ts
+console.log(metadataCache.fileToLinktext(file, 'baz/qux.md')); // 'bar' or 'foo/bar' depending on whether the file name is unique
+```
 

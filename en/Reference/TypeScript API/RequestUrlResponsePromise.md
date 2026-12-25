@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## RequestUrlResponsePromise interface
 
+The promise returned by the [requestUrl()](requestUrl) function, with shortcuts to the body of the response.
 
 **Signature:**
 
@@ -23,7 +24,7 @@ _(Some inherited members may not be shown because they are not represented in th
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`arrayBuffer`](RequestUrlResponsePromise/arrayBuffer) |  | <code>Promise</code><code>&lt;</code><code>ArrayBuffer</code><code>&gt;</code> |  |
-|  [`json`](RequestUrlResponsePromise/json) |  | <code>Promise</code><code>&lt;any&gt;</code> |  |
-|  [`text`](RequestUrlResponsePromise/text) |  | <code>Promise</code><code>&lt;string&gt;</code> |  |
+|  [`arrayBuffer`](RequestUrlResponsePromise/arrayBuffer) |  | <code>Promise</code><code>&lt;</code><code>ArrayBuffer</code><code>&gt;</code> | The body as an <code>ArrayBuffer</code>. |
+|  [`json`](RequestUrlResponsePromise/json) |  | <code>Promise</code><code>&lt;any&gt;</code> | The body, parsed as JSON. |
+|  [`text`](RequestUrlResponsePromise/text) |  | <code>Promise</code><code>&lt;string&gt;</code> | The body as a string. |
 

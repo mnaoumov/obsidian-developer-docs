@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## ValueComponent.getValue() method
 
+Get the value of the component.
+
  0.9.7
 
 **Signature:**

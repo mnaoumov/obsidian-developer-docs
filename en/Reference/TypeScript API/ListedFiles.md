@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## ListedFiles interface
 
+The contents of a folder.
 
 **Signature:**
 
@@ -20,6 +21,6 @@ export interface ListedFiles
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`files`](ListedFiles/files) |  | <code>string[]</code> |  |
-|  [`folders`](ListedFiles/folders) |  | <code>string[]</code> |  |
+|  [`files`](ListedFiles/files) |  | <code>string[]</code> | The vault absolute paths of the files directly in the folder. |
+|  [`folders`](ListedFiles/folders) |  | <code>string[]</code> | The vault absolute paths of the folders directly in the folder. |
 

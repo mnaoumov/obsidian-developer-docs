@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.processLines() method
 
- 0.13.26
+Process every line covered by the current selections. `read` is called for each line first, then `write` is called for each line to produce its change.
 
 **Signature:**
 
@@ -21,11 +21,22 @@ processLines<T>(read: (line: number, lineText: string) => T | null, write: (line
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>read</code> | <code>(line: number, lineText: string) =&gt; T &#124; null</code> |  |
-|  <code>write</code> | <code>(line: number, lineText: string, value: T &#124; null) =&gt; </code>[`EditorChange`](EditorChange)<code> &#124; void</code> |  |
-|  <code>ignoreEmpty</code> | <code>boolean</code> | _(Optional)_ |
+|  <code>read</code> | <code>(line: number, lineText: string) =&gt; T &#124; null</code> | Computes a value for a line. |
+|  <code>write</code> | <code>(line: number, lineText: string, value: T &#124; null) =&gt; </code>[`EditorChange`](EditorChange)<code> &#124; void</code> | Computes the change for a line, given its value. Return nothing to leave the line unchanged. |
+|  <code>ignoreEmpty</code> | <code>boolean</code> | _(Optional)_ Whether to skip empty lines when multiple lines are selected. |
 
 **Returns:**
 
 `void`
+
+## Example
+
+
+```ts
+editor.processLines(
+    (line, lineText) => lineText.startsWith('- '),
+    (line, lineText, isListItem) => isListItem ? undefined : { from: { line, ch: 0 }, text: '- ' },
+);
+```
+ 0.13.26
 

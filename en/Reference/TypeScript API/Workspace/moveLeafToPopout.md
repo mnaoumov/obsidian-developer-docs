@@ -21,8 +21,8 @@ moveLeafToPopout(leaf: WorkspaceLeaf, data?: WorkspaceWindowInitData): Workspace
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) |  |
-|  <code>data</code> | [`WorkspaceWindowInitData`](WorkspaceWindowInitData) | _(Optional)_ |
+|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) | The leaf. |
+|  <code>data</code> | [`WorkspaceWindowInitData`](WorkspaceWindowInitData) | _(Optional)_ The size and position of the popout window. |
 
 **Returns:**
 
@@ -30,5 +30,7 @@ moveLeafToPopout(leaf: WorkspaceLeaf, data?: WorkspaceWindowInitData): Workspace
 
 ## Exceptions
 
-Error if the app does not support popout windows (i.e. on mobile or if Electron version is too old)  0.15.4
+Error if the app does not support popout windows (i.e. on mobile).
+
+ 0.15.4
 

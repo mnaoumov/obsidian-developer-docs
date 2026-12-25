@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## SuggestModal.renderSuggestion() method
 
- 1.5.7
+Render a suggestion.
 
 **Signature:**
 
@@ -21,10 +21,22 @@ abstract renderSuggestion(value: T, el: HTMLElement): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>value</code> | <code>T</code> |  |
-|  <code>el</code> | <code>HTMLElement</code> |  |
+|  <code>value</code> | <code>T</code> | The suggestion. |
+|  <code>el</code> | <code>HTMLElement</code> | The element to render into. |
 
 **Returns:**
 
 `void`
+
+## Example
+
+
+```ts
+class MySuggestModal extends SuggestModal<string> {
+    public override renderSuggestion(value: string, el: HTMLElement): void {
+        el.createEl('strong', { text: value });
+    }
+}
+```
+ 1.5.7
 

@@ -11,7 +11,7 @@ cssclasses: hide-title
 
 Called when a file has been indexed, and its (updated) cache is now available.
 
-Note: This is not called when a file is renamed for performance reasons. You must hook the vault rename event for those.
+Note: This is not called when a file is renamed for performance reasons. You must hook the  event for those.
 
 **Signature:**
 

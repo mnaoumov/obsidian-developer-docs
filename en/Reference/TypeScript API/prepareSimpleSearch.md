@@ -21,9 +21,11 @@ export function prepareSimpleSearch(query: string): (text: string) => SearchResu
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>query</code> | <code>string</code> | the space-separated words  fn - the callback function to apply the search on |
+|  <code>query</code> | <code>string</code> | the space-separated words. |
 
 **Returns:**
 
 `(text: string) => `[`SearchResult`](SearchResult)` | null`
+
+A function that runs the search on a text, returning the result or `null` if the text does not match.
 

@@ -9,7 +9,16 @@ cssclasses: hide-title
 
 ## CachedMetadata.sections property
 
-Sections are root level markdown blocks, which can be used to divide the document up.
+The sections of the note. Sections are root level Markdown blocks, which can be used to divide the document up.
+
+```markdown
+# Heading section
+
+Paragraph section
+
+> [!NOTE]
+> Callout section
+```
 
 **Signature:**
 

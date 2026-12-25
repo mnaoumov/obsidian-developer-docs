@@ -21,9 +21,13 @@ getLeafById(id: string): WorkspaceLeaf | null;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>id</code> | <code>string</code> | <p>id of the leaf to retrieve.</p><p> 1.5.1</p> |
+|  <code>id</code> | <code>string</code> | The leaf ID. |
 
 **Returns:**
 
 [`WorkspaceLeaf`](WorkspaceLeaf)` | null`
+
+The leaf, or `null` if no leaf has this ID.
+
+ 1.5.1
 

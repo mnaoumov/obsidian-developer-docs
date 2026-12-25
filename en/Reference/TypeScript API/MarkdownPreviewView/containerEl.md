@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownPreviewView.containerEl property
 
+The container element.
 
 **Signature:**
 

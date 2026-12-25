@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Stat.type property
 
+Whether this is a file or a folder.
 
 **Signature:**
 

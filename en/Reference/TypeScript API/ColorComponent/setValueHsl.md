@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## ColorComponent.setValueHsl() method
 
- 1.0.0
+Set the current value of the color picker as an HSL object.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setValueHsl(hsl: HSL): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>hsl</code> | [`HSL`](HSL) |  |
+|  <code>hsl</code> | [`HSL`](HSL) | <p>The color.</p><p> 1.0.0</p> |
 
 **Returns:**
 

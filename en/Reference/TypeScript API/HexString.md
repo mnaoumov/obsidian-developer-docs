@@ -9,10 +9,18 @@ cssclasses: hide-title
 
 ## HexString type
 
-Hex strings are 6-digit hash-prefixed rgb strings in lowercase form. Example: \#ffffff
+Hex strings are 6-digit hash-prefixed rgb strings in lowercase form.
 
 **Signature:**
 
 ```typescript
 export type HexString = string;
 ```
+
+## Example
+
+
+```ts
+const hexString: HexString = '#ffffff';
+```
+

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownEditView.getSelection() method
 
+Get the selected text.
 
 **Signature:**
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Workspace.createLeafBySplit() method
 
- 0.9.7
+Create a new leaf by splitting an existing leaf.
 
 **Signature:**
 
@@ -21,9 +21,9 @@ createLeafBySplit(leaf: WorkspaceLeaf, direction?: SplitDirection, before?: bool
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) |  |
-|  <code>direction</code> | [`SplitDirection`](SplitDirection) | _(Optional)_ |
-|  <code>before</code> | <code>boolean</code> | _(Optional)_ |
+|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) | The leaf. |
+|  <code>direction</code> | [`SplitDirection`](SplitDirection) | _(Optional)_ The direction to split in. |
+|  <code>before</code> | <code>boolean</code> | <p>_(Optional)_ Whether to place the new leaf before the existing leaf.</p><p> 0.9.7</p> |
 
 **Returns:**
 

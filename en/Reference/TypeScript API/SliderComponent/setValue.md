@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## SliderComponent.setValue() method
 
- 0.9.7
+Set the value of the slider.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setValue(value: number): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>value</code> | <code>number</code> |  |
+|  <code>value</code> | <code>number</code> | <p>The value.</p><p> 0.9.7</p> |
 
 **Returns:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## DataAdapter.getName() method
 
+Gets the name of the vault.
 
 **Signature:**
 

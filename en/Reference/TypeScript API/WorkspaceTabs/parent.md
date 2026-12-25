@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceTabs.parent property
 
+The parent of this tab group.
 
 **Signature:**
 

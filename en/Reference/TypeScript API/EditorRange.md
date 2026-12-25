@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## EditorRange interface
 
+Represents a range in the editor.
+
  0.12.11
 
 **Signature:**
@@ -21,6 +23,6 @@ export interface EditorRange
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`from`](EditorRange/from) |  | [`EditorPosition`](EditorPosition) |  |
-|  [`to`](EditorRange/to) |  | [`EditorPosition`](EditorPosition) |  |
+|  [`from`](EditorRange/from) |  | [`EditorPosition`](EditorPosition) | The start position. |
+|  [`to`](EditorRange/to) |  | [`EditorPosition`](EditorPosition) | The end position. |
 

@@ -9,6 +9,13 @@ cssclasses: hide-title
 
 ## ReferenceLinkCache interface
 
+A reference link in the note.
+
+```markdown
+[google]
+
+[google]: https://google.com
+```
  1.8.7
 
 **Signature:**
@@ -22,7 +29,7 @@ export interface ReferenceLinkCache extends CacheItem
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`id`](ReferenceLinkCache/id) |  | <code>string</code> |  |
-|  [`link`](ReferenceLinkCache/link) |  | <code>string</code> |  |
+|  [`id`](ReferenceLinkCache/id) |  | <code>string</code> | The reference ID. |
+|  [`link`](ReferenceLinkCache/link) |  | <code>string</code> | The link destination. |
 |  [`position`](CacheItem/position) |  | [`Pos`](Pos) | <p>Position of this item in the note.</p><p>(Inherited from [CacheItem](CacheItem)<!-- -->)</p> |
 

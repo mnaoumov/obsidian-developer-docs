@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Workspace.activeEditor property
 
-A component managing the current editor. This can be null if the active view has no editor.
+A component managing the current editor. This can be `null` if the active view has no editor.
 
 **Signature:**
 

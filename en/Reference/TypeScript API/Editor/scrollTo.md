@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.scrollTo() method
 
- 0.11.11
+Scroll to a specific position.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ abstract scrollTo(x?: number | null, y?: number | null): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>x</code> | <code>number &#124; null</code> | _(Optional)_ |
-|  <code>y</code> | <code>number &#124; null</code> | _(Optional)_ |
+|  <code>x</code> | <code>number &#124; null</code> | _(Optional)_ The horizontal scroll position. |
+|  <code>y</code> | <code>number &#124; null</code> | <p>_(Optional)_ The vertical scroll position.</p><p> 0.11.11</p> |
 
 **Returns:**
 

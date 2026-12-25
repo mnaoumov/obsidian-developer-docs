@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## View.getState() method
 
+Get the state of the view.
+
  0.9.7
 
 **Signature:**

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorScrollInfo.clientHeight property
 
+The height of the visible area of the editor.
 
 **Signature:**
 

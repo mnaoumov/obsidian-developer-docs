@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Modal.titleEl property
 
+The title element.
 
 **Signature:**
 

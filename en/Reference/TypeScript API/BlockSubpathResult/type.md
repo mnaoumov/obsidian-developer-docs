@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## BlockSubpathResult.type property
 
+The type of the subpath result.
 
 **Signature:**
 

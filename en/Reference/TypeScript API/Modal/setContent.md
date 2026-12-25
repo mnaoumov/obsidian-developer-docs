@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Modal.setContent() method
 
+Set the content of the modal.
 
 **Signature:**
 
@@ -20,9 +21,20 @@ setContent(content: string | DocumentFragment): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>content</code> | <code>string &#124; </code><code>DocumentFragment</code> |  |
+|  <code>content</code> | <code>string &#124; </code><code>DocumentFragment</code> | The content. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+modal.setContent('foo');
+
+const fragment = createFragment();
+fragment.createEl('strong', { text: 'foo' });
+modal.setContent(fragment);
+```
 

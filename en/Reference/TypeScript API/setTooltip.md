@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## setTooltip() function
 
+Set a tooltip on an element.
+
 **Signature:**
 
 ```typescript
@@ -19,9 +21,9 @@ export function setTooltip(el: HTMLElement, tooltip: string, options?: TooltipOp
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>el</code> | <code>HTMLElement</code> | The element to show the tooltip on |
-|  <code>tooltip</code> | <code>string</code> | The tooltip text to show |
-|  <code>options</code> | [`TooltipOptions`](TooltipOptions) | _(Optional)_  1.4.4 |
+|  <code>el</code> | <code>HTMLElement</code> | The element. |
+|  <code>tooltip</code> | <code>string</code> | The tooltip text. |
+|  <code>options</code> | [`TooltipOptions`](TooltipOptions) | <p>_(Optional)_ The tooltip options.</p><p> 1.4.4</p> |
 
 **Returns:**
 

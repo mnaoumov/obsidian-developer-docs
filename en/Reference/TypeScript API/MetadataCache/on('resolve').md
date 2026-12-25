@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## MetadataCache.on('resolve') method
 
-Called when a file has been resolved for `resolvedLinks` and `unresolvedLinks`<!-- -->. This happens sometimes after a file has been indexed.
+Called when a file has been resolved for [MetadataCache.resolvedLinks](MetadataCache/resolvedLinks) and [MetadataCache.unresolvedLinks](MetadataCache/unresolvedLinks)<!-- -->. This happens sometimes after a file has been indexed.
 
 **Signature:**
 

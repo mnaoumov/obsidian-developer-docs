@@ -24,11 +24,19 @@ export function parseLinktext(linktext: string): {
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>linktext</code> | <code>string</code> | A wikilink without the leading \[\[ and trailing \]\] |
+|  <code>linktext</code> | <code>string</code> | A wikilink without the leading \[\[ and trailing \]\]. |
 
 **Returns:**
 
 `{     path: string;     subpath: string; }`
 
-filepath and subpath (subpath can refer either to a block id, or a heading)
+The file path and subpath (subpath can refer either to a block id, or a heading).
+
+## Example
+
+
+```ts
+console.log(parseLinktext('foo')); // { path: 'foo', subpath: '' }
+console.log(parseLinktext('foo#bar')); // { path: 'foo', subpath: '#bar' }
+```
 

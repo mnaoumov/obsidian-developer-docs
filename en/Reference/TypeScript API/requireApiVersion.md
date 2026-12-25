@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## requireApiVersion() function
 
-Returns true if the API version is equal or higher than the requested version. Use this to limit functionality that require specific API versions to avoid crashing on older Obsidian builds.
+Returns `true` if the API version is equal to or higher than the requested version. Use this to limit functionality that require specific API versions to avoid crashing on older Obsidian builds.
 
 **Signature:**
 
@@ -21,9 +21,16 @@ export function requireApiVersion(version: string): boolean;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>version</code> | <code>string</code> |  |
+|  <code>version</code> | <code>string</code> | The minimum version. |
 
 **Returns:**
 
 `boolean`
+
+## Example
+
+
+```ts
+console.log(requireApiVersion('1.0.0')); // true
+```
 

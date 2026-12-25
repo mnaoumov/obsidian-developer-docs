@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Workspace.on('editor-change') method
 
-Triggered when changes to an editor has been applied, either programmatically or from a user event.
+Triggered when changes to an editor have been applied, either programmatically or from a user event.
 
  1.1.1
 

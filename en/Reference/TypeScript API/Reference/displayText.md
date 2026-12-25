@@ -9,10 +9,30 @@ cssclasses: hide-title
 
 ## Reference.displayText property
 
-Available if title is different from link text, in the case of `[[page name|display name]]` this will return `display name`
+Display text of the link.
 
 **Signature:**
 
 ```typescript
 displayText?: string;
 ```
+
+## Example
+
+For the following links:
+
+```md
+[[foo|bar]]
+[[foo]]
+[foo](bar)
+![](bar.jpg)
+```
+`displayText` will be:
+
+```
+'bar'
+'foo'
+'foo'
+''
+```
+

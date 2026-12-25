@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownView class
 
+A view for Markdown files.
 
 **Signature:**
 
@@ -29,58 +30,58 @@ export class MarkdownView extends TextFileView implements MarkdownFileInfo
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`allowNoFile`](FileView/allowNoFile) |  | <code>boolean</code> | <p>(Inherited from [FileView](FileView)<!-- -->)</p> |
-|  [`app`](View/app) |  | [`App`](App) | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`containerEl`](View/containerEl) |  | <code>HTMLElement</code> | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`contentEl`](ItemView/contentEl) |  | <code>HTMLElement</code> | <p>(Inherited from [ItemView](ItemView)<!-- -->)</p> |
-|  [`currentMode`](MarkdownView/currentMode) |  | [`MarkdownSubView`](MarkdownSubView) |  |
-|  [`data`](TextFileView/data) |  | <code>string</code> | <p>In memory data</p><p> 0.10.12</p><p>(Inherited from [TextFileView](TextFileView)<!-- -->)</p> |
-|  [`editor`](MarkdownView/editor) |  | [`Editor`](Editor) |  |
-|  [`file`](FileView/file) |  | [`TFile`](TFile)<code> &#124; null</code> | <p>(Inherited from [FileView](FileView)<!-- -->)</p> |
+|  [`allowNoFile`](FileView/allowNoFile) |  | <code>boolean</code> | <p>Whether the view may be run without an attached file.</p><p>(Inherited from [FileView](FileView)<!-- -->)</p> |
+|  [`app`](View/app) |  | [`App`](App) | <p>The app instance.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`containerEl`](View/containerEl) |  | <code>HTMLElement</code> | <p>The container element.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`contentEl`](ItemView/contentEl) |  | <code>HTMLElement</code> | <p>The content element.</p><p>(Inherited from [ItemView](ItemView)<!-- -->)</p> |
+|  [`currentMode`](MarkdownView/currentMode) |  | [`MarkdownSubView`](MarkdownSubView) | The current mode. |
+|  [`data`](TextFileView/data) |  | <code>string</code> | <p>In-memory data.</p><p> 0.10.12</p><p>(Inherited from [TextFileView](TextFileView)<!-- -->)</p> |
+|  [`editor`](MarkdownView/editor) |  | [`Editor`](Editor) | The editor. |
+|  [`file`](FileView/file) |  | [`TFile`](TFile)<code> &#124; null</code> | <p>The file being viewed.</p><p>(Inherited from [FileView](FileView)<!-- -->)</p> |
 |  [`hoverPopover`](MarkdownView/hoverPopover) |  | [`HoverPopover`](HoverPopover)<code> &#124; null</code> |  |
-|  [`icon`](View/icon) |  | [`IconName`](IconName) | <p> 1.1.0</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`leaf`](View/leaf) |  | [`WorkspaceLeaf`](WorkspaceLeaf) | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`navigation`](FileView/navigation) |  | <code>boolean</code> | <p>File views can be navigated by default. </p><p>(Inherited from [FileView](FileView)<!-- -->)</p> |
-|  [`previewMode`](MarkdownView/previewMode) |  | [`MarkdownPreviewView`](MarkdownPreviewView) |  |
-|  [`requestSave`](TextFileView/requestSave) |  | <code>() =&gt; void</code> | <p>Debounced save in 2 seconds from now</p><p> 0.10.12</p><p>(Inherited from [TextFileView](TextFileView)<!-- -->)</p> |
+|  [`icon`](View/icon) |  | [`IconName`](IconName) | <p>The icon of the view.</p><p> 1.1.0</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`leaf`](View/leaf) |  | [`WorkspaceLeaf`](WorkspaceLeaf) | <p>The leaf that owns this view.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`navigation`](FileView/navigation) |  | <code>boolean</code> | <p>Whether the view should get replaced when following a link (<code>true</code> by default). </p><p>(Inherited from [FileView](FileView)<!-- -->)</p> |
+|  [`previewMode`](MarkdownView/previewMode) |  | [`MarkdownPreviewView`](MarkdownPreviewView) | The preview mode. |
+|  [`requestSave`](TextFileView/requestSave) |  | <code>() =&gt; void</code> | <p>Request a save, debounced by 2 seconds.</p><p> 0.10.12</p><p>(Inherited from [TextFileView](TextFileView)<!-- -->)</p> |
 |  [`scope`](View/scope) |  | [`Scope`](Scope)<code> &#124; null</code> | <p>Assign an optional scope to your view to register hotkeys for when the view is in focus.</p><p>(Inherited from [View](View)<!-- -->)</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`addAction(icon, title, callback)`](ItemView/addAction) |  | <p> 1.1.0</p><p>(Inherited from [ItemView](ItemView)<!-- -->)</p> |
-|  [`addChild(component)`](Component/addChild) |  | <p>Adds a child component, loading it if this component is loaded</p><p> 0.12.0</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`canAcceptExtension(extension)`](FileView/canAcceptExtension) |  | <p> 0.9.7</p><p>(Inherited from [FileView](FileView)<!-- -->)</p> |
+|  [`addAction(icon, title, callback)`](ItemView/addAction) |  | <p>Add an action to the item view.</p><p>(Inherited from [ItemView](ItemView)<!-- -->)</p> |
+|  [`addChild(component)`](Component/addChild) |  | <p>Adds a child component, loading it if this component is loaded.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`canAcceptExtension(extension)`](FileView/canAcceptExtension) |  | <p>Whether this file view can open a file with a specified extension.</p><p>(Inherited from [FileView](FileView)<!-- -->)</p> |
 |  [`clear()`](MarkdownView/clear) |  |  |
 |  [`getDisplayText()`](FileView/getDisplayText) |  | <p>(Inherited from [FileView](FileView)<!-- -->)</p> |
-|  [`getEphemeralState()`](View/getEphemeralState) |  | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`getIcon()`](View/getIcon) |  | <p> 1.1.0</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`getMode()`](MarkdownView/getMode) |  |  |
+|  [`getEphemeralState()`](View/getEphemeralState) |  | <p>Get the ephemeral state of the view.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`getIcon()`](View/getIcon) |  | <p>Get the icon of the view.</p><p> 1.1.0</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`getMode()`](MarkdownView/getMode) |  | Get the current mode of the Markdown view. |
 |  [`getState()`](FileView/getState) |  | <p>(Inherited from [FileView](FileView)<!-- -->)</p> |
 |  [`getViewData()`](MarkdownView/getViewData) |  |  |
 |  [`getViewType()`](MarkdownView/getViewType) |  |  |
-|  [`load()`](Component/load) |  | <p>Load this component and its children</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`onClose()`](View/onClose) | <code>protected</code> | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`load()`](Component/load) |  | <p>Load this component and its children.</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`onClose()`](View/onClose) | <code>protected</code> | <p>Called when the view is closed.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
 |  [`onload()`](FileView/onload) |  | <p>(Inherited from [FileView](FileView)<!-- -->)</p> |
-|  [`onLoadFile(file)`](TextFileView/onLoadFile) |  | <p> 0.10.12</p><p>(Inherited from [TextFileView](TextFileView)<!-- -->)</p> |
-|  [`onOpen()`](View/onOpen) | <code>protected</code> | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`onPaneMenu(menu, source)`](View/onPaneMenu) |  | <p>Populates the pane menu.</p><p>(Replaces the previously removed <code>onHeaderMenu</code> and <code>onMoreOptionsMenu</code>)</p><p> 0.15.3</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`onRename(file)`](FileView/onRename) |  | <p>(Inherited from [FileView](FileView)<!-- -->)</p> |
+|  [`onLoadFile(file)`](TextFileView/onLoadFile) |  | <p>Called when the file is loaded. Reads the file and passes its contents to [TextFileView.setViewData()](TextFileView/setViewData)<!-- -->.</p><p>(Inherited from [TextFileView](TextFileView)<!-- -->)</p> |
+|  [`onOpen()`](View/onOpen) | <code>protected</code> | <p>Called when the view is opened.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`onPaneMenu(menu, source)`](View/onPaneMenu) |  | <p>Populates the pane menu.</p><p>(Replaces the previously removed <code>onHeaderMenu</code> and <code>onMoreOptionsMenu</code>)</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`onRename(file)`](FileView/onRename) |  | <p>Called when the file is renamed.</p><p>(Inherited from [FileView](FileView)<!-- -->)</p> |
 |  [`onResize()`](View/onResize) |  | <p>Called when the size of this view is changed.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`onunload()`](Component/onunload) |  | <p>Override this to unload your component</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`onUnloadFile(file)`](TextFileView/onUnloadFile) |  | <p> 0.10.12</p><p>(Inherited from [TextFileView](TextFileView)<!-- -->)</p> |
-|  [`register(cb)`](Component/register) |  | <p>Registers a callback to be called when unloading</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent) |  | <p>Registers a DOM event to be detached when unloading</p><p> 0.14.8</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent_1) |  | <p>Registers a DOM event to be detached when unloading</p><p> 0.14.8</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent_2) |  | <p>Registers a DOM event to be detached when unloading</p><p> 0.14.8</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerEvent(eventRef)`](Component/registerEvent) |  | <p>Registers an event to be detached when unloading</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerInterval(id)`](Component/registerInterval) |  | <p>Registers an interval (from setInterval) to be cancelled when unloading Use  instead of  to avoid TypeScript confusing between NodeJS vs Browser API</p><p> 0.13.8</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`removeChild(component)`](Component/removeChild) |  | <p>Removes a child component, unloading it</p><p> 0.12.0</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`save(clear)`](TextFileView/save) |  | <p> 0.10.12</p><p>(Inherited from [TextFileView](TextFileView)<!-- -->)</p> |
-|  [`setEphemeralState(state)`](View/setEphemeralState) |  | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`onunload()`](Component/onunload) |  | <p>Override this to unload your component.</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`onUnloadFile(file)`](TextFileView/onUnloadFile) |  | <p>Called when the file is unloaded. Saves any unsaved changes first.</p><p>(Inherited from [TextFileView](TextFileView)<!-- -->)</p> |
+|  [`register(cb)`](Component/register) |  | <p>Registers a callback to be called when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent) |  | <p>Registers a DOM event to be detached when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent_1) |  | <p>Registers a DOM event to be detached when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent_2) |  | <p>Registers a DOM event to be detached when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerEvent(eventRef)`](Component/registerEvent) |  | <p>Registers an event to be detached when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerInterval(id)`](Component/registerInterval) |  | <p>Registers an interval (from setInterval) to be cancelled when unloading. Use  instead of  to avoid TypeScript confusing between NodeJS vs Browser API.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`removeChild(component)`](Component/removeChild) |  | <p>Removes a child component, unloading it.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`save(clear)`](TextFileView/save) |  | <p>Save the file.</p><p>(Inherited from [TextFileView](TextFileView)<!-- -->)</p> |
+|  [`setEphemeralState(state)`](View/setEphemeralState) |  | <p>Set the ephemeral state of the view.</p><p>(Inherited from [View](View)<!-- -->)</p> |
 |  [`setState(state, result)`](FileView/setState) |  | <p> 0.9.7</p><p>(Inherited from [FileView](FileView)<!-- -->)</p> |
 |  [`setViewData(data, clear)`](MarkdownView/setViewData) |  |  |
-|  [`showSearch(replace)`](MarkdownView/showSearch) |  |  |
-|  [`unload()`](Component/unload) |  | <p>Unload this component and its children</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`showSearch(replace)`](MarkdownView/showSearch) |  | Show the search bar in the current mode. |
+|  [`unload()`](Component/unload) |  | <p>Unload this component and its children.</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
 

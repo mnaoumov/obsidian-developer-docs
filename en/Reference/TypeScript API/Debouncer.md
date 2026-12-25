@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Debouncer interface
 
+A debouncer wrapper for a function.
 
 **Signature:**
 
@@ -21,5 +22,5 @@ export interface Debouncer<T extends unknown[], V>
 |  Method | Description |
 |  --- | --- |
 |  [`cancel()`](Debouncer/cancel) | Cancel any pending debounced function call. |
-|  [`run()`](Debouncer/run) | <p>If there is any pending function call, clear the timer and call the function immediately.</p><p> 1.4.4</p> |
+|  [`run()`](Debouncer/run) | If there is any pending function call, clear the timer and call the function immediately. |
 

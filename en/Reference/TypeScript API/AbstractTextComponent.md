@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## AbstractTextComponent class
 
+Component for a text input or text area.
+
  0.9.21
 
 **Signature:**
@@ -28,19 +30,19 @@ export class AbstractTextComponent<T extends HTMLInputElement | HTMLTextAreaElem
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
-|  [`inputEl`](AbstractTextComponent/inputEl) |  | <code>T</code> |  0.9.7 |
+|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p>Whether the component is disabled.</p><p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`inputEl`](AbstractTextComponent/inputEl) |  | <code>T</code> | <p>The input element.</p><p> 0.9.7</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`getValue()`](AbstractTextComponent/getValue) |  |  0.9.7 |
-|  [`onChange(callback)`](AbstractTextComponent/onChange) |  |  0.9.7 |
-|  [`onChanged()`](AbstractTextComponent/onChanged) |  |  0.9.21 |
-|  [`registerOptionListener(listeners, key)`](ValueComponent/registerOptionListener) |  | <p> 0.9.7</p><p>(Inherited from [ValueComponent](ValueComponent)<!-- -->)</p> |
-|  [`setDisabled(disabled)`](AbstractTextComponent/setDisabled) |  |  1.2.3 |
-|  [`setPlaceholder(placeholder)`](AbstractTextComponent/setPlaceholder) |  |  0.9.7 |
-|  [`setValue(value)`](AbstractTextComponent/setValue) |  |  0.9.7 |
-|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining</p><p> 0.9.7</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`getValue()`](AbstractTextComponent/getValue) |  | <p>Gets the value of the input element.</p><p> 0.9.7</p> |
+|  [`onChange(callback)`](AbstractTextComponent/onChange) |  | Set the callback to be called when the value changes. |
+|  [`onChanged()`](AbstractTextComponent/onChanged) |  | <p>Manually invokes the callback registered with <code>onChange</code>.</p><p> 0.9.21</p> |
+|  [`registerOptionListener(listeners, key)`](ValueComponent/registerOptionListener) |  | <p>Adds a function to <code>listeners</code> under <code>key</code> that gets the value of this component. If the function is called with a value, the component's value is set first.</p><p>(Inherited from [ValueComponent](ValueComponent)<!-- -->)</p> |
+|  [`setDisabled(disabled)`](AbstractTextComponent/setDisabled) |  | <p> 1.2.3</p> |
+|  [`setPlaceholder(placeholder)`](AbstractTextComponent/setPlaceholder) |  | Sets the placeholder of the input element. |
+|  [`setValue(value)`](AbstractTextComponent/setValue) |  | Sets the value of the input element. |
+|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining.</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 

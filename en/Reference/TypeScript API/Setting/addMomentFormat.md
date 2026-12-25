@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Setting.addMomentFormat() method
 
- 0.9.7
+Add a moment format component to the setting.
 
 **Signature:**
 
@@ -21,9 +21,19 @@ addMomentFormat(cb: (component: MomentFormatComponent) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>(component: </code>[`MomentFormatComponent`](MomentFormatComponent)<code>) =&gt; any</code> |  |
+|  <code>cb</code> | <code>(component: </code>[`MomentFormatComponent`](MomentFormatComponent)<code>) =&gt; any</code> | Called with the new component. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+setting.addMomentFormat((momentFormat) => {
+    momentFormat.setValue('YYYY-MM-DD');
+});
+```
+ 0.9.7
 

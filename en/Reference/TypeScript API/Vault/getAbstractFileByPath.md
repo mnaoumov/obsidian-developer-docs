@@ -27,7 +27,16 @@ getAbstractFileByPath(path: string): TAbstractFile | null;
 
 [`TAbstractFile`](TAbstractFile)` | null`
 
-the abstract file, if it's found.
+The file or folder, or `null` if it's not found.
 
+## Example
+
+
+```ts
+console.log(vault.getAbstractFileByPath('existent-file.md')); // TFile
+console.log(vault.getAbstractFileByPath('existent-folder')); // TFolder
+console.log(vault.getAbstractFileByPath('non-existent-file.md')); // null
+console.log(vault.getAbstractFileByPath('non-existent-folder')); // null
+```
  0.11.11
 

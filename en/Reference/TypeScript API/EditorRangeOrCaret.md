@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## EditorRangeOrCaret interface
 
+Represents a range or caret in the editor.
+
  0.12.11
 
 **Signature:**
@@ -21,6 +23,6 @@ export interface EditorRangeOrCaret
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`from`](EditorRangeOrCaret/from) |  | [`EditorPosition`](EditorPosition) |  |
-|  [`to?`](EditorRangeOrCaret/to) |  | [`EditorPosition`](EditorPosition) | _(Optional)_ |
+|  [`from`](EditorRangeOrCaret/from) |  | [`EditorPosition`](EditorPosition) | The start position. |
+|  [`to?`](EditorRangeOrCaret/to) |  | [`EditorPosition`](EditorPosition) | _(Optional)_ The end position. If omitted, this represents a caret at <code>from</code>. |
 

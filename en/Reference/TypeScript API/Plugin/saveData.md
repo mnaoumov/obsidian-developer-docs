@@ -21,7 +21,7 @@ saveData(data: any): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>data</code> | <code>any</code> |  |
+|  <code>data</code> | <code>any</code> | <p>The settings data.</p><p> 0.9.7</p> |
 
 **Returns:**
 

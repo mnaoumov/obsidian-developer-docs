@@ -9,7 +9,10 @@ cssclasses: hide-title
 
 ## Editor.getDoc() method
 
- 0.11.11
+> Warning: This API is now obsolete.
+> 
+> Use the editor directly. Kept for compatibility with CodeMirror 5.  0.11.11
+> 
 
 **Signature:**
 

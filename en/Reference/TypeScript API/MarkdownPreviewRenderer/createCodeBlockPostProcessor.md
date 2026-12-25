@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownPreviewRenderer.createCodeBlockPostProcessor() method
 
- 0.12.11
+Create a code block post processor.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ static createCodeBlockPostProcessor(language: string, handler: (source: string, 
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>language</code> | <code>string</code> |  |
-|  <code>handler</code> | <code>(source: string, el: </code><code>HTMLElement</code><code>, ctx: </code>[`MarkdownPostProcessorContext`](MarkdownPostProcessorContext)<code>) =&gt; </code><code>Promise</code><code>&lt;any&gt; &#124; void</code> |  |
+|  <code>language</code> | <code>string</code> | The language of the code block. |
+|  <code>handler</code> | <code>(source: string, el: </code><code>HTMLElement</code><code>, ctx: </code>[`MarkdownPostProcessorContext`](MarkdownPostProcessorContext)<code>) =&gt; </code><code>Promise</code><code>&lt;any&gt; &#124; void</code> | <p>Renders the code block, given its source, the element to render into, and the context.</p><p> 0.12.11</p> |
 
 **Returns:**
 

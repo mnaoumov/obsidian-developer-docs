@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorTransaction.replaceSelection property
 
+Text to replace the current selection with.
 
 **Signature:**
 

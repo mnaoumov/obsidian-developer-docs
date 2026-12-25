@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Instruction.purpose property
 
+The purpose of the command.
+
  0.9.20
 
 **Signature:**

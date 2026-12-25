@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## SliderComponent.setInstant() method
 
+Set whether the value should be updated while the slider is being dragged.
+
 **Signature:**
 
 ```typescript
@@ -19,7 +21,7 @@ setInstant(instant: boolean): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>instant</code> | <code>boolean</code> | <p>whether or not the value should get updated while the slider is dragging</p><p> 1.6.6</p> |
+|  <code>instant</code> | <code>boolean</code> | <p><code>true</code> to update the value while dragging.</p><p> 1.6.6</p> |
 
 **Returns:**
 

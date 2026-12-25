@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## FrontMatterInfo.frontmatter property
 
-String representation of the frontmatter
+String representation of the frontmatter.
 
 **Signature:**
 

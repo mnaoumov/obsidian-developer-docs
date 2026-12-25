@@ -9,9 +9,18 @@ cssclasses: hide-title
 
 ## HeadingCache.heading property
 
+The heading text.
 
 **Signature:**
 
 ```typescript
 heading: string;
 ```
+
+## Example
+
+
+```ts
+console.log(headingCache.heading); // foo
+```
+

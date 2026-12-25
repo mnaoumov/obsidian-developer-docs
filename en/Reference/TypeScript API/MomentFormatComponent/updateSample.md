@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## MomentFormatComponent.updateSample() method
 
+Updates the sample element with the current date in the selected format.
+
  0.9.7
 
 **Signature:**

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## SplitDirection type
 
+The direction to split a leaf in.
 
 **Signature:**
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## SuggestModal.selectActiveSuggestion() method
 
- 1.7.2
+Select the active suggestion.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ selectActiveSuggestion(evt: MouseEvent | KeyboardEvent): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>evt</code> | <code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code> |  |
+|  <code>evt</code> | <code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code> | <p>The event that triggered the selection.</p><p> 1.7.2</p> |
 
 **Returns:**
 

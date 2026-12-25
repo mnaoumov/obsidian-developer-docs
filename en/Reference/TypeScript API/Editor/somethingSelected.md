@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Editor.somethingSelected() method
 
+Check if there is a selection.
+
  0.11.11
 
 **Signature:**

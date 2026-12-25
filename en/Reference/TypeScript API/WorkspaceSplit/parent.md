@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceSplit.parent property
 
+The parent of this split.
 
 **Signature:**
 

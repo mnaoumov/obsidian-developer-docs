@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## FuzzySuggestModal.renderSuggestion() method
 
- 0.9.20
+Render the suggestion.
 
 **Signature:**
 
@@ -21,10 +21,22 @@ renderSuggestion(item: FuzzyMatch<T>, el: HTMLElement): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>item</code> | [`FuzzyMatch`](FuzzyMatch)<code>&lt;T&gt;</code> |  |
-|  <code>el</code> | <code>HTMLElement</code> |  |
+|  <code>item</code> | [`FuzzyMatch`](FuzzyMatch)<code>&lt;T&gt;</code> | The match. |
+|  <code>el</code> | <code>HTMLElement</code> | The element to render into. |
 
 **Returns:**
 
 `void`
+
+## Example
+
+
+```ts
+class MyFuzzySuggestModal extends FuzzySuggestModal<string> {
+    public override renderSuggestion(item: FuzzyMatch<string>, el: HTMLElement): void {
+        el.createEl('strong', { text: item.item });
+    }
+}
+```
+ 0.9.20
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## AbstractInputSuggest.getSuggestions() method
 
- 1.5.7
+Gets the suggestions for the input element.
 
 **Signature:**
 
@@ -21,9 +21,32 @@ protected abstract getSuggestions(query: string): T[] | Promise<T[]>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>query</code> | <code>string</code> |  |
+|  <code>query</code> | <code>string</code> | The query. |
 
 **Returns:**
 
 `T[] | ``Promise<T[]>`
+
+## Example 1
+
+
+```ts
+class MyInputSuggest extends AbstractInputSuggest<string> {
+    protected override getSuggestions(query: string): string[] {
+        return ['foo', 'bar'];
+    }
+}
+```
+
+## Example 2
+
+
+```ts
+class MyInputSuggest extends AbstractInputSuggest<string> {
+    protected override async getSuggestions(query: string): Promise<string[]> {
+        return await Promise.resolve(['foo', 'bar']);
+    }
+}
+```
+ 1.5.7
 

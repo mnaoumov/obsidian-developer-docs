@@ -9,6 +9,11 @@ cssclasses: hide-title
 
 ## BlockCache interface
 
+A block with an ID in the note.
+
+```markdown
+foo ^bar
+```
  0.11.13
 
 **Signature:**
@@ -22,6 +27,6 @@ export interface BlockCache extends CacheItem
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`id`](BlockCache/id) |  | <code>string</code> |  |
+|  [`id`](BlockCache/id) |  | <code>string</code> | The block ID. |
 |  [`position`](CacheItem/position) |  | [`Pos`](Pos) | <p>Position of this item in the note.</p><p>(Inherited from [CacheItem](CacheItem)<!-- -->)</p> |
 

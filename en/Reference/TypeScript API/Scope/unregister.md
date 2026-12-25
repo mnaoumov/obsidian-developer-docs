@@ -21,7 +21,7 @@ unregister(handler: KeymapEventHandler): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>handler</code> | [`KeymapEventHandler`](KeymapEventHandler) |  |
+|  <code>handler</code> | [`KeymapEventHandler`](KeymapEventHandler) | The keymap event handler returned by [Scope.register()](Scope/register)<!-- -->. |
 
 **Returns:**
 

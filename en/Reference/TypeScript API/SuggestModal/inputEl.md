@@ -9,7 +9,9 @@ cssclasses: hide-title
 
 ## SuggestModal.inputEl property
 
-@<!-- -->0.9.20
+The input element.
+
+ 0.9.20
 
 **Signature:**
 

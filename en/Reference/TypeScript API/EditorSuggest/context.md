@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## EditorSuggest.context property
 
-Current suggestion context, containing the result of `onTrigger`<!-- -->. This will be null any time the EditorSuggest is not supposed to run.
+Current suggestion context, containing the result of `onTrigger`<!-- -->. This will be `null` any time the `EditorSuggest` is not supposed to run.
 
  0.12.17
 

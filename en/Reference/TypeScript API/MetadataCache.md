@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## MetadataCache class
 
+Provides access to the cached metadata of the files in the vault.
+
 Linktext is any internal link that is composed of a path and a subpath, such as 'My note\#Heading' Linkpath (or path) is the path part of a linktext Subpath is the heading/block ID part of a linktext.
 
 **Signature:**
@@ -23,22 +25,22 @@ export class MetadataCache extends Events
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
 |  [`resolvedLinks`](MetadataCache/resolvedLinks) |  | <code>Record</code><code>&lt;string, </code><code>Record</code><code>&lt;string, number&gt;&gt;</code> | Contains all resolved links. This object maps each source file's path to an object of destination file paths with the link count. Source and destination paths are all vault absolute paths that comes from <code>TFile.path</code> and can be used with <code>Vault.getAbstractFileByPath(path)</code>. |
-|  [`unresolvedLinks`](MetadataCache/unresolvedLinks) |  | <code>Record</code><code>&lt;string, </code><code>Record</code><code>&lt;string, number&gt;&gt;</code> | Contains all unresolved links. This object maps each source file to an object of unknown destinations with count. Source paths are all vault absolute paths, similar to <code>resolvedLinks</code>. |
+|  [`unresolvedLinks`](MetadataCache/unresolvedLinks) |  | <code>Record</code><code>&lt;string, </code><code>Record</code><code>&lt;string, number&gt;&gt;</code> | Contains all unresolved links. This object maps each source file to an object of unknown destinations with count. Source paths are all vault absolute paths, similar to [MetadataCache.resolvedLinks](MetadataCache/resolvedLinks)<!-- -->. |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
 |  [`fileToLinktext(file, sourcePath, omitMdExtension)`](MetadataCache/fileToLinktext) |  | <p>Generates a linktext for a file.</p><p>If file name is unique, use the filename. If not unique, use full path.</p> |
-|  [`getCache(path)`](MetadataCache/getCache) |  |  0.14.5 |
-|  [`getFileCache(file)`](MetadataCache/getFileCache) |  |  0.9.21 |
-|  [`getFirstLinkpathDest(linkpath, sourcePath)`](MetadataCache/getFirstLinkpathDest) |  | <p>Get the best match for a linkpath.</p><p> 0.12.5</p> |
-|  [`off(name, callback)`](Events/off) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
-|  [`offref(ref)`](Events/offref) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
-|  [`on(name: 'changed', callback, ctx)`](MetadataCache/on('changed').md) |  | <p>Called when a file has been indexed, and its (updated) cache is now available.</p><p>Note: This is not called when a file is renamed for performance reasons. You must hook the vault rename event for those.</p> |
-|  [`on(name: 'deleted', callback, ctx)`](MetadataCache/on('deleted').md) |  | Called when a file has been deleted. A best-effort previous version of the cached metadata is presented, but it could be null in case the file was not successfully cached previously. |
-|  [`on(name: 'resolve', callback, ctx)`](MetadataCache/on('resolve').md) |  | Called when a file has been resolved for <code>resolvedLinks</code> and <code>unresolvedLinks</code>. This happens sometimes after a file has been indexed. |
-|  [`on(name: 'resolved', callback, ctx)`](MetadataCache/on('resolved').md) |  | Called when all files has been resolved. This will be fired each time files get modified after the initial load. |
-|  [`trigger(name, data)`](Events/trigger) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
-|  [`tryTrigger(evt, args)`](Events/tryTrigger) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`getCache(path)`](MetadataCache/getCache) |  | Get the cached metadata for a path. |
+|  [`getFileCache(file)`](MetadataCache/getFileCache) |  | Get the cached metadata for a file. |
+|  [`getFirstLinkpathDest(linkpath, sourcePath)`](MetadataCache/getFirstLinkpathDest) |  | Get the best match for a linkpath. |
+|  [`off(name, callback)`](Events/off) |  | <p>Remove an event listener.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`offref(ref)`](Events/offref) |  | <p>Remove an event listener by reference.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`on(name: 'changed', callback, ctx)`](MetadataCache/on('changed').md) |  | <p>Called when a file has been indexed, and its (updated) cache is now available.</p><p>Note: This is not called when a file is renamed for performance reasons. You must hook the  event for those.</p> |
+|  [`on(name: 'deleted', callback, ctx)`](MetadataCache/on('deleted').md) |  | Called when a file has been deleted. A best-effort previous version of the cached metadata is presented, but it could be <code>null</code> in case the file was not successfully cached previously. |
+|  [`on(name: 'resolve', callback, ctx)`](MetadataCache/on('resolve').md) |  | Called when a file has been resolved for [MetadataCache.resolvedLinks](MetadataCache/resolvedLinks) and [MetadataCache.unresolvedLinks](MetadataCache/unresolvedLinks)<!-- -->. This happens sometimes after a file has been indexed. |
+|  [`on(name: 'resolved', callback, ctx)`](MetadataCache/on('resolved').md) |  | Called when all files have been resolved. This will be fired each time files get modified after the initial load. |
+|  [`trigger(name, data)`](Events/trigger) |  | <p>Trigger an event, executing all the listeners in order even if some of them throw an error.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`tryTrigger(evt, args)`](Events/tryTrigger) |  | <p>Call a single event listener. If the listener throws, the error is rethrown asynchronously so it doesn't interrupt the caller.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
 

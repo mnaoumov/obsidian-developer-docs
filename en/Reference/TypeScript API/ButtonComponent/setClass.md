@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## ButtonComponent.setClass() method
 
- 0.9.7
+Adds a CSS class to the button.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setClass(cls: string): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cls</code> | <code>string</code> |  |
+|  <code>cls</code> | <code>string</code> | <p>The class.</p><p> 0.9.7</p> |
 
 **Returns:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## FileSystemAdapter.getBasePath() method
 
+Get the absolute path to the vault.
 
 **Signature:**
 

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## HeadingSubpathResult.next property
 
+The next heading on the same or a higher level.
+
  0.9.16
 
 **Signature:**

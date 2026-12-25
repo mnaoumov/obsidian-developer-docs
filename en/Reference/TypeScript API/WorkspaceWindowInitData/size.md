@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceWindowInitData.size property
 
-The suggested size
+The suggested size of the window.
 
 **Signature:**
 

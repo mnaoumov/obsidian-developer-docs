@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## SearchResult interface
 
+A search result.
+
  0.9.21
 
 **Signature:**
@@ -21,6 +23,6 @@ export interface SearchResult
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`matches`](SearchResult/matches) |  | [`SearchMatches`](SearchMatches) |  |
-|  [`score`](SearchResult/score) |  | <code>number</code> |  |
+|  [`matches`](SearchResult/matches) |  | [`SearchMatches`](SearchMatches) | The matched text ranges. |
+|  [`score`](SearchResult/score) |  | <code>number</code> | The score. |
 

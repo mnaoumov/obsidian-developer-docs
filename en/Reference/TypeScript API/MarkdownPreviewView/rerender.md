@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownPreviewView.rerender() method
 
+Force the preview to rerender.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ rerender(full?: boolean): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>full</code> | <code>boolean</code> | _(Optional)_ |
+|  <code>full</code> | <code>boolean</code> | _(Optional)_ Whether to rerender the entire preview or just the changed parts. |
 
 **Returns:**
 

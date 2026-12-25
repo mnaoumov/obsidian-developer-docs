@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## FrontMatterInfo.contentStart property
 
-Offset where the frontmatter block ends (including the \-\-\-)
+Offset where the frontmatter block ends (including the \-\-\-).
 
 **Signature:**
 

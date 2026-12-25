@@ -29,14 +29,14 @@ export class Notice
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`containerEl`](Notice/containerEl) |  | <code>HTMLElement</code> |  1.8.7 |
-|  [`messageEl`](Notice/messageEl) |  | <code>HTMLElement</code> |  1.8.7 |
-|  [`noticeEl`](Notice/noticeEl) |  | <code>HTMLElement</code> |  |
+|  [`containerEl`](Notice/containerEl) |  | <code>HTMLElement</code> | <p>The container element.</p><p> 1.8.7</p> |
+|  [`messageEl`](Notice/messageEl) |  | <code>HTMLElement</code> | <p>The message element.</p><p> 1.8.7</p> |
+|  [`noticeEl`](Notice/noticeEl) |  | <code>HTMLElement</code> | The notice element. |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`hide()`](Notice/hide) |  |  0.9.7 |
-|  [`setMessage(message)`](Notice/setMessage) |  | <p>Change the message of this notice.</p><p> 0.9.7</p> |
+|  [`hide()`](Notice/hide) |  | <p>Hide the notice.</p><p> 0.9.7</p> |
+|  [`setMessage(message)`](Notice/setMessage) |  | Change the message of this notice. |
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## OpenViewState.state property
 
+The view state.
 
 **Signature:**
 

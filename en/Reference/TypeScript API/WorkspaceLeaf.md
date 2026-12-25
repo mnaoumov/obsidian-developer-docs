@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf class
 
+A leaf in the workspace, which holds a single view.
 
 **Signature:**
 
@@ -24,7 +25,7 @@ export class WorkspaceLeaf extends WorkspaceItem implements HoverParent
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
 |  [`hoverPopover`](WorkspaceLeaf/hoverPopover) |  | [`HoverPopover`](HoverPopover)<code> &#124; null</code> |  |
-|  [`isDeferred`](WorkspaceLeaf/isDeferred) | <code>readonly</code> | <code>boolean</code> | Returns true if this leaf is currently deferred because it is in the background. A deferred leaf will have a DeferredView as its view, instead of the View that it should normally have for its type (like MarkdownView for the <code>markdown</code> type).  1.7.2 |
+|  [`isDeferred`](WorkspaceLeaf/isDeferred) | <code>readonly</code> | <code>boolean</code> | Returns <code>true</code> if this leaf is currently deferred because it is in the background. A deferred leaf will have a DeferredView as its view, instead of the View that it should normally have for its type (like MarkdownView for the <code>markdown</code> type).  1.7.2 |
 |  [`parent`](WorkspaceLeaf/parent) |  | [`WorkspaceTabs`](WorkspaceTabs)<code> &#124; </code>[`WorkspaceMobileDrawer`](WorkspaceMobileDrawer) | <p>The direct parent of the leaf.</p><p>On desktop, a leaf is always a child of a <code>WorkspaceTabs</code> component. On mobile, a leaf might be a child of a <code>WorkspaceMobileDrawer</code>. Perform an <code>instanceof</code> check before making an assumption about the <code>parent</code>.</p> |
 |  [`view`](WorkspaceLeaf/view) |  | [`View`](View) | The view associated with this leaf. Do not attempt to cast this to your custom <code>View</code> without first checking <code>instanceof</code>. |
 
@@ -32,27 +33,27 @@ export class WorkspaceLeaf extends WorkspaceItem implements HoverParent
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`detach()`](WorkspaceLeaf/detach) |  |  |
+|  [`detach()`](WorkspaceLeaf/detach) |  | Close this leaf and remove it from the workspace. |
 |  [`getContainer()`](WorkspaceItem/getContainer) |  | <p>Get the root container parent item, which can be one of: - [WorkspaceRoot](WorkspaceRoot) - [WorkspaceWindow](WorkspaceWindow)</p><p> 0.15.4</p><p>(Inherited from [WorkspaceItem](WorkspaceItem)<!-- -->)</p> |
-|  [`getDisplayText()`](WorkspaceLeaf/getDisplayText) |  |  |
-|  [`getEphemeralState()`](WorkspaceLeaf/getEphemeralState) |  |  |
-|  [`getIcon()`](WorkspaceLeaf/getIcon) |  |  |
-|  [`getRoot()`](WorkspaceItem/getRoot) |  | <p> 0.10.2</p><p>(Inherited from [WorkspaceItem](WorkspaceItem)<!-- -->)</p> |
-|  [`getViewState()`](WorkspaceLeaf/getViewState) |  |  |
+|  [`getDisplayText()`](WorkspaceLeaf/getDisplayText) |  | Get the display text of this leaf. |
+|  [`getEphemeralState()`](WorkspaceLeaf/getEphemeralState) |  | Get the ephemeral state of this leaf. |
+|  [`getIcon()`](WorkspaceLeaf/getIcon) |  | Get the icon of this leaf. |
+|  [`getRoot()`](WorkspaceItem/getRoot) |  | <p>Get the root container that this item is in.</p><p> 0.10.2</p><p>(Inherited from [WorkspaceItem](WorkspaceItem)<!-- -->)</p> |
+|  [`getViewState()`](WorkspaceLeaf/getViewState) |  | Get the view state of this leaf. |
 |  [`loadIfDeferred()`](WorkspaceLeaf/loadIfDeferred) |  | If this view is currently deferred, load it and await that it has fully loaded.  1.7.2 |
-|  [`off(name, callback)`](Events/off) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
-|  [`offref(ref)`](Events/offref) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
-|  [`on(name: 'pinned-change', callback, ctx)`](WorkspaceLeaf/on('pinned-change').md) |  |  |
-|  [`on(name: 'group-change', callback, ctx)`](WorkspaceLeaf/on('group-change').md) |  |  |
-|  [`onResize()`](WorkspaceLeaf/onResize) |  |  |
-|  [`open(view)`](WorkspaceLeaf/open) |  |  |
+|  [`off(name, callback)`](Events/off) |  | <p>Remove an event listener.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`offref(ref)`](Events/offref) |  | <p>Remove an event listener by reference.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`on(name: 'pinned-change', callback, ctx)`](WorkspaceLeaf/on('pinned-change').md) |  | Triggered when the pinned state of the leaf changes. |
+|  [`on(name: 'group-change', callback, ctx)`](WorkspaceLeaf/on('group-change').md) |  | Triggered when the group of the leaf changes. |
+|  [`onResize()`](WorkspaceLeaf/onResize) |  | Called when the leaf is resized. |
+|  [`open(view)`](WorkspaceLeaf/open) |  | Open a view in this leaf. |
 |  [`openFile(file, openState)`](WorkspaceLeaf/openFile) |  | Open a file in this leaf. |
-|  [`setEphemeralState(state)`](WorkspaceLeaf/setEphemeralState) |  |  |
-|  [`setGroup(group)`](WorkspaceLeaf/setGroup) |  |  |
-|  [`setGroupMember(other)`](WorkspaceLeaf/setGroupMember) |  |  |
-|  [`setPinned(pinned)`](WorkspaceLeaf/setPinned) |  |  |
-|  [`setViewState(viewState, eState)`](WorkspaceLeaf/setViewState) |  |  |
-|  [`togglePinned()`](WorkspaceLeaf/togglePinned) |  |  |
-|  [`trigger(name, data)`](Events/trigger) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
-|  [`tryTrigger(evt, args)`](Events/tryTrigger) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`setEphemeralState(state)`](WorkspaceLeaf/setEphemeralState) |  | Set the ephemeral state of this leaf. |
+|  [`setGroup(group)`](WorkspaceLeaf/setGroup) |  | Set the group of this leaf. |
+|  [`setGroupMember(other)`](WorkspaceLeaf/setGroupMember) |  | Link this leaf with another leaf. Reuses <code>other</code>'s group, if it exists. When two [FileView](FileView) instances are linked, they keep their <code>file</code> in sync. Pass <code>null</code> to remove this leaf from its group. |
+|  [`setPinned(pinned)`](WorkspaceLeaf/setPinned) |  | Set the pinned state of this leaf. |
+|  [`setViewState(viewState, eState)`](WorkspaceLeaf/setViewState) |  | Set the view state of this leaf. |
+|  [`togglePinned()`](WorkspaceLeaf/togglePinned) |  | Toggle the pinned state of this leaf. |
+|  [`trigger(name, data)`](Events/trigger) |  | <p>Trigger an event, executing all the listeners in order even if some of them throw an error.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`tryTrigger(evt, args)`](Events/tryTrigger) |  | <p>Call a single event listener. If the listener throws, the error is rethrown asynchronously so it doesn't interrupt the caller.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
 

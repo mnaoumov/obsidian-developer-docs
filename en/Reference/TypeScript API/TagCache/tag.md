@@ -9,9 +9,15 @@ cssclasses: hide-title
 
 ## TagCache.tag property
 
+The tag, including the `#`<!-- -->.
 
 **Signature:**
 
 ```typescript
 tag: string;
 ```
+
+## Example
+
+\#foo
+

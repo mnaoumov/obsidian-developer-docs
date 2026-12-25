@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## TextFileView.onLoadFile() method
 
- 0.10.12
+Called when the file is loaded. Reads the file and passes its contents to [TextFileView.setViewData()](TextFileView/setViewData)<!-- -->.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ onLoadFile(file: TFile): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TFile`](TFile) |  |
+|  <code>file</code> | [`TFile`](TFile) | <p>The file.</p><p> 0.10.12</p> |
 
 **Returns:**
 

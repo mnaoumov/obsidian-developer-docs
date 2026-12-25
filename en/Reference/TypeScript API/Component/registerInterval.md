@@ -9,9 +9,7 @@ cssclasses: hide-title
 
 ## Component.registerInterval() method
 
-Registers an interval (from setInterval) to be cancelled when unloading Use  instead of  to avoid TypeScript confusing between NodeJS vs Browser API
-
- 0.13.8
+Registers an interval (from setInterval) to be cancelled when unloading. Use  instead of  to avoid TypeScript confusing between NodeJS vs Browser API.
 
 **Signature:**
 
@@ -23,9 +21,19 @@ registerInterval(id: number): number;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>id</code> | <code>number</code> |  |
+|  <code>id</code> | <code>number</code> | The interval ID. |
 
 **Returns:**
 
 `number`
+
+## Example
+
+
+```ts
+component.registerInterval(window.setInterval(() => {
+  console.log('Interval');
+}, 1000));
+```
+ 0.13.8
 

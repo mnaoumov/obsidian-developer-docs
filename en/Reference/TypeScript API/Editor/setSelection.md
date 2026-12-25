@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.setSelection() method
 
- 0.11.11
+Set the selection.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ abstract setSelection(anchor: EditorPosition, head?: EditorPosition): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>anchor</code> | [`EditorPosition`](EditorPosition) |  |
-|  <code>head</code> | [`EditorPosition`](EditorPosition) | _(Optional)_ |
+|  <code>anchor</code> | [`EditorPosition`](EditorPosition) | The position where the selection starts. |
+|  <code>head</code> | [`EditorPosition`](EditorPosition) | <p>_(Optional)_ The position of the cursor. If omitted, the selection is a caret at <code>anchor</code>.</p><p> 0.11.11</p> |
 
 **Returns:**
 

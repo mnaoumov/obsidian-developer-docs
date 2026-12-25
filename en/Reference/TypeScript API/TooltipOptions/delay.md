@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## TooltipOptions.delay property
 
+The delay before showing the tooltip, in milliseconds.
+
  1.4.11
 
 **Signature:**

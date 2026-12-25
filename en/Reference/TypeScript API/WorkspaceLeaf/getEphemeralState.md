@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.getEphemeralState() method
 
+Get the ephemeral state of this leaf.
 
 **Signature:**
 

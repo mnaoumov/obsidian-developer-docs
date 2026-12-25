@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Stat interface
 
+Information about a file or folder on disk.
 
 **Signature:**
 
@@ -22,6 +23,6 @@ export interface Stat
 |  --- | --- | --- | --- |
 |  [`ctime`](Stat/ctime) |  | <code>number</code> | Time of creation, represented as a unix timestamp. |
 |  [`mtime`](Stat/mtime) |  | <code>number</code> | Time of last modification, represented as a unix timestamp. |
-|  [`size`](Stat/size) |  | <code>number</code> | Size on disk, as bytes. |
-|  [`type`](Stat/type) |  | <code>'file' &#124; 'folder'</code> |  |
+|  [`size`](Stat/size) |  | <code>number</code> | Size on disk in bytes. |
+|  [`type`](Stat/type) |  | <code>'file' &#124; 'folder'</code> | Whether this is a file or a folder. |
 

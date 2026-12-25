@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownView.editor property
 
+The editor.
 
 **Signature:**
 

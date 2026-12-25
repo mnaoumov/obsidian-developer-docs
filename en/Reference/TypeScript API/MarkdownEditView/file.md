@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownEditView.file property
 
+The file being edited.
 
 **Signature:**
 

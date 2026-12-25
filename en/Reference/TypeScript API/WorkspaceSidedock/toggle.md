@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## WorkspaceSidedock.toggle() method
 
+Expand the sidedock if it is collapsed, or collapse it otherwise.
+
  0.12.11
 
 **Signature:**

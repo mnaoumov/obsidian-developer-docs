@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownPreviewRenderer.registerPostProcessor() method
 
- 0.10.12
+Register a post processor.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ static registerPostProcessor(postProcessor: MarkdownPostProcessor, sortOrder?: n
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>postProcessor</code> | [`MarkdownPostProcessor`](MarkdownPostProcessor) |  |
-|  <code>sortOrder</code> | <code>number</code> | _(Optional)_ |
+|  <code>postProcessor</code> | [`MarkdownPostProcessor`](MarkdownPostProcessor) | The post processor. |
+|  <code>sortOrder</code> | <code>number</code> | <p>_(Optional)_ The sort order. Determines when this post processor runs with respect to other post processors registered by the core and plugins.</p><p> 0.10.12</p> |
 
 **Returns:**
 

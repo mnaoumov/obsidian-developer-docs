@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## ViewCreator type
 
+A function that creates a view in the given leaf.
 
 **Signature:**
 

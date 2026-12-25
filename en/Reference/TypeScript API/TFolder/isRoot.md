@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## TFolder.isRoot() method
 
+Check if the folder is the root folder.
+
  0.9.7
 
 **Signature:**

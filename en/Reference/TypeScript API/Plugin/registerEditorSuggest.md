@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Register an EditorSuggest which can provide live suggestions while the user is typing.
 
- 0.12.7
-
 **Signature:**
 
 ```typescript
@@ -23,7 +21,7 @@ registerEditorSuggest(editorSuggest: EditorSuggest<any>): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>editorSuggest</code> | [`EditorSuggest`](EditorSuggest)<code>&lt;any&gt;</code> |  |
+|  <code>editorSuggest</code> | [`EditorSuggest`](EditorSuggest)<code>&lt;any&gt;</code> | <p>The editor suggest.</p><p> 0.12.7</p> |
 
 **Returns:**
 

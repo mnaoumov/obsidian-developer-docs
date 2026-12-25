@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## parseFrontMatterTags() function
 
+Gets the tags from the frontmatter object.
 
 **Signature:**
 
@@ -20,9 +21,19 @@ export function parseFrontMatterTags(frontmatter: any | null): string[] | null;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>frontmatter</code> | <code>any &#124; null</code> |  |
+|  <code>frontmatter</code> | <code>any &#124; null</code> | The frontmatter object. |
 
 **Returns:**
 
 `string[] | null`
+
+The tags, or `null` if there are none.
+
+## Example
+
+
+```ts
+console.log(parseFrontMatterTags({ tags: ['foo', '#bar'] })); // ['#foo', '#bar']
+console.log(parseFrontMatterTags({ tags: 'baz' })); // ['#baz']
+```
 

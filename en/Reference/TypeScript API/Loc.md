@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Loc interface
 
-Location within a Markdown document
+Location within a Markdown document.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ export interface Loc
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`col`](Loc/col) |  | <code>number</code> | Column number. |
+|  [`col`](Loc/col) |  | <code>number</code> | Column number. 0-based. |
 |  [`line`](Loc/line) |  | <code>number</code> | Line number. 0-based. |
 |  [`offset`](Loc/offset) |  | <code>number</code> | Number of characters from the beginning of the file. |
 

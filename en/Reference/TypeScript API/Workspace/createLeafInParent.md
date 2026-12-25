@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Workspace.createLeafInParent() method
 
- 0.9.11
+Create a leaf in a parent.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ createLeafInParent(parent: WorkspaceSplit, index: number): WorkspaceLeaf;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>parent</code> | [`WorkspaceSplit`](WorkspaceSplit) |  |
-|  <code>index</code> | <code>number</code> |  |
+|  <code>parent</code> | [`WorkspaceSplit`](WorkspaceSplit) | The parent. |
+|  <code>index</code> | <code>number</code> | <p>The index to insert the leaf at.</p><p> 0.9.11</p> |
 
 **Returns:**
 

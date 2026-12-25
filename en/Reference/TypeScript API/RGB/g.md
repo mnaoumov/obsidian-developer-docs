@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## RGB.g property
 
-Green integer value between 0 and 255
+Green integer value between 0 and 255.
 
 **Signature:**
 

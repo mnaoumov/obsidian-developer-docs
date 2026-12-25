@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Component.unload() method
 
-Unload this component and its children
+Unload this component and its children.
 
  0.9.7
 

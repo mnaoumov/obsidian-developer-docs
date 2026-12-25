@@ -21,22 +21,22 @@ process(file: TFile, fn: (data: string) => string, options?: DataWriteOptions): 
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TFile`](TFile) | the file to be read and modified. |
-|  <code>fn</code> | <code>(data: string) =&gt; string</code> | a callback function which returns the new content of the note synchronously. |
-|  <code>options</code> | [`DataWriteOptions`](DataWriteOptions) | _(Optional)_ write options. |
+|  <code>file</code> | [`TFile`](TFile) | The file. |
+|  <code>fn</code> | <code>(data: string) =&gt; string</code> | A callback function which returns the new content of the note synchronously. |
+|  <code>options</code> | [`DataWriteOptions`](DataWriteOptions) | _(Optional)_ Write options. |
 
 **Returns:**
 
 `Promise<string>`
 
-string - the text value of the note that was written.
+The new content of the note.
 
 ## Example
 
 
 ```ts
-app.vault.process(file, (data) => {
- return data.replace('Hello', 'World');
+await vault.process(file, (data) => {
+    return data.replace('foo', 'bar');
 });
 ```
  1.1.0

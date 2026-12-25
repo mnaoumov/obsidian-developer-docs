@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.getRange() method
 
- 0.11.11
+Get the text between two positions.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ abstract getRange(from: EditorPosition, to: EditorPosition): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>from</code> | [`EditorPosition`](EditorPosition) |  |
-|  <code>to</code> | [`EditorPosition`](EditorPosition) |  |
+|  <code>from</code> | [`EditorPosition`](EditorPosition) | The start position. |
+|  <code>to</code> | [`EditorPosition`](EditorPosition) | <p>The end position.</p><p> 0.11.11</p> |
 
 **Returns:**
 

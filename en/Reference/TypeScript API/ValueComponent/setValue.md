@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## ValueComponent.setValue() method
 
- 0.9.7
+Set the value of the component.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ abstract setValue(value: T): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>value</code> | <code>T</code> |  |
+|  <code>value</code> | <code>T</code> | <p>The value.</p><p> 0.9.7</p> |
 
 **Returns:**
 

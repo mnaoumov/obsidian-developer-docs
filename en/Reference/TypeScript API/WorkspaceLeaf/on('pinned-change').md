@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.on('pinned-change') method
 
+Triggered when the pinned state of the leaf changes.
 
 **Signature:**
 

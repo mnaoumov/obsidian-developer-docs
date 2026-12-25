@@ -16,3 +16,8 @@ Whether holding the hotkey should repeatedly trigger this command.
 ```typescript
 repeatable?: boolean;
 ```
+
+## Default Value
+
+false.
+

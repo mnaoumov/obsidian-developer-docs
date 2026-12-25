@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## ViewState interface
 
+The state of the view.
 
 **Signature:**
 
@@ -20,9 +21,9 @@ export interface ViewState
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`active?`](ViewState/active) |  | <code>boolean</code> | _(Optional)_ |
-|  [`group?`](ViewState/group) |  | [`WorkspaceLeaf`](WorkspaceLeaf) | _(Optional)_ |
-|  [`pinned?`](ViewState/pinned) |  | <code>boolean</code> | _(Optional)_ |
-|  [`state?`](ViewState/state) |  | <code>Record</code><code>&lt;string, unknown&gt;</code> | _(Optional)_ |
-|  [`type`](ViewState/type) |  | <code>string</code> |  |
+|  [`active?`](ViewState/active) |  | <code>boolean</code> | _(Optional)_ Whether the view is active. |
+|  [`group?`](ViewState/group) |  | [`WorkspaceLeaf`](WorkspaceLeaf) | _(Optional)_ A leaf to link this leaf with. See [WorkspaceLeaf.setGroupMember()](WorkspaceLeaf/setGroupMember)<!-- -->. |
+|  [`pinned?`](ViewState/pinned) |  | <code>boolean</code> | _(Optional)_ Whether the leaf is pinned. |
+|  [`state?`](ViewState/state) |  | <code>Record</code><code>&lt;string, unknown&gt;</code> | _(Optional)_ The state of the view. This gets serialized to the workspace layout. |
+|  [`type`](ViewState/type) |  | <code>string</code> | The view type. |
 

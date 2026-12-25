@@ -14,6 +14,8 @@ cssclasses: hide-title
 > - You should use [ | getLeaf(false)](obsidian.workspace.getleaf_1.md) instead which does the same thing.
 > 
 
+Get the unpinned leaf.
+
 **Signature:**
 
 ```typescript

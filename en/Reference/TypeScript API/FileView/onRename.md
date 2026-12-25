@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## FileView.onRename() method
 
+Called when the file is renamed.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ onRename(file: TFile): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TFile`](TFile) |  |
+|  <code>file</code> | [`TFile`](TFile) | The file. |
 
 **Returns:**
 

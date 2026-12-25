@@ -23,6 +23,7 @@ export interface BasesConfigFileView
 |  --- | --- | --- | --- |
 |  [`filters?`](BasesConfigFileView/filters) |  | [`BasesConfigFileFilter`](BasesConfigFileFilter) | <p>_(Optional)_ Additional filters, applied only to this view.</p><p> 1.10.0</p> |
 |  [`groupBy?`](BasesConfigFileView/groupBy) |  | <code>{     }</code> | <p>_(Optional)_ Configuration for grouping the results of this view.</p><p> 1.10.0</p> |
+|  [`groupOrder?`](BasesConfigFileView/groupOrder) |  | [`FrontmatterValue`](FrontmatterValue)<code>[]</code> | <p>_(Optional)_ Ordered list of the groupBy values to show. When set, only these groups appear, in this order. <code>null</code> is the group of entries with no value.</p><p> 1.14.3</p> |
 |  [`name`](BasesConfigFileView/name) |  | <code>string</code> | <p>Friendly name for this view, displayed in the UI to select between views.</p><p> 1.10.0</p> |
 |  [`order?`](BasesConfigFileView/order) |  | <code>string[]</code> | <p>_(Optional)_ An ordered list of the properties to display in this view.</p><p> 1.10.0</p> |
 |  [`summaries?`](BasesConfigFileView/summaries) |  | <code>Record</code><code>&lt;string, string&gt;</code> | <p>_(Optional)_ Configuration of summaries to display for each property in this view.</p><p>Key: Property name. Value: Summary formula name.</p><p> 1.10.0</p> |

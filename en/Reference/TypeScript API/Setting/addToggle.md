@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Setting.addToggle() method
 
- 0.9.7
+Add a toggle to the setting.
 
 **Signature:**
 
@@ -21,9 +21,19 @@ addToggle(cb: (component: ToggleComponent) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>(component: </code>[`ToggleComponent`](ToggleComponent)<code>) =&gt; any</code> |  |
+|  <code>cb</code> | <code>(component: </code>[`ToggleComponent`](ToggleComponent)<code>) =&gt; any</code> | Called with the new component. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+setting.addToggle((toggle) => {
+    toggle.setValue(true);
+});
+```
+ 0.9.7
 

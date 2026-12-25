@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## FileView.file property
 
+The file being viewed.
 
 **Signature:**
 

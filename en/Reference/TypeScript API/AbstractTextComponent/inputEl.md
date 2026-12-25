@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## AbstractTextComponent.inputEl property
 
+The input element.
+
  0.9.7
 
 **Signature:**

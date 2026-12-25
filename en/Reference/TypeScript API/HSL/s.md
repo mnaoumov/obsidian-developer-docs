@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## HSL.s property
 
-Saturation integer value between 0 and 100
+Saturation integer value between 0 and 100.
 
  0.16.0
 

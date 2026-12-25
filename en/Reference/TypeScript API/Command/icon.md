@@ -16,3 +16,15 @@ Icon ID to be used in the toolbar. See [https://docs.obsidian.md/Plugins/User+in
 ```typescript
 icon?: IconName;
 ```
+
+## Example
+
+
+```ts
+const command: Command = {
+  id: 'example-command',
+  name: 'Example command',
+  icon: 'dice',
+};
+```
+

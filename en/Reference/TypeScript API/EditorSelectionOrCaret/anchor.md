@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorSelectionOrCaret.anchor property
 
+The position where the selection started.
 
 **Signature:**
 

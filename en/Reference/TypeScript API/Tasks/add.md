@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Tasks.add() method
 
- 0.10.2
+Add a task.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ add(callback: () => Promise<any>): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>callback</code> | <code>() =&gt; </code><code>Promise</code><code>&lt;any&gt;</code> |  |
+|  <code>callback</code> | <code>() =&gt; </code><code>Promise</code><code>&lt;any&gt;</code> | <p>A function that starts the task and returns its promise. It is called immediately.</p><p> 0.10.2</p> |
 
 **Returns:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.setGroupMember() method
 
+Link this leaf with another leaf. Reuses `other`<!-- -->'s group, if it exists. When two [FileView](FileView) instances are linked, they keep their `file` in sync. Pass `null` to remove this leaf from its group.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ setGroupMember(other: WorkspaceLeaf): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>other</code> | [`WorkspaceLeaf`](WorkspaceLeaf) |  |
+|  <code>other</code> | [`WorkspaceLeaf`](WorkspaceLeaf) | The other leaf. |
 
 **Returns:**
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Setting.addProgressBar() method
 
- 1.4.4
+Add a progress bar component to the setting.
 
 **Signature:**
 
@@ -21,9 +21,19 @@ addProgressBar(cb: (component: ProgressBarComponent) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>(component: </code>[`ProgressBarComponent`](ProgressBarComponent)<code>) =&gt; any</code> |  |
+|  <code>cb</code> | <code>(component: </code>[`ProgressBarComponent`](ProgressBarComponent)<code>) =&gt; any</code> | Called with the new component. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+setting.addProgressBar((progressBar) => {
+    progressBar.setValue(50);
+});
+```
+ 1.4.4
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## ViewState.pinned property
 
+Whether the leaf is pinned.
 
 **Signature:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## UserEvent type
 
+An event triggered by the user, such as a mouse or keyboard event.
 
 **Signature:**
 

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## RGB interface
 
+A color in RGB format.
+
  0.16.0
 
 **Signature:**
@@ -21,7 +23,7 @@ export interface RGB
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`b`](RGB/b) |  | <code>number</code> | Blue integer value between 0 and 255 |
-|  [`g`](RGB/g) |  | <code>number</code> | Green integer value between 0 and 255 |
-|  [`r`](RGB/r) |  | <code>number</code> | Red integer value between 0 and 255 |
+|  [`b`](RGB/b) |  | <code>number</code> | Blue integer value between 0 and 255. |
+|  [`g`](RGB/g) |  | <code>number</code> | Green integer value between 0 and 255. |
+|  [`r`](RGB/r) |  | <code>number</code> | Red integer value between 0 and 255. |
 

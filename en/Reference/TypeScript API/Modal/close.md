@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Modal.close() method
 
-Hide the modal.
+Close the modal.
 
 **Signature:**
 

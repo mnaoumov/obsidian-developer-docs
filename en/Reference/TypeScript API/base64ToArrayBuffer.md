@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## base64ToArrayBuffer() function
 
+Converts a base64 string to an `ArrayBuffer`<!-- -->.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ export function base64ToArrayBuffer(base64: string): ArrayBuffer;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>base64</code> | <code>string</code> |  |
+|  <code>base64</code> | <code>string</code> | The base64 string. |
 
 **Returns:**
 

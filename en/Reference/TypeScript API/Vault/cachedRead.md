@@ -9,9 +9,7 @@ cssclasses: hide-title
 
 ## Vault.cachedRead() method
 
-Read the content of a plaintext file stored inside the vault Use this if you only want to display the content to the user. If you want to modify the file content afterward use [Vault.read()](Vault/read)
-
- 0.9.7
+Read the content of a plaintext file stored inside the vault. Use this if you only want to display the content to the user. If you want to modify the file content afterward use [Vault.read()](Vault/read)<!-- -->.
 
 **Signature:**
 
@@ -23,7 +21,7 @@ cachedRead(file: TFile): Promise<string>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TFile`](TFile) |  |
+|  <code>file</code> | [`TFile`](TFile) | <p>The file.</p><p> 0.9.7</p> |
 
 **Returns:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## parseYaml() function
 
+Parses a YAML string into an object.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ export function parseYaml(yaml: string): any;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>yaml</code> | <code>string</code> |  |
+|  <code>yaml</code> | <code>string</code> | The YAML string. |
 
 **Returns:**
 

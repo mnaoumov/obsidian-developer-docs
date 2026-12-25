@@ -23,11 +23,17 @@ export class SettingGroup
 |  --- | --- | --- |
 |  [`(constructor)(containerEl)`](SettingGroup/(constructor).md) |  |  1.11.0 |
 
+## Properties
+
+|  Property | Modifiers | Type | Description |
+|  --- | --- | --- | --- |
+|  [`listEl`](SettingGroup/listEl) |  | <code>HTMLElement</code> |  1.11.0 |
+
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`addClass(cls)`](SettingGroup/addClass) |  |  1.11.0 |
+|  [`addClass(classes)`](SettingGroup/addClass) |  |  1.11.0 |
 |  [`addExtraButton(cb)`](SettingGroup/addExtraButton) |  |  1.11.0 |
 |  [`addSearch(cb)`](SettingGroup/addSearch) |  | <p>Add a search input at the beginning of the setting group. Useful for filtering results or adding an input for quick entry.</p><p> 1.11.0</p> |
 |  [`addSetting(cb)`](SettingGroup/addSetting) |  |  1.11.0 |

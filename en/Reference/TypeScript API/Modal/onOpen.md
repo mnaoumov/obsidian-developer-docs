@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Modal.onOpen() method
 
+Called when the modal is opened.
 
 **Signature:**
 

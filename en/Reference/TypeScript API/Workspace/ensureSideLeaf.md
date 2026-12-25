@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Get side leaf or create one if one does not exist.
 
- 1.7.2
-
 **Signature:**
 
 ```typescript
@@ -28,9 +26,9 @@ ensureSideLeaf(type: string, side: Side, options?: {
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>type</code> | <code>string</code> |  |
-|  <code>side</code> | [`Side`](Side) |  |
-|  <code>options</code> | <code>{         active?: boolean;         split?: boolean;         reveal?: boolean;         state?: any;     }</code> | _(Optional)_ |
+|  <code>type</code> | <code>string</code> | The view type. |
+|  <code>side</code> | [`Side`](Side) | The sidedock to create the leaf in, if one does not exist. |
+|  <code>options</code> | <code>{         active?: boolean;         split?: boolean;         reveal?: boolean;         state?: any;     }</code> | <p>_(Optional)_ Whether to make the leaf active, create it in a new tab group, or reveal it (default <code>true</code>), and the view state to set.</p><p> 1.7.2</p> |
 
 **Returns:**
 

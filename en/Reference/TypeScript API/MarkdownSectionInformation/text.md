@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownSectionInformation.text property
 
+The text of the section.
 
 **Signature:**
 

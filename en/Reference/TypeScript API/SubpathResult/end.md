@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## SubpathResult.end property
 
+The end of the subpath.
 
 **Signature:**
 

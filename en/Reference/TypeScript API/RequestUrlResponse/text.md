@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## RequestUrlResponse.text property
 
+The body as a string.
 
 **Signature:**
 

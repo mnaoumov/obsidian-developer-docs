@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Plugin.registerExtensions() method
 
- 0.9.7
+Register a set of extensions for a view type.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ registerExtensions(extensions: string[], viewType: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>extensions</code> | <code>string[]</code> |  |
-|  <code>viewType</code> | <code>string</code> |  |
+|  <code>extensions</code> | <code>string[]</code> | The file extensions to register, without the leading dot. |
+|  <code>viewType</code> | <code>string</code> | <p>The view type to open these files in.</p><p> 0.9.7</p> |
 
 **Returns:**
 

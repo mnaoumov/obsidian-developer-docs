@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## ViewState.active property
 
+Whether the view is active.
 
 **Signature:**
 

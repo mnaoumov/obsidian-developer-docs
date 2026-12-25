@@ -21,11 +21,21 @@ registerMarkdownCodeBlockProcessor(language: string, handler: (source: string, e
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>language</code> | <code>string</code> |  |
-|  <code>handler</code> | <code>(source: string, el: </code><code>HTMLElement</code><code>, ctx: </code>[`MarkdownPostProcessorContext`](MarkdownPostProcessorContext)<code>) =&gt; </code><code>Promise</code><code>&lt;any&gt; &#124; void</code> |  |
-|  <code>sortOrder</code> | <code>number</code> | _(Optional)_ |
+|  <code>language</code> | <code>string</code> | The code block language. |
+|  <code>handler</code> | <code>(source: string, el: </code><code>HTMLElement</code><code>, ctx: </code>[`MarkdownPostProcessorContext`](MarkdownPostProcessorContext)<code>) =&gt; </code><code>Promise</code><code>&lt;any&gt; &#124; void</code> | Renders the code block, given its source, the element to render into, and the context. |
+|  <code>sortOrder</code> | <code>number</code> | _(Optional)_ The sort order. |
 
 **Returns:**
 
 [`MarkdownPostProcessor`](MarkdownPostProcessor)
+
+## Example
+
+
+```ts
+plugin.registerMarkdownCodeBlockProcessor('foo', (source, el, ctx) => {
+    el.createEl('strong');
+});
+```
+ 0.9.7
 

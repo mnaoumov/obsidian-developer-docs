@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## AbstractTextComponent.getValue() method
 
+Gets the value of the input element.
+
  0.9.7
 
 **Signature:**

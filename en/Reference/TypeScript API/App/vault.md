@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## App.vault property
 
+The vault.
+
  0.9.7
 
 **Signature:**

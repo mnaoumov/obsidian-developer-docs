@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## SuggestModal.limit property
 
+The maximum number of suggestions to show.
+
  0.9.20
 
 **Signature:**

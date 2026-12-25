@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## SearchComponent.clearButtonEl property
 
+The clear button element.
+
  0.9.21
 
 **Signature:**

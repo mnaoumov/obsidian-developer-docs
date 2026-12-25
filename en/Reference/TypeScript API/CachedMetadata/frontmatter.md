@@ -9,6 +9,14 @@ cssclasses: hide-title
 
 ## CachedMetadata.frontmatter property
 
+The frontmatter of the note.
+
+```markdown
+---
+key1: "value1"
+key2: 42
+---
+```
 
 **Signature:**
 

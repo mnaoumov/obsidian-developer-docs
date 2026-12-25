@@ -21,7 +21,7 @@ export function removeIcon(iconId: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>iconId</code> | <code>string</code> | the icon ID |
+|  <code>iconId</code> | <code>string</code> | the icon ID. |
 
 **Returns:**
 

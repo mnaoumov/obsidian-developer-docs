@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## WorkspaceFloating.parent property
 
+The parent of this item.
+
  0.15.2
 
 **Signature:**

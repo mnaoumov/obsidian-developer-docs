@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## TFolder.children property
 
+The files and folders directly inside this folder.
+
  0.9.7
 
 **Signature:**

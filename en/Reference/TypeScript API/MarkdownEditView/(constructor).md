@@ -21,5 +21,5 @@ constructor(view: MarkdownView);
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>view</code> | [`MarkdownView`](MarkdownView) |  |
+|  <code>view</code> | [`MarkdownView`](MarkdownView) | The Markdown view. |
 

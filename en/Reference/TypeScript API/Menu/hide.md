@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Menu.hide() method
 
+Hide the menu.
 
 **Signature:**
 

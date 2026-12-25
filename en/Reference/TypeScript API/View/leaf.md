@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## View.leaf property
 
+The leaf that owns this view.
+
  0.9.7
 
 **Signature:**

@@ -25,12 +25,12 @@ export function iterateCacheRefs(cache: CachedMetadata, cb: (ref: ReferenceCache
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cache</code> | [`CachedMetadata`](CachedMetadata) |  |
-|  <code>cb</code> | <code>(ref: </code>[`ReferenceCache`](ReferenceCache)<code>) =&gt; boolean &#124; void</code> |  |
+|  <code>cache</code> | [`CachedMetadata`](CachedMetadata) | The cached metadata. |
+|  <code>cb</code> | <code>(ref: </code>[`ReferenceCache`](ReferenceCache)<code>) =&gt; boolean &#124; void</code> | Called for each link and embed. |
 
 **Returns:**
 
 `boolean`
 
-true if callback ever returns true, false otherwise.
+`true` if callback ever returns `true`<!-- -->, `false` otherwise.
 

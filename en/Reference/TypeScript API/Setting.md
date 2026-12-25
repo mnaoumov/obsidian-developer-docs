@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Setting class
 
+A single setting row, with a name, a description and controls.
+
  0.9.7
 
 **Signature:**
@@ -27,35 +29,39 @@ export class Setting
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`components`](Setting/components) |  | [`BaseComponent`](BaseComponent)<code>[]</code> |  0.9.7 |
-|  [`controlEl`](Setting/controlEl) |  | <code>HTMLElement</code> |  0.9.7 |
-|  [`descEl`](Setting/descEl) |  | <code>HTMLElement</code> |  0.9.7 |
-|  [`infoEl`](Setting/infoEl) |  | <code>HTMLElement</code> |  0.9.7 |
-|  [`nameEl`](Setting/nameEl) |  | <code>HTMLElement</code> |  0.9.7 |
-|  [`settingEl`](Setting/settingEl) |  | <code>HTMLElement</code> |  0.9.7 |
+|  [`components`](Setting/components) |  | [`BaseComponent`](BaseComponent)<code>[]</code> | <p>The components added to the setting.</p><p> 0.9.7</p> |
+|  [`controlEl`](Setting/controlEl) |  | <code>HTMLElement</code> | <p>The element containing the controls.</p><p> 0.9.7</p> |
+|  [`descEl`](Setting/descEl) |  | <code>HTMLElement</code> | <p>The description element.</p><p> 0.9.7</p> |
+|  [`errorEl`](Setting/errorEl) |  | <code>HTMLElement</code><code> &#124; null</code> | <p>Error message element shown below the input. Created by .</p><p> 1.13.0</p> |
+|  [`infoEl`](Setting/infoEl) |  | <code>HTMLElement</code> | <p>The element containing the name and description.</p><p> 0.9.7</p> |
+|  [`nameEl`](Setting/nameEl) |  | <code>HTMLElement</code> | <p>The name element.</p><p> 0.9.7</p> |
+|  [`settingEl`](Setting/settingEl) |  | <code>HTMLElement</code> | <p>The root element of the setting.</p><p> 0.9.7</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`addButton(cb)`](Setting/addButton) |  |  0.9.7 |
-|  [`addColorPicker(cb)`](Setting/addColorPicker) |  |  0.16.0 |
+|  [`addButton(cb)`](Setting/addButton) |  | Add a button to the setting. |
+|  [`addColorPicker(cb)`](Setting/addColorPicker) |  | Add a color picker component to the setting. |
 |  [`addComponent(cb)`](Setting/addComponent) |  |  1.11.0 |
-|  [`addDropdown(cb)`](Setting/addDropdown) |  |  0.9.7 |
-|  [`addExtraButton(cb)`](Setting/addExtraButton) |  |  0.9.16 |
-|  [`addMomentFormat(cb)`](Setting/addMomentFormat) |  |  0.9.7 |
-|  [`addProgressBar(cb)`](Setting/addProgressBar) |  |  1.4.4 |
-|  [`addSearch(cb)`](Setting/addSearch) |  |  0.9.21 |
-|  [`addSlider(cb)`](Setting/addSlider) |  |  0.9.7 |
-|  [`addText(cb)`](Setting/addText) |  |  0.9.7 |
-|  [`addTextArea(cb)`](Setting/addTextArea) |  |  0.9.7 |
-|  [`addToggle(cb)`](Setting/addToggle) |  |  0.9.7 |
-|  [`clear()`](Setting/clear) |  |  0.13.8 |
-|  [`setClass(cls)`](Setting/setClass) |  |  0.9.7 |
-|  [`setDesc(desc)`](Setting/setDesc) |  |  0.9.7 |
-|  [`setDisabled(disabled)`](Setting/setDisabled) |  |  1.2.3 |
-|  [`setHeading()`](Setting/setHeading) |  |  0.9.16 |
-|  [`setName(name)`](Setting/setName) |  |  0.12.16 |
-|  [`setTooltip(tooltip, options)`](Setting/setTooltip) |  |  1.1.0 |
-|  [`then(cb)`](Setting/then) |  | <p>Facilitates chaining</p><p> 0.9.20</p> |
+|  [`addDisplayValue(cb)`](Setting/addDisplayValue) |  | <p>Add a read-only display value to the row. On a navigable row, this surfaces the value edited on the page the row opens, so the user can see it without opening that page.</p><p> 1.13.1</p> |
+|  [`addDropdown(cb)`](Setting/addDropdown) |  | Add a dropdown component to the setting. |
+|  [`addExtraButton(cb)`](Setting/addExtraButton) |  | Add an extra button to the setting. |
+|  [`addMomentFormat(cb)`](Setting/addMomentFormat) |  | Add a moment format component to the setting. |
+|  [`addProgressBar(cb)`](Setting/addProgressBar) |  | Add a progress bar component to the setting. |
+|  [`addSearch(cb)`](Setting/addSearch) |  | Add a search component to the setting. |
+|  [`addSlider(cb)`](Setting/addSlider) |  | Add a slider component to the setting. |
+|  [`addText(cb)`](Setting/addText) |  | Add a text component to the setting. |
+|  [`addTextArea(cb)`](Setting/addTextArea) |  | Add a text area component to the setting. |
+|  [`addToggle(cb)`](Setting/addToggle) |  | Add a toggle to the setting. |
+|  [`clear()`](Setting/clear) |  | <p>Remove all controls from the setting.</p><p> 0.13.8</p> |
+|  [`setClass(cls)`](Setting/setClass) |  | Add one or more CSS classes to the setting element. |
+|  [`setDesc(desc)`](Setting/setDesc) |  | Set the description of the setting. |
+|  [`setDisabled(disabled)`](Setting/setDisabled) |  | Set whether the setting is disabled. |
+|  [`setErrorMessage(message)`](Setting/setErrorMessage) |  | <p>Show a persistent validation error message below the setting. Pass an empty string or <code>null</code> to clear it. Adds the <code>is-invalid</code> class to the setting row when a message is present.</p><p> 1.13.0</p> |
+|  [`setHeading()`](Setting/setHeading) |  | <p>Make the setting a heading.</p><p> 0.9.16</p> |
+|  [`setName(name)`](Setting/setName) |  | Set the name of the setting. |
+|  [`setName(name)`](Setting/setName_1) |  | Set the name of the setting. |
+|  [`setTooltip(tooltip, options)`](Setting/setTooltip) |  | Set a tooltip on the name of the setting. |
+|  [`then(cb)`](Setting/then) |  | Facilitates chaining. |
 

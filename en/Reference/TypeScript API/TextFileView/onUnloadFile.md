@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## TextFileView.onUnloadFile() method
 
- 0.10.12
+Called when the file is unloaded. Saves any unsaved changes first.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ onUnloadFile(file: TFile): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TFile`](TFile) |  |
+|  <code>file</code> | [`TFile`](TFile) | <p>The file.</p><p> 0.10.12</p> |
 
 **Returns:**
 

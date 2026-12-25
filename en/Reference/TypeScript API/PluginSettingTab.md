@@ -31,11 +31,17 @@ export abstract class PluginSettingTab extends SettingTab
 |  [`app`](SettingTab/app) |  | [`App`](App) | <p>Reference to the app instance.</p><p>(Inherited from [SettingTab](SettingTab)<!-- -->)</p> |
 |  [`containerEl`](SettingTab/containerEl) |  | <code>HTMLElement</code> | <p>HTML element for the setting tab content.</p><p>(Inherited from [SettingTab](SettingTab)<!-- -->)</p> |
 |  [`icon`](SettingTab/icon) |  | [`IconName`](IconName) | <p>The icon to display in the settings sidebar.</p><p> 1.11.0</p><p>(Inherited from [SettingTab](SettingTab)<!-- -->)</p> |
+|  [`settingItems`](SettingTab/settingItems) |  | [`SettingDefinitionItem`](SettingDefinitionItem)<code>[]</code> | <p>Nested setting definitions as returned by getSettingDefinitions(). Populated by update().</p><p> 1.13.0</p><p>(Inherited from [SettingTab](SettingTab)<!-- -->)</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`display()`](SettingTab/display) | <code>abstract</code> | <p>Called when the settings tab should be rendered.</p><p>(Inherited from [SettingTab](SettingTab)<!-- -->)</p> |
+|  [`display()`](SettingTab/display) |  | <p>Override to render the tab imperatively.</p><p>Not called when  returns a non-empty array; the tab is rendered declaratively from those definitions instead. Only implement display() as a fallback for plugins that need to support Obsidian versions older than 1.13.0.</p><p>(Inherited from [SettingTab](SettingTab)<!-- -->)</p> |
+|  [`getControlValue(key)`](PluginSettingTab/getControlValue) |  | <p>Reads from <code>this.plugin.settings</code>. Override to read from a different data source.</p><p> 1.13.0</p> |
+|  [`getSettingDefinitions()`](PluginSettingTab/getSettingDefinitions) |  |  1.13.0 |
 |  [`hide()`](SettingTab/hide) |  | <p>Hides the contents of the setting tab. Any registered components should be unloaded when the view is hidden. Override this if you need to perform additional cleanup.</p><p>(Inherited from [SettingTab](SettingTab)<!-- -->)</p> |
+|  [`refreshDomState()`](SettingTab/refreshDomState) |  | <p>Re-evaluate every <code>visible</code> and <code>disabled</code> predicate against the current state and apply the result to the rendered DOM. Call this from a <code>render</code> callback's onChange (or any other imperative path) after mutating state that other settings' predicates depend on.</p><p>Cheap: toggles CSS state in place, no re-render. For changes that affect the structure of the definitions themselves (added or removed items), call <code>update()</code> instead.</p><p> 1.13.0</p><p>(Inherited from [SettingTab](SettingTab)<!-- -->)</p> |
+|  [`setControlValue(key, value)`](PluginSettingTab/setControlValue) |  | <p>Mutates and persists <code>this.plugin.settings</code>. Override to write to a different data source.</p><p> 1.13.0</p> |
+|  [`update()`](SettingTab/update) |  | <p>Stores the result of getSettingDefinitions() for rendering and search indexing. Called by addSettingTab() and by dynamic tabs when their data changes.</p><p> 1.13.0</p><p>(Inherited from [SettingTab](SettingTab)<!-- -->)</p> |
 

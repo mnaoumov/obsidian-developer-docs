@@ -16,3 +16,20 @@ Sets the default hotkey. It is recommended for plugins to avoid setting default 
 ```typescript
 hotkeys?: Hotkey[];
 ```
+
+## Example
+
+
+```ts
+this.addCommand({
+  id: 'example-command',
+  name: 'Example command',
+  // WARNING: as per comment above, it's not recommended to set default hotkeys
+  // this example is just for syntax demonstration purposes, not the recommended way to do it
+  hotkeys: [{
+    modifiers: ['Mod', 'Shift'],
+    key: 'l',
+  }],
+});
+```
+

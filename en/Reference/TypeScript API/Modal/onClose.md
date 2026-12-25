@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Modal.onClose() method
 
+Called when the modal is closed.
 
 **Signature:**
 

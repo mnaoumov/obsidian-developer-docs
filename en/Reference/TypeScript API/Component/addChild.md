@@ -9,9 +9,7 @@ cssclasses: hide-title
 
 ## Component.addChild() method
 
-Adds a child component, loading it if this component is loaded
-
- 0.12.0
+Adds a child component, loading it if this component is loaded.
 
 **Signature:**
 
@@ -23,7 +21,7 @@ addChild<T extends Component>(component: T): T;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>component</code> | <code>T</code> |  |
+|  <code>component</code> | <code>T</code> | <p>The component.</p><p> 0.12.0</p> |
 
 **Returns:**
 

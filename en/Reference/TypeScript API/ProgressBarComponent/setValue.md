@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## ProgressBarComponent.setValue() method
 
+Set the current value of the progress bar.
+
 **Signature:**
 
 ```typescript
@@ -19,7 +21,7 @@ setValue(value: number): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>value</code> | <code>number</code> | The progress amount, a value between 0-100. |
+|  <code>value</code> | <code>number</code> | The progress, from 0 to 100. |
 
 **Returns:**
 

@@ -21,6 +21,6 @@ constructor(app: App, scope?: Scope);
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>app</code> | [`App`](App) |  |
-|  <code>scope</code> | [`Scope`](Scope) | _(Optional)_ |
+|  <code>app</code> | [`App`](App) | The app instance. |
+|  <code>scope</code> | [`Scope`](Scope) | _(Optional)_ The parent keymap scope. Defaults to the app scope. |
 

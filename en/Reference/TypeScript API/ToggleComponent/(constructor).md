@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## ToggleComponent.(constructor)
 
- 0.9.7
+Constructs a new instance of the `ToggleComponent` class
 
 **Signature:**
 
@@ -21,5 +21,5 @@ constructor(containerEl: HTMLElement);
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>containerEl</code> | <code>HTMLElement</code> |  |
+|  <code>containerEl</code> | <code>HTMLElement</code> | <p>The container element.</p><p> 0.9.7</p> |
 

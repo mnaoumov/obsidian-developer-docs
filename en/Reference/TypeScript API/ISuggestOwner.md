@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## ISuggestOwner interface
 
+An owner that controls UI suggestions.
 
 **Signature:**
 

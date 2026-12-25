@@ -21,10 +21,20 @@ registerMarkdownPostProcessor(postProcessor: MarkdownPostProcessor, sortOrder?: 
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>postProcessor</code> | [`MarkdownPostProcessor`](MarkdownPostProcessor) |  |
-|  <code>sortOrder</code> | <code>number</code> | _(Optional)_ |
+|  <code>postProcessor</code> | [`MarkdownPostProcessor`](MarkdownPostProcessor) | The post processor. |
+|  <code>sortOrder</code> | <code>number</code> | _(Optional)_ The sort order. |
 
 **Returns:**
 
 [`MarkdownPostProcessor`](MarkdownPostProcessor)
+
+## Example
+
+
+```ts
+plugin.registerMarkdownPostProcessor((el, ctx) => {
+    el.createEl('strong');
+});
+```
+ 0.9.7
 

@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Force this menu to use native or DOM. (Only works on the desktop app)
 
- 0.16.0
-
 **Signature:**
 
 ```typescript
@@ -23,7 +21,7 @@ setUseNativeMenu(useNativeMenu: boolean): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>useNativeMenu</code> | <code>boolean</code> |  |
+|  <code>useNativeMenu</code> | <code>boolean</code> | <p>Whether to use a native menu.</p><p> 0.16.0</p> |
 
 **Returns:**
 

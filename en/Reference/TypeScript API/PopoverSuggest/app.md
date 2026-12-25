@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## PopoverSuggest.app property
 
+The app instance.
 
 **Signature:**
 

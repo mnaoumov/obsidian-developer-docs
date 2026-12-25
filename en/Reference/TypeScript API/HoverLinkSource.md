@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## HoverLinkSource interface
 
+A source for hover links.
 
 **Signature:**
 

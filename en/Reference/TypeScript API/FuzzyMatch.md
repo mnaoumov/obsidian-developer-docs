@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## FuzzyMatch interface
 
+The result of a fuzzy search.
+
  0.9.20
 
 **Signature:**
@@ -21,6 +23,6 @@ export interface FuzzyMatch<T>
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`item`](FuzzyMatch/item) |  | <code>T</code> |  0.9.20 |
-|  [`match`](FuzzyMatch/match) |  | [`SearchResult`](SearchResult) |  0.9.20 |
+|  [`item`](FuzzyMatch/item) |  | <code>T</code> | <p>The matched item.</p><p> 0.9.20</p> |
+|  [`match`](FuzzyMatch/match) |  | [`SearchResult`](SearchResult) | <p>The search result.</p><p> 0.9.20</p> |
 

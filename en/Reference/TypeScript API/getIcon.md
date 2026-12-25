@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## getIcon() function
 
-Create an SVG from an iconId. Returns null if no icon associated with the iconId.
+Create an SVG from an iconId. Returns `null` if no icon associated with the iconId.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ export function getIcon(iconId: string): SVGSVGElement | null;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>iconId</code> | <code>string</code> | the icon ID |
+|  <code>iconId</code> | <code>string</code> | the icon ID. |
 
 **Returns:**
 

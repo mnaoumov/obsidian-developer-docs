@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorSuggestContext.editor property
 
+The editor.
 
 **Signature:**
 

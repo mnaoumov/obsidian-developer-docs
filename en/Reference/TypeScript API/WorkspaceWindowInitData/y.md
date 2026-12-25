@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceWindowInitData.y property
 
+The y position of the window on the screen.
 
 **Signature:**
 

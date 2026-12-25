@@ -11,8 +11,10 @@ cssclasses: hide-title
 
 > Warning: This API is now obsolete.
 > 
-> - function signature changed. Use other form instead
+> - function signature changed. Use other form instead.
 > 
+
+Sets the active leaf.
 
 **Signature:**
 
@@ -24,9 +26,9 @@ setActiveLeaf(leaf: WorkspaceLeaf, pushHistory: boolean, focus: boolean): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) |  |
-|  <code>pushHistory</code> | <code>boolean</code> |  |
-|  <code>focus</code> | <code>boolean</code> |  |
+|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) | The leaf. |
+|  <code>pushHistory</code> | <code>boolean</code> | Whether to add the change to the navigation history. |
+|  <code>focus</code> | <code>boolean</code> | Whether to focus the leaf. |
 
 **Returns:**
 

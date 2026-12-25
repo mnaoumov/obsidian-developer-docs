@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownSectionInformation interface
 
+Markdown section information.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ export interface MarkdownSectionInformation
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`lineEnd`](MarkdownSectionInformation/lineEnd) |  | <code>number</code> |  |
-|  [`lineStart`](MarkdownSectionInformation/lineStart) |  | <code>number</code> |  |
-|  [`text`](MarkdownSectionInformation/text) |  | <code>string</code> |  |
+|  [`lineEnd`](MarkdownSectionInformation/lineEnd) |  | <code>number</code> | The end line of the section (0-based). |
+|  [`lineStart`](MarkdownSectionInformation/lineStart) |  | <code>number</code> | The start line of the section (0-based). |
+|  [`text`](MarkdownSectionInformation/text) |  | <code>string</code> | The text of the section. |
 

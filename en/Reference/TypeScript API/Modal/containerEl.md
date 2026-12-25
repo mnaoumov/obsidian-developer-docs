@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Modal.containerEl property
 
+The outermost element of the modal. Contains the modal (`.modal`<!-- -->) and the modal background element (`.modal-bg`<!-- -->).
 
 **Signature:**
 

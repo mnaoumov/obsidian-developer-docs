@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## ExtraButtonComponent class
 
+Extra button component, for secondary actions.
+
  0.9.7
 
 **Signature:**
@@ -28,16 +30,16 @@ export class ExtraButtonComponent extends BaseComponent
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
-|  [`extraSettingsEl`](ExtraButtonComponent/extraSettingsEl) |  | <code>HTMLElement</code> |  0.9.7 |
+|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p>Whether the component is disabled.</p><p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`extraSettingsEl`](ExtraButtonComponent/extraSettingsEl) |  | <code>HTMLElement</code> | <p>The button element.</p><p> 0.9.7</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`onClick(callback)`](ExtraButtonComponent/onClick) |  |  0.9.7 |
-|  [`setDisabled(disabled)`](ExtraButtonComponent/setDisabled) |  |  1.2.3 |
-|  [`setIcon(icon)`](ExtraButtonComponent/setIcon) |  |  |
-|  [`setTooltip(tooltip, options)`](ExtraButtonComponent/setTooltip) |  |  1.1.0 |
-|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining</p><p> 0.9.7</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`onClick(callback)`](ExtraButtonComponent/onClick) |  | Set the callback to be called when the extra button is clicked. |
+|  [`setDisabled(disabled)`](ExtraButtonComponent/setDisabled) |  | Set whether the extra button is disabled. |
+|  [`setIcon(icon)`](ExtraButtonComponent/setIcon) |  | Set the icon of the extra button. |
+|  [`setTooltip(tooltip, options)`](ExtraButtonComponent/setTooltip) |  | Set the tooltip of the extra button. |
+|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining.</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 

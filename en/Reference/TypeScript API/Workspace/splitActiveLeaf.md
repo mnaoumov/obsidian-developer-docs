@@ -14,6 +14,8 @@ cssclasses: hide-title
 > - You should use [ | getLeaf(true)](obsidian.workspace.getleaf_1.md) instead which does the same thing.  0.9.7
 > 
 
+Split the active leaf.
+
 **Signature:**
 
 ```typescript
@@ -24,7 +26,7 @@ splitActiveLeaf(direction?: SplitDirection): WorkspaceLeaf;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>direction</code> | [`SplitDirection`](SplitDirection) | _(Optional)_ |
+|  <code>direction</code> | [`SplitDirection`](SplitDirection) | _(Optional)_ The direction to split in. |
 
 **Returns:**
 

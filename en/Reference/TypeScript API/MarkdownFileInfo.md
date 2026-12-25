@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownFileInfo interface
 
+Information about a Markdown editor, such as its file and its editor.
 
 **Signature:**
 
@@ -21,7 +22,7 @@ export interface MarkdownFileInfo extends HoverParent
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`app`](MarkdownFileInfo/app) |  | [`App`](App) |  |
-|  [`editor?`](MarkdownFileInfo/editor) |  | [`Editor`](Editor) | _(Optional)_ |
-|  [`hoverPopover`](HoverParent/hoverPopover) |  | [`HoverPopover`](HoverPopover)<code> &#124; null</code> | <p> 0.11.13</p><p>(Inherited from [HoverParent](HoverParent)<!-- -->)</p> |
+|  [`app`](MarkdownFileInfo/app) |  | [`App`](App) | The app instance. |
+|  [`editor?`](MarkdownFileInfo/editor) |  | [`Editor`](Editor) | _(Optional)_ The editor, if there is one. |
+|  [`hoverPopover`](HoverParent/hoverPopover) |  | [`HoverPopover`](HoverPopover)<code> &#124; null</code> | <p>The hover popover currently owned by this parent, if any.</p><p> 0.11.13</p><p>(Inherited from [HoverParent](HoverParent)<!-- -->)</p> |
 

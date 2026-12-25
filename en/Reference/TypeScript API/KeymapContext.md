@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## KeymapContext interface
 
+The context passed to a keymap event listener.
 
 **Signature:**
 
@@ -21,7 +22,7 @@ export interface KeymapContext extends KeymapInfo
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`key`](KeymapInfo/key) |  | <code>string &#124; null</code> | <p> 0.10.4</p><p>(Inherited from [KeymapInfo](KeymapInfo)<!-- -->)</p> |
-|  [`modifiers`](KeymapInfo/modifiers) |  | <code>string &#124; null</code> | <p> 0.10.4</p><p>(Inherited from [KeymapInfo](KeymapInfo)<!-- -->)</p> |
+|  [`key`](KeymapInfo/key) |  | <code>string &#124; null</code> | <p>The main key of the key combination.</p><p> 0.10.4</p><p>(Inherited from [KeymapInfo](KeymapInfo)<!-- -->)</p> |
+|  [`modifiers`](KeymapInfo/modifiers) |  | <code>string &#124; null</code> | <p>The modifier keys of the key combination, separated by commas, such as <code>'Mod,Shift'</code>.</p><p> 0.10.4</p><p>(Inherited from [KeymapInfo](KeymapInfo)<!-- -->)</p> |
 |  [`vkey`](KeymapContext/vkey) |  | <code>string</code> | Interpreted virtual key. |
 

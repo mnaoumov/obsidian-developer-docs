@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## TooltipPlacement type
 
+Where to show a tooltip relative to its element.
 
 **Signature:**
 

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Tasks class
 
+A collection of tasks to wait for, such as cleanup work before the app quits.
+
  0.10.2
 
 **Signature:**
@@ -21,8 +23,8 @@ export class Tasks
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`add(callback)`](Tasks/add) |  |  0.10.2 |
-|  [`addPromise(promise)`](Tasks/addPromise) |  |  0.10.2 |
-|  [`isEmpty()`](Tasks/isEmpty) |  |  0.10.2 |
-|  [`promise()`](Tasks/promise) |  |  0.10.2 |
+|  [`add(callback)`](Tasks/add) |  | Add a task. |
+|  [`addPromise(promise)`](Tasks/addPromise) |  | Add a promise to wait for. |
+|  [`isEmpty()`](Tasks/isEmpty) |  | <p>Check if there are no tasks.</p><p> 0.10.2</p> |
+|  [`promise()`](Tasks/promise) |  | <p>Get a promise that resolves when all tasks have completed.</p><p> 0.10.2</p> |
 

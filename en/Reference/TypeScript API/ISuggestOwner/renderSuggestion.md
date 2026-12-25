@@ -21,10 +21,21 @@ renderSuggestion(value: T, el: HTMLElement): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>value</code> | <code>T</code> |  |
-|  <code>el</code> | <code>HTMLElement</code> |  |
+|  <code>value</code> | <code>T</code> | The suggestion. |
+|  <code>el</code> | <code>HTMLElement</code> | The element to render into. |
 
 **Returns:**
 
 `void`
+
+## Example
+
+
+```ts
+class MySuggestOwner implements ISuggestOwner<string> {
+    public renderSuggestion(value: string, el: HTMLElement): void {
+        el.createEl('strong', { text: value });
+    }
+}
+```
 

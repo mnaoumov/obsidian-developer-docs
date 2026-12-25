@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## BlockSubpathResult interface
 
- 0.13.26
+Subpath result for a block from [resolveSubpath()](resolveSubpath)<!-- -->.
 
 **Signature:**
 
@@ -18,13 +18,21 @@ export interface BlockSubpathResult extends SubpathResult
 ```
 **Extends:** [`SubpathResult`](SubpathResult)
 
+## Example
+
+
+```ts
+console.log(resolveSubpath(myNoteCache, '#^foo'));
+```
+ 0.13.26
+
 ## Properties
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`block`](BlockSubpathResult/block) |  | [`BlockCache`](BlockCache) |  |
-|  [`end`](SubpathResult/end) |  | [`Loc`](Loc)<code> &#124; null</code> | <p>(Inherited from [SubpathResult](SubpathResult)<!-- -->)</p> |
-|  [`list?`](BlockSubpathResult/list) |  | [`ListItemCache`](ListItemCache) | _(Optional)_ |
-|  [`start`](SubpathResult/start) |  | [`Loc`](Loc) | <p>(Inherited from [SubpathResult](SubpathResult)<!-- -->)</p> |
-|  [`type`](BlockSubpathResult/type) |  | <code>'block'</code> |  |
+|  [`block`](BlockSubpathResult/block) |  | [`BlockCache`](BlockCache) | The block. |
+|  [`end`](SubpathResult/end) |  | [`Loc`](Loc)<code> &#124; null</code> | <p>The end of the subpath.</p><p>(Inherited from [SubpathResult](SubpathResult)<!-- -->)</p> |
+|  [`list?`](BlockSubpathResult/list) |  | [`ListItemCache`](ListItemCache) | _(Optional)_ The list item, if the block is a list item. |
+|  [`start`](SubpathResult/start) |  | [`Loc`](Loc) | <p>The start of the subpath.</p><p>(Inherited from [SubpathResult](SubpathResult)<!-- -->)</p> |
+|  [`type`](BlockSubpathResult/type) |  | <code>'block'</code> | The type of the subpath result. |
 

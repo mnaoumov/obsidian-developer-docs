@@ -21,12 +21,12 @@ export function iterateRefs(refs: Reference[], cb: (ref: Reference) => boolean |
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>refs</code> | [`Reference`](Reference)<code>[]</code> |  |
-|  <code>cb</code> | <code>(ref: </code>[`Reference`](Reference)<code>) =&gt; boolean &#124; void</code> |  |
+|  <code>refs</code> | [`Reference`](Reference)<code>[]</code> | The references. |
+|  <code>cb</code> | <code>(ref: </code>[`Reference`](Reference)<code>) =&gt; boolean &#124; void</code> | Called for each reference. |
 
 **Returns:**
 
 `boolean`
 
-true if callback ever returns true, false otherwise.
+`true` if callback ever returns `true`<!-- -->, `false` otherwise.
 

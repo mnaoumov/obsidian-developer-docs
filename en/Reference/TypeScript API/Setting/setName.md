@@ -9,19 +9,19 @@ cssclasses: hide-title
 
 ## Setting.setName() method
 
- 0.12.16
+Set the name of the setting.
 
 **Signature:**
 
 ```typescript
-setName(name: string | DocumentFragment): this;
+setName(name: string): this;
 ```
 
 ## Parameters
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>name</code> | <code>string &#124; </code><code>DocumentFragment</code> |  |
+|  <code>name</code> | <code>string</code> | <p>The name.</p><p> 0.9.7</p> |
 
 **Returns:**
 

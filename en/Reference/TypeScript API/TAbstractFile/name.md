@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## TAbstractFile.name property
 
+The name of the file.
+
  0.9.7
 
 **Signature:**

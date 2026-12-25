@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## SearchComponent.onChanged() method
 
+Called when the value changes.
 
 **Signature:**
 

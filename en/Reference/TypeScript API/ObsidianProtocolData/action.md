@@ -9,9 +9,18 @@ cssclasses: hide-title
 
 ## ObsidianProtocolData.action property
 
+The action to perform.
 
 **Signature:**
 
 ```typescript
 action: string;
 ```
+
+## Example
+
+
+```ts
+console.log(obsidianProtocolData.action); // foo
+```
+

@@ -21,9 +21,19 @@ registerEditorExtension(extension: Extension): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>extension</code> | <code>Extension</code> | <p>must be a CodeMirror 6 <code>Extension</code>, or an array of Extensions.</p><p> 0.12.8</p> |
+|  <code>extension</code> | <code>Extension</code> | must be a CodeMirror 6 <code>Extension</code>, or an array of Extensions. |
 
 **Returns:**
 
 `void`
+
+## Example
+
+
+```ts
+const myViewPlugin = ViewPlugin.fromClass(MyViewPlugin);
+const myStateField = StateField.define<DecorationSet>(myStateFieldConfig);
+plugin.registerEditorExtension([myViewPlugin, myStateField]);
+```
+ 0.12.8
 

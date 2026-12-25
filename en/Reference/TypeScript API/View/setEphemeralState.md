@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## View.setEphemeralState() method
 
- 0.9.7
+Set the ephemeral state of the view.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setEphemeralState(state: unknown): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>state</code> | <code>unknown</code> |  |
+|  <code>state</code> | <code>unknown</code> | <p>The ephemeral state.</p><p> 0.9.7</p> |
 
 **Returns:**
 

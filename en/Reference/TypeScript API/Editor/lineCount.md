@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.lineCount() method
 
-Gets the number of lines in the document
+Gets the number of lines in the document.
 
  0.11.11
 

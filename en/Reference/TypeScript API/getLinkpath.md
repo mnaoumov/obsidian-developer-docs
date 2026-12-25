@@ -21,11 +21,18 @@ export function getLinkpath(linktext: string): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>linktext</code> | <code>string</code> | A wikilink without the leading \[\[ and trailing \]\] |
+|  <code>linktext</code> | <code>string</code> | A wikilink without the leading \[\[ and trailing \]\]. |
 
 **Returns:**
 
 `string`
 
-the name of the file that is being linked to.
+The name of the file that is being linked to.
+
+## Example
+
+
+```ts
+console.log(getLinkpath('foo#bar')); // foo
+```
 

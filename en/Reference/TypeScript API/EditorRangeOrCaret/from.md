@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorRangeOrCaret.from property
 
+The start position.
 
 **Signature:**
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownPreviewRenderer.unregisterPostProcessor() method
 
- 0.9.7
+Unregister a post processor.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ static unregisterPostProcessor(postProcessor: MarkdownPostProcessor): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>postProcessor</code> | [`MarkdownPostProcessor`](MarkdownPostProcessor) |  |
+|  <code>postProcessor</code> | [`MarkdownPostProcessor`](MarkdownPostProcessor) | <p>The post processor.</p><p> 0.9.7</p> |
 
 **Returns:**
 

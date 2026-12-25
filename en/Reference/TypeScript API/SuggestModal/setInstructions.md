@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## SuggestModal.setInstructions() method
 
- 0.9.20
+Set the instructions shown in the modal.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setInstructions(instructions: Instruction[]): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>instructions</code> | [`Instruction`](Instruction)<code>[]</code> |  |
+|  <code>instructions</code> | [`Instruction`](Instruction)<code>[]</code> | <p>The instructions.</p><p> 0.9.20</p> |
 
 **Returns:**
 

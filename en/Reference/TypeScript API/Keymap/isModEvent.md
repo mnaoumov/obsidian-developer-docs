@@ -9,9 +9,7 @@ cssclasses: hide-title
 
 ## Keymap.isModEvent() method
 
-Translates an event into the type of pane that should open. Returns 'tab' if the modifier key Cmd/Ctrl is pressed OR if this is a middle-click MouseEvent. Returns 'split' if Cmd/Ctrl+Alt is pressed. Returns 'window' if Cmd/Ctrl+Alt+Shift is pressed.
-
- 0.16.0
+Translates an event into the type of pane that should open.
 
 **Signature:**
 
@@ -23,9 +21,13 @@ static isModEvent(evt?: UserEvent | null): PaneType | boolean;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>evt</code> | [`UserEvent`](UserEvent)<code> &#124; null</code> | _(Optional)_ |
+|  <code>evt</code> | [`UserEvent`](UserEvent)<code> &#124; null</code> | _(Optional)_ The event. |
 
 **Returns:**
 
 [`PaneType`](PaneType)` | boolean`
+
+- `false` if `evt` is `null`<!-- -->, `undefined` or none of the modifier keys are pressed. - `'tab'` if Cmd/Ctrl is pressed, or if `evt` is a middle click. - `'split'` if Cmd/Ctrl+Alt is pressed. - `'window'` if Cmd/Ctrl+Alt+Shift is pressed.
+
+ 0.16.0
 

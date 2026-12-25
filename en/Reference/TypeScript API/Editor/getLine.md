@@ -9,9 +9,7 @@ cssclasses: hide-title
 
 ## Editor.getLine() method
 
-Get the text at line (0-indexed)
-
- 0.11.11
+Get the text at line index (0-based).
 
 **Signature:**
 
@@ -23,7 +21,7 @@ abstract getLine(line: number): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>line</code> | <code>number</code> |  |
+|  <code>line</code> | <code>number</code> | <p>The line index.</p><p> 0.11.11</p> |
 
 **Returns:**
 

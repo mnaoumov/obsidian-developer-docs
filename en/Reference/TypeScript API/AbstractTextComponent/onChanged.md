@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## AbstractTextComponent.onChanged() method
 
+Manually invokes the callback registered with `onChange`<!-- -->.
+
  0.9.21
 
 **Signature:**

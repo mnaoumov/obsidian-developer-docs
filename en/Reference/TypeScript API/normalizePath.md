@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## normalizePath() function
 
+Normalizes a path: uses forward slashes, removes duplicate, leading and trailing slashes, replaces non-breaking spaces with regular spaces, and applies Unicode NFC normalization.
 
 **Signature:**
 
@@ -20,9 +21,22 @@ export function normalizePath(path: string): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>path</code> | <code>string</code> |  |
+|  <code>path</code> | <code>string</code> | The path. |
 
 **Returns:**
 
 `string`
+
+## Example
+
+
+```ts
+normalizePath('foo/bar'); // foo/bar
+normalizePath('/foo/bar'); // foo/bar
+normalizePath('foo/bar/'); // foo/bar
+normalizePath('foo//bar'); // foo/bar
+normalizePath('foo\\bar'); // foo/bar
+normalizePath('foo\u00A0bar'); // foo bar
+normalizePath('foo\u202Fbar'); // foo bar
+```
 

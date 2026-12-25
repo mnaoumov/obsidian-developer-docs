@@ -14,14 +14,14 @@ cssclasses: hide-title
 **Signature:**
 
 ```typescript
-onChange(cb: (value: string) => unknown): this;
+onChange(cb: (value: string | null) => unknown): this;
 ```
 
 ## Parameters
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>(value: string) =&gt; unknown</code> |  |
+|  <code>cb</code> | <code>(value: string &#124; null) =&gt; unknown</code> |  |
 
 **Returns:**
 

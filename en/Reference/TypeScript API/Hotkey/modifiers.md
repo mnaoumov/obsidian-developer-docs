@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Hotkey.modifiers property
 
+The modifier keys.
 
 **Signature:**
 

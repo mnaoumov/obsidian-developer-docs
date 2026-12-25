@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## AbstractTextComponent.setPlaceholder() method
 
- 0.9.7
+Sets the placeholder of the input element.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setPlaceholder(placeholder: string): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>placeholder</code> | <code>string</code> |  |
+|  <code>placeholder</code> | <code>string</code> | <p>The placeholder text.</p><p> 0.9.7</p> |
 
 **Returns:**
 

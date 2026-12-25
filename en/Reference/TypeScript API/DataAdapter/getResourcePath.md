@@ -27,3 +27,10 @@ getResourcePath(normalizedPath: string): string;
 
 `string`
 
+## Example
+
+
+```ts
+createEl('img', { attr: { src: adapter.getResourcePath('foo/bar.jpg') } });
+```
+

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorTransaction interface
 
+A set of changes to apply to the editor in one transaction.
 
 **Signature:**
 
@@ -20,8 +21,8 @@ export interface EditorTransaction
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`changes?`](EditorTransaction/changes) |  | [`EditorChange`](EditorChange)<code>[]</code> | _(Optional)_ |
-|  [`replaceSelection?`](EditorTransaction/replaceSelection) |  | <code>string</code> | _(Optional)_ |
-|  [`selection?`](EditorTransaction/selection) |  | [`EditorRangeOrCaret`](EditorRangeOrCaret) | _(Optional)_ |
-|  [`selections?`](EditorTransaction/selections) |  | [`EditorRangeOrCaret`](EditorRangeOrCaret)<code>[]</code> | _(Optional)_ Multiple selections, overrides <code>selection</code>. |
+|  [`changes?`](EditorTransaction/changes) |  | [`EditorChange`](EditorChange)<code>[]</code> | _(Optional)_ The changes to apply. |
+|  [`replaceSelection?`](EditorTransaction/replaceSelection) |  | <code>string</code> | _(Optional)_ Text to replace the current selection with. |
+|  [`selection?`](EditorTransaction/selection) |  | [`EditorRangeOrCaret`](EditorRangeOrCaret) | _(Optional)_ The new selection. |
+|  [`selections?`](EditorTransaction/selections) |  | [`EditorRangeOrCaret`](EditorRangeOrCaret)<code>[]</code> | _(Optional)_ List of selections for multiple cursors. |
 

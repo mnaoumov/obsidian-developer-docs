@@ -9,15 +9,13 @@ cssclasses: hide-title
 
 ## Workspace.getLeaf() method
 
-If newLeaf is false (or not set) then an existing leaf which can be navigated is returned, or a new leaf will be created if there was no leaf available.
+If newLeaf is `false` (or not set) then an existing leaf which can be navigated is returned, or a new leaf will be created if there was no leaf available.
 
 If newLeaf is `'tab'` or `true` then a new leaf will be created in the preferred location within the root split and returned.
 
 If newLeaf is `'split'` then a new leaf will be created adjacent to the currently active leaf.
 
 If newLeaf is `'window'` then a popout window will be created with a new leaf inside.
-
- 0.16.0
 
 **Signature:**
 
@@ -29,7 +27,7 @@ getLeaf(newLeaf?: PaneType | boolean): WorkspaceLeaf;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>newLeaf</code> | [`PaneType`](PaneType)<code> &#124; boolean</code> | _(Optional)_ |
+|  <code>newLeaf</code> | [`PaneType`](PaneType)<code> &#124; boolean</code> | <p>_(Optional)_ Where to open a new leaf, <code>true</code> to open a new tab, or <code>false</code> to get an existing leaf.</p><p> 0.16.0</p> |
 
 **Returns:**
 

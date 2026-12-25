@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Editor.focus() method
 
+Focus the editor.
+
  0.11.11
 
 **Signature:**

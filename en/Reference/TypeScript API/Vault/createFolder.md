@@ -29,7 +29,7 @@ createFolder(path: string): Promise<TFolder>;
 
 ## Exceptions
 
-Error if folder already exists
+Error if folder already exists.
 
  1.4.0
 

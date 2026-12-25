@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## HeadingSubpathResult interface
 
- 0.9.16
+Subpath result for a heading from [resolveSubpath()](resolveSubpath)<!-- -->.
 
 **Signature:**
 
@@ -18,13 +18,21 @@ export interface HeadingSubpathResult extends SubpathResult
 ```
 **Extends:** [`SubpathResult`](SubpathResult)
 
+## Example
+
+
+```ts
+console.log(resolveSubpath(myNoteCache, '#foo'));
+```
+ 0.9.16
+
 ## Properties
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`current`](HeadingSubpathResult/current) |  | [`HeadingCache`](HeadingCache) |  0.9.16 |
-|  [`end`](SubpathResult/end) |  | [`Loc`](Loc)<code> &#124; null</code> | <p>(Inherited from [SubpathResult](SubpathResult)<!-- -->)</p> |
-|  [`next`](HeadingSubpathResult/next) |  | [`HeadingCache`](HeadingCache) |  0.9.16 |
-|  [`start`](SubpathResult/start) |  | [`Loc`](Loc) | <p>(Inherited from [SubpathResult](SubpathResult)<!-- -->)</p> |
-|  [`type`](HeadingSubpathResult/type) |  | <code>'heading'</code> |  0.9.16 |
+|  [`current`](HeadingSubpathResult/current) |  | [`HeadingCache`](HeadingCache) | <p>The heading.</p><p> 0.9.16</p> |
+|  [`end`](SubpathResult/end) |  | [`Loc`](Loc)<code> &#124; null</code> | <p>The end of the subpath.</p><p>(Inherited from [SubpathResult](SubpathResult)<!-- -->)</p> |
+|  [`next`](HeadingSubpathResult/next) |  | [`HeadingCache`](HeadingCache) | <p>The next heading on the same or a higher level.</p><p> 0.9.16</p> |
+|  [`start`](SubpathResult/start) |  | [`Loc`](Loc) | <p>The start of the subpath.</p><p>(Inherited from [SubpathResult](SubpathResult)<!-- -->)</p> |
+|  [`type`](HeadingSubpathResult/type) |  | <code>'heading'</code> | <p>The type of the subpath result.</p><p> 0.9.16</p> |
 

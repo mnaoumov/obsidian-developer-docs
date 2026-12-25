@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MenuPositionDef.y property
 
+The y coordinate.
 
 **Signature:**
 

@@ -11,6 +11,8 @@ cssclasses: hide-title
 
 Adds a separator. Only works when menu is not shown yet.
 
+ 0.15.3
+
 **Signature:**
 
 ```typescript

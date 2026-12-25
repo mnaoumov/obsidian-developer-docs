@@ -21,7 +21,7 @@ addSettingTab(settingTab: PluginSettingTab): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>settingTab</code> | [`PluginSettingTab`](PluginSettingTab) |  |
+|  <code>settingTab</code> | [`PluginSettingTab`](PluginSettingTab) | <p>The setting tab.</p><p> 0.9.7</p> |
 
 **Returns:**
 

@@ -33,15 +33,15 @@ processFrontMatter(file: TFile, fn: (frontmatter: any) => void, options?: DataWr
 
 ## Exceptions
 
-YAMLParseError if the YAML parsing fails
+YAMLParseError if the YAML parsing fails.
 
-any errors that your callback function throws
+any errors that your callback function throws.
 
 ## Example
 
 
 ```ts
-app.fileManager.processFrontMatter(file, (frontmatter) => {
+await fileManager.processFrontMatter(file, (frontmatter) => {
     frontmatter['key1'] = value;
     delete frontmatter['key2'];
 });

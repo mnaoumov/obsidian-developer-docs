@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## BlockSubpathResult.list property
 
+The list item, if the block is a list item.
 
 **Signature:**
 

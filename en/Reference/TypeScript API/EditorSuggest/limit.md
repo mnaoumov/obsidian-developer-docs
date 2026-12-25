@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## EditorSuggest.limit property
 
-Override this to use a different limit for suggestion items
+Override this to use a different limit for suggestion items.
 
  0.12.17
 

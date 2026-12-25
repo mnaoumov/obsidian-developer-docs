@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## ColorComponent.setValueRgb() method
 
- 1.0.0
+Set the current value of the color picker as an RGB object.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setValueRgb(rgb: RGB): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>rgb</code> | [`RGB`](RGB) |  |
+|  <code>rgb</code> | [`RGB`](RGB) | <p>The color.</p><p> 1.0.0</p> |
 
 **Returns:**
 

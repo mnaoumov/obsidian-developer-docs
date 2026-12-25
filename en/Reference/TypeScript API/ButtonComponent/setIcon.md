@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## ButtonComponent.setIcon() method
 
- 1.1.0
+Sets the icon of the button.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setIcon(icon: IconName): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>icon</code> | [`IconName`](IconName) |  |
+|  <code>icon</code> | [`IconName`](IconName) | <p>The icon ID.</p><p> 1.1.0</p> |
 
 **Returns:**
 

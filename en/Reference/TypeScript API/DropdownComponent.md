@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## DropdownComponent class
 
+Dropdown component.
+
  0.9.7
 
 **Signature:**
@@ -28,19 +30,19 @@ export class DropdownComponent extends ValueComponent<string>
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
-|  [`selectEl`](DropdownComponent/selectEl) |  | <code>HTMLSelectElement</code> |  0.9.7 |
+|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p>Whether the component is disabled.</p><p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`selectEl`](DropdownComponent/selectEl) |  | <code>HTMLSelectElement</code> | <p>The <code>&lt;select&gt;</code> element.</p><p> 0.9.7</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`addOption(value, display)`](DropdownComponent/addOption) |  |  0.9.7 |
-|  [`addOptions(options)`](DropdownComponent/addOptions) |  |  0.9.7 |
-|  [`getValue()`](DropdownComponent/getValue) |  |  0.9.7 |
-|  [`onChange(callback)`](DropdownComponent/onChange) |  |  0.9.7 |
-|  [`registerOptionListener(listeners, key)`](ValueComponent/registerOptionListener) |  | <p> 0.9.7</p><p>(Inherited from [ValueComponent](ValueComponent)<!-- -->)</p> |
-|  [`setDisabled(disabled)`](DropdownComponent/setDisabled) |  |  1.2.3 |
-|  [`setValue(value)`](DropdownComponent/setValue) |  |  0.9.7 |
-|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining</p><p> 0.9.7</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`addOption(value, display)`](DropdownComponent/addOption) |  | Add an option to the dropdown. |
+|  [`addOptions(options)`](DropdownComponent/addOptions) |  | Add multiple options to the dropdown. |
+|  [`getValue()`](DropdownComponent/getValue) |  | <p>Get the selected value of the dropdown.</p><p> 0.9.7</p> |
+|  [`onChange(callback)`](DropdownComponent/onChange) |  | Set the callback to be called when the value changes. |
+|  [`registerOptionListener(listeners, key)`](ValueComponent/registerOptionListener) |  | <p>Adds a function to <code>listeners</code> under <code>key</code> that gets the value of this component. If the function is called with a value, the component's value is set first.</p><p>(Inherited from [ValueComponent](ValueComponent)<!-- -->)</p> |
+|  [`setDisabled(disabled)`](DropdownComponent/setDisabled) |  | Set whether the dropdown is disabled. |
+|  [`setValue(value)`](DropdownComponent/setValue) |  | Set the selected value of the dropdown. |
+|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining.</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 

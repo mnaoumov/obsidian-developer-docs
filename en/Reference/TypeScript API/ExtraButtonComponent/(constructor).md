@@ -21,5 +21,5 @@ constructor(containerEl: HTMLElement);
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>containerEl</code> | <code>HTMLElement</code> |  |
+|  <code>containerEl</code> | <code>HTMLElement</code> | The element to add the button to. |
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Command.mobileOnly property
 
+Whether the command is only available on mobile.
 
 **Signature:**
 

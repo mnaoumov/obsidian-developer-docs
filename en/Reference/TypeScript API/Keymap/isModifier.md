@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Checks whether the modifier key is pressed during this event.
 
- 0.12.17
-
 **Signature:**
 
 ```typescript
@@ -23,10 +21,20 @@ static isModifier(evt: MouseEvent | TouchEvent | KeyboardEvent, modifier: Modifi
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>evt</code> | <code>MouseEvent</code><code> &#124; </code><code>TouchEvent</code><code> &#124; </code><code>KeyboardEvent</code> |  |
-|  <code>modifier</code> | [`Modifier`](Modifier) |  |
+|  <code>evt</code> | <code>MouseEvent</code><code> &#124; </code><code>TouchEvent</code><code> &#124; </code><code>KeyboardEvent</code> | The event. |
+|  <code>modifier</code> | [`Modifier`](Modifier) | The modifier. |
 
 **Returns:**
 
 `boolean`
+
+## Example
+
+
+```ts
+if (Keymap.isModifier(evt, 'Ctrl')) {
+    console.log('Ctrl is pressed');
+}
+```
+ 0.12.17
 

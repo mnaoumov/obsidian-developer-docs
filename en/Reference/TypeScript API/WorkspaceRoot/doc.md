@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceRoot.doc property
 
+The document this container is in.
 
 **Signature:**
 

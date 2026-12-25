@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.replaceRange() method
 
- 0.11.11
+Replace the text between two positions.
 
 **Signature:**
 
@@ -21,10 +21,10 @@ abstract replaceRange(replacement: string, from: EditorPosition, to?: EditorPosi
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>replacement</code> | <code>string</code> |  |
-|  <code>from</code> | [`EditorPosition`](EditorPosition) |  |
-|  <code>to</code> | [`EditorPosition`](EditorPosition) | _(Optional)_ |
-|  <code>origin</code> | <code>string</code> | _(Optional)_ |
+|  <code>replacement</code> | <code>string</code> | The replacement text. |
+|  <code>from</code> | [`EditorPosition`](EditorPosition) | The start position. |
+|  <code>to</code> | [`EditorPosition`](EditorPosition) | _(Optional)_ The end position. If omitted, the text is inserted at <code>from</code>. |
+|  <code>origin</code> | <code>string</code> | <p>_(Optional)_ The user event that triggered the replacement.</p><p> 0.11.11</p> |
 
 **Returns:**
 

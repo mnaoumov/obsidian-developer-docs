@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Runs the callback function right away if layout is already ready, or push it to a queue to be called later when layout is ready.
 
- 0.11.0
-
 **Signature:**
 
 ```typescript
@@ -23,7 +21,7 @@ onLayoutReady(callback: () => any): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>callback</code> | <code>() =&gt; any</code> |  |
+|  <code>callback</code> | <code>() =&gt; any</code> | <p>The callback.</p><p> 0.11.0</p> |
 
 **Returns:**
 

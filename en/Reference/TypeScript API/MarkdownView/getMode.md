@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownView.getMode() method
 
+Get the current mode of the Markdown view.
 
 **Signature:**
 

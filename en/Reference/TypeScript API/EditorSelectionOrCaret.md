@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## EditorSelectionOrCaret interface
 
+Represents a selection or caret in the editor.
+
  0.12.11
 
 **Signature:**
@@ -21,6 +23,6 @@ export interface EditorSelectionOrCaret
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`anchor`](EditorSelectionOrCaret/anchor) |  | [`EditorPosition`](EditorPosition) |  |
-|  [`head?`](EditorSelectionOrCaret/head) |  | [`EditorPosition`](EditorPosition) | _(Optional)_ |
+|  [`anchor`](EditorSelectionOrCaret/anchor) |  | [`EditorPosition`](EditorPosition) | The position where the selection started. |
+|  [`head?`](EditorSelectionOrCaret/head) |  | [`EditorPosition`](EditorPosition) | _(Optional)_ The position of the cursor, where the selection ends. If omitted, this represents a caret at <code>anchor</code>. |
 

@@ -22,10 +22,16 @@ create(path: string, data: string, options?: DataWriteOptions): Promise<TFile>;
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 |  <code>path</code> | <code>string</code> | Vault absolute path for the new file, with extension. |
-|  <code>data</code> | <code>string</code> | text content for the new file. |
-|  <code>options</code> | [`DataWriteOptions`](DataWriteOptions) | <p>_(Optional)_ (Optional)</p><p> 0.9.7</p> |
+|  <code>data</code> | <code>string</code> | The text content. |
+|  <code>options</code> | [`DataWriteOptions`](DataWriteOptions) | _(Optional)_ Write options. |
 
 **Returns:**
 
 `Promise<`[`TFile`](TFile)`>`
+
+## Exceptions
+
+Error if file already exists.
+
+ 0.9.7
 

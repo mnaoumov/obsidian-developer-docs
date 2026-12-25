@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Hotkey.key property
 
+The main key.
 
 **Signature:**
 

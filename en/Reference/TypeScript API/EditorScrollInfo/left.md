@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorScrollInfo.left property
 
+The horizontal scroll position.
 
 **Signature:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## parseFrontMatterEntry() function
 
+Gets an entry from the frontmatter object.
 
 **Signature:**
 
@@ -20,10 +21,20 @@ export function parseFrontMatterEntry(frontmatter: any | null, key: string | Reg
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>frontmatter</code> | <code>any &#124; null</code> |  |
-|  <code>key</code> | <code>string &#124; </code><code>RegExp</code> |  |
+|  <code>frontmatter</code> | <code>any &#124; null</code> | The frontmatter object. |
+|  <code>key</code> | <code>string &#124; </code><code>RegExp</code> | The key, or a pattern to match keys against. |
 
 **Returns:**
 
 `any | null`
+
+The value, or `null` if the key is not found.
+
+## Example
+
+
+```ts
+console.log(parseFrontMatterEntry({ foo: 'bar' }, 'foo')); // bar
+console.log(parseFrontMatterEntry({ baz: 'qux' }, /ba./)); // qux
+```
 

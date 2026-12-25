@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## FileStats interface
 
+Metadata about the file on disk.
 
 **Signature:**
 

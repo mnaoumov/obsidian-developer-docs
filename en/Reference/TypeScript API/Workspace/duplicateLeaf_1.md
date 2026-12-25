@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Workspace.duplicateLeaf() method
 
- 1.1.0
+Duplicate a leaf.
 
 **Signature:**
 
@@ -21,9 +21,9 @@ duplicateLeaf(leaf: WorkspaceLeaf, leafType: PaneType | boolean, direction?: Spl
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) |  |
-|  <code>leafType</code> | [`PaneType`](PaneType)<code> &#124; boolean</code> |  |
-|  <code>direction</code> | [`SplitDirection`](SplitDirection) | _(Optional)_ |
+|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) | The leaf. |
+|  <code>leafType</code> | [`PaneType`](PaneType)<code> &#124; boolean</code> | Where to open the duplicate. See [Workspace.getLeaf](obsidian.workspace.getleaf_1.md). |
+|  <code>direction</code> | [`SplitDirection`](SplitDirection) | <p>_(Optional)_ The direction to split in, if <code>leafType</code> is <code>'split'</code>.</p><p> 1.1.0</p> |
 
 **Returns:**
 

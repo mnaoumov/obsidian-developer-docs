@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## SubpathResult interface
 
+The result of resolving a subpath.
 
 **Signature:**
 
@@ -20,6 +21,6 @@ export interface SubpathResult
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`end`](SubpathResult/end) |  | [`Loc`](Loc)<code> &#124; null</code> |  |
-|  [`start`](SubpathResult/start) |  | [`Loc`](Loc) |  |
+|  [`end`](SubpathResult/end) |  | [`Loc`](Loc)<code> &#124; null</code> | The end of the subpath. |
+|  [`start`](SubpathResult/start) |  | [`Loc`](Loc) | The start of the subpath. |
 

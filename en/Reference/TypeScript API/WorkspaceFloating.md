@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## WorkspaceFloating class
 
+The workspace item that contains all popout windows.
+
  0.15.2
 
 **Signature:**
@@ -22,17 +24,17 @@ export class WorkspaceFloating extends WorkspaceParent
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`parent`](WorkspaceFloating/parent) |  | [`WorkspaceParent`](WorkspaceParent) |  0.15.2 |
+|  [`parent`](WorkspaceFloating/parent) |  | [`WorkspaceParent`](WorkspaceParent) | <p>The parent of this item.</p><p> 0.15.2</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
 |  [`getContainer()`](WorkspaceItem/getContainer) |  | <p>Get the root container parent item, which can be one of: - [WorkspaceRoot](WorkspaceRoot) - [WorkspaceWindow](WorkspaceWindow)</p><p> 0.15.4</p><p>(Inherited from [WorkspaceItem](WorkspaceItem)<!-- -->)</p> |
-|  [`getRoot()`](WorkspaceItem/getRoot) |  | <p> 0.10.2</p><p>(Inherited from [WorkspaceItem](WorkspaceItem)<!-- -->)</p> |
-|  [`off(name, callback)`](Events/off) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
-|  [`offref(ref)`](Events/offref) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
-|  [`on(name: string, callback, ctx)`](Events/on) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
-|  [`trigger(name, data)`](Events/trigger) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
-|  [`tryTrigger(evt, args)`](Events/tryTrigger) |  | <p> 0.9.7</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`getRoot()`](WorkspaceItem/getRoot) |  | <p>Get the root container that this item is in.</p><p> 0.10.2</p><p>(Inherited from [WorkspaceItem](WorkspaceItem)<!-- -->)</p> |
+|  [`off(name, callback)`](Events/off) |  | <p>Remove an event listener.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`offref(ref)`](Events/offref) |  | <p>Remove an event listener by reference.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`on(name: string, callback, ctx)`](Events/on) |  | <p>Add an event listener.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`trigger(name, data)`](Events/trigger) |  | <p>Trigger an event, executing all the listeners in order even if some of them throw an error.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
+|  [`tryTrigger(evt, args)`](Events/tryTrigger) |  | <p>Call a single event listener. If the listener throws, the error is rethrown asynchronously so it doesn't interrupt the caller.</p><p>(Inherited from [Events](Events)<!-- -->)</p> |
 

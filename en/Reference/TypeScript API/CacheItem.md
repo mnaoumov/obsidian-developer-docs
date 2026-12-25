@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## CacheItem interface
 
+A cache item with a position within a note.
 
 **Signature:**
 

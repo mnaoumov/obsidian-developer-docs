@@ -9,9 +9,7 @@ cssclasses: hide-title
 
 ## FileSystemAdapter.getFilePath() method
 
-Returns the file:// path of this file
-
- 0.14.3
+Returns the `file://` URL of a file.
 
 **Signature:**
 
@@ -23,9 +21,17 @@ getFilePath(normalizedPath: string): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>normalizedPath</code> | <code>string</code> |  |
+|  <code>normalizedPath</code> | <code>string</code> | The path of the file. |
 
 **Returns:**
 
 `string`
+
+## Example
+
+
+```ts
+console.log(adapter.getFilePath('foo/bar.md')); // file:///C:/Users/John/Documents/ObsidianVault/foo/bar.md
+```
+ 0.14.3
 

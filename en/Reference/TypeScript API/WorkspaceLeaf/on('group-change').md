@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.on('group-change') method
 
+Triggered when the group of the leaf changes.
 
 **Signature:**
 

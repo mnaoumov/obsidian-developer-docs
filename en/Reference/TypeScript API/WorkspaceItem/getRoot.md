@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## WorkspaceItem.getRoot() method
 
+Get the root container that this item is in.
+
  0.10.2
 
 **Signature:**

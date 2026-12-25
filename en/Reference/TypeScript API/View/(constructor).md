@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## View.(constructor)
 
- 0.9.7
+Constructs a new instance of the `View` class
 
 **Signature:**
 
@@ -21,5 +21,5 @@ constructor(leaf: WorkspaceLeaf);
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) |  |
+|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) | <p>The leaf that owns this view.</p><p> 0.9.7</p> |
 

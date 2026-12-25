@@ -16,7 +16,7 @@ Display the new note menu for a file with the provided filename and optionally a
 **Signature:**
 
 ```typescript
-createFileForView(baseFileName?: string, frontmatterProcessor?: (frontmatter: any) => void): Promise<void>;
+createFileForView(baseFileName?: string, frontmatterProcessor?: (frontmatter: any, file: TFile) => void): Promise<void>;
 ```
 
 ## Parameters
@@ -24,7 +24,7 @@ createFileForView(baseFileName?: string, frontmatterProcessor?: (frontmatter: an
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 |  <code>baseFileName</code> | <code>string</code> | _(Optional)_ |
-|  <code>frontmatterProcessor</code> | <code>(frontmatter: any) =&gt; void</code> | _(Optional)_ |
+|  <code>frontmatterProcessor</code> | <code>(frontmatter: any, file: </code>[`TFile`](TFile)<code>) =&gt; void</code> | _(Optional)_ |
 
 **Returns:**
 

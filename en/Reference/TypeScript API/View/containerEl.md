@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## View.containerEl property
 
+The container element.
+
  0.9.7
 
 **Signature:**

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Notice.containerEl property
 
+The container element.
+
  1.8.7
 
 **Signature:**

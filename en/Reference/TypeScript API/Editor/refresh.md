@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Editor.refresh() method
 
+Force the editor to refresh and remeasure its content.
+
  0.11.11
 
 **Signature:**

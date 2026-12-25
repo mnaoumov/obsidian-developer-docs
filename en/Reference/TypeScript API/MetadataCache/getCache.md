@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## MetadataCache.getCache() method
 
- 0.14.5
+Get the cached metadata for a path.
 
 **Signature:**
 
@@ -21,9 +21,13 @@ getCache(path: string): CachedMetadata | null;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>path</code> | <code>string</code> |  |
+|  <code>path</code> | <code>string</code> | The path of the file. |
 
 **Returns:**
 
 [`CachedMetadata`](CachedMetadata)` | null`
+
+The cached metadata, or `null` if it is not cached.
+
+ 0.14.5
 

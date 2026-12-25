@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Point.x property
 
+The x coordinate.
 
 **Signature:**
 

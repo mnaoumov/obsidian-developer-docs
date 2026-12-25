@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Vault.getFolderByPath() method
 
-Get a folder inside the vault at the given path. Returns `null` if the folder does not exist.
+Get a folder inside the vault at the given path.
 
 **Signature:**
 
@@ -21,9 +21,13 @@ getFolderByPath(path: string): TFolder | null;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>path</code> | <code>string</code> |  1.5.7 |
+|  <code>path</code> | <code>string</code> | The path of the folder. |
 
 **Returns:**
 
 [`TFolder`](TFolder)` | null`
+
+The folder, or `null` if it does not exist.
+
+ 1.5.7
 

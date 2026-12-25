@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Setting.components property
 
+The components added to the setting.
+
  0.9.7
 
 **Signature:**

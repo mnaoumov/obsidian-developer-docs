@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Editor.getValue() method
 
+Get the content of the editor.
+
  0.11.11
 
 **Signature:**

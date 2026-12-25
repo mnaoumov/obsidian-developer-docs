@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Sets the default format when input is cleared. Also used for placeholder.
 
- 0.9.7
-
 **Signature:**
 
 ```typescript
@@ -23,7 +21,7 @@ setDefaultFormat(defaultFormat: string): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>defaultFormat</code> | <code>string</code> |  |
+|  <code>defaultFormat</code> | <code>string</code> | <p>The default format.</p><p> 0.9.7</p> |
 
 **Returns:**
 

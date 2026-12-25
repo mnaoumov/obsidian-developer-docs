@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## MetadataCache.on('resolved') method
 
-Called when all files has been resolved. This will be fired each time files get modified after the initial load.
+Called when all files have been resolved. This will be fired each time files get modified after the initial load.
 
 **Signature:**
 

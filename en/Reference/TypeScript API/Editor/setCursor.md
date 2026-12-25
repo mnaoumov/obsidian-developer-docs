@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.setCursor() method
 
- 0.11.11
+Set the cursor position.
 
 **Signature:**
 
@@ -21,10 +21,19 @@ setCursor(pos: EditorPosition | number, ch?: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>pos</code> | [`EditorPosition`](EditorPosition)<code> &#124; number</code> |  |
-|  <code>ch</code> | <code>number</code> | _(Optional)_ |
+|  <code>pos</code> | [`EditorPosition`](EditorPosition)<code> &#124; number</code> | The position to set the cursor to, or a line number (0-based). |
+|  <code>ch</code> | <code>number</code> | _(Optional)_ The character index (0-based), if <code>pos</code> is a line number. |
 
 **Returns:**
 
 `void`
+
+## Example
+
+
+```ts
+editor.setCursor({ line: 12, ch: 3 });
+editor.setCursor(12, 3);
+```
+ 0.11.11
 

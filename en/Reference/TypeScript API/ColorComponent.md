@@ -30,20 +30,20 @@ export class ColorComponent extends ValueComponent<string>
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p>Whether the component is disabled.</p><p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`getValue()`](ColorComponent/getValue) |  |  1.0.0 |
-|  [`getValueHsl()`](ColorComponent/getValueHsl) |  |  1.0.0 |
-|  [`getValueRgb()`](ColorComponent/getValueRgb) |  |  1.0.0 |
-|  [`onChange(callback)`](ColorComponent/onChange) |  |  1.0.0 |
-|  [`registerOptionListener(listeners, key)`](ValueComponent/registerOptionListener) |  | <p> 0.9.7</p><p>(Inherited from [ValueComponent](ValueComponent)<!-- -->)</p> |
-|  [`setDisabled(disabled)`](ColorComponent/setDisabled) |  |  1.2.3 |
-|  [`setValue(value)`](ColorComponent/setValue) |  |  1.0.0 |
-|  [`setValueHsl(hsl)`](ColorComponent/setValueHsl) |  |  1.0.0 |
-|  [`setValueRgb(rgb)`](ColorComponent/setValueRgb) |  |  1.0.0 |
-|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining</p><p> 0.9.7</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`getValue()`](ColorComponent/getValue) |  | <p>Get the current value of the color picker.</p><p> 1.0.0</p> |
+|  [`getValueHsl()`](ColorComponent/getValueHsl) |  | <p>Get the current value of the color picker as an HSL object.</p><p> 1.0.0</p> |
+|  [`getValueRgb()`](ColorComponent/getValueRgb) |  | <p>Get the current value of the color picker as an RGB object.</p><p> 1.0.0</p> |
+|  [`onChange(callback)`](ColorComponent/onChange) |  | Set the callback to be called when the value changes. |
+|  [`registerOptionListener(listeners, key)`](ValueComponent/registerOptionListener) |  | <p>Adds a function to <code>listeners</code> under <code>key</code> that gets the value of this component. If the function is called with a value, the component's value is set first.</p><p>(Inherited from [ValueComponent](ValueComponent)<!-- -->)</p> |
+|  [`setDisabled(disabled)`](ColorComponent/setDisabled) |  | Set whether the color picker is disabled. |
+|  [`setValue(value)`](ColorComponent/setValue) |  | Set the current value of the color picker. |
+|  [`setValueHsl(hsl)`](ColorComponent/setValueHsl) |  | Set the current value of the color picker as an HSL object. |
+|  [`setValueRgb(rgb)`](ColorComponent/setValueRgb) |  | Set the current value of the color picker as an RGB object. |
+|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining.</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## EditorSuggestContext interface
 
+The context of the suggestion.
+
  0.12.17
 
 **Signature:**
@@ -22,9 +24,9 @@ export interface EditorSuggestContext extends EditorSuggestTriggerInfo
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`editor`](EditorSuggestContext/editor) |  | [`Editor`](Editor) |  |
+|  [`editor`](EditorSuggestContext/editor) |  | [`Editor`](Editor) | The editor. |
 |  [`end`](EditorSuggestTriggerInfo/end) |  | [`EditorPosition`](EditorPosition) | <p>The end position of the triggering text. This is used to position the popover.</p><p>(Inherited from [EditorSuggestTriggerInfo](EditorSuggestTriggerInfo)<!-- -->)</p> |
-|  [`file`](EditorSuggestContext/file) |  | [`TFile`](TFile) |  |
+|  [`file`](EditorSuggestContext/file) |  | [`TFile`](TFile) | The file being edited. |
 |  [`query`](EditorSuggestTriggerInfo/query) |  | <code>string</code> | <p>They query string (usually the text between start and end) that will be used to generate the suggestion content.</p><p>(Inherited from [EditorSuggestTriggerInfo](EditorSuggestTriggerInfo)<!-- -->)</p> |
 |  [`start`](EditorSuggestTriggerInfo/start) |  | [`EditorPosition`](EditorPosition) | <p>The start position of the triggering text. This is used to position the popover.</p><p>(Inherited from [EditorSuggestTriggerInfo](EditorSuggestTriggerInfo)<!-- -->)</p> |
 

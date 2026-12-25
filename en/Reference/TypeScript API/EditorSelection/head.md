@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorSelection.head property
 
+The position of the cursor, where the selection ends.
 
 **Signature:**
 

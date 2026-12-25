@@ -21,6 +21,6 @@ constructor(app: App, textInputEl: HTMLInputElement | HTMLDivElement);
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>app</code> | [`App`](App) |  |
-|  <code>textInputEl</code> | <code>HTMLInputElement</code><code> &#124; </code><code>HTMLDivElement</code> |  |
+|  <code>app</code> | [`App`](App) | The app instance. |
+|  <code>textInputEl</code> | <code>HTMLInputElement</code><code> &#124; </code><code>HTMLDivElement</code> | The input element. |
 

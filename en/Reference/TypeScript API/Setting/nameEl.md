@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Setting.nameEl property
 
+The name element.
+
  0.9.7
 
 **Signature:**

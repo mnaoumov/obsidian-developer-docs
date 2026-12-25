@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Setting.addTextArea() method
 
- 0.9.7
+Add a text area component to the setting.
 
 **Signature:**
 
@@ -21,9 +21,19 @@ addTextArea(cb: (component: TextAreaComponent) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>(component: </code>[`TextAreaComponent`](TextAreaComponent)<code>) =&gt; any</code> |  |
+|  <code>cb</code> | <code>(component: </code>[`TextAreaComponent`](TextAreaComponent)<code>) =&gt; any</code> | Called with the new component. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+setting.addTextArea((textArea) => {
+    textArea.setValue('foo');
+});
+```
+ 0.9.7
 

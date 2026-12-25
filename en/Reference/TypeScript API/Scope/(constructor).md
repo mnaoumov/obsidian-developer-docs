@@ -21,5 +21,5 @@ constructor(parent?: Scope);
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>parent</code> | [`Scope`](Scope) | _(Optional)_ |
+|  <code>parent</code> | [`Scope`](Scope) | _(Optional)_ The parent scope. Key events that are not handled by this scope are passed to the parent. |
 

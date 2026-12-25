@@ -9,6 +9,16 @@ cssclasses: hide-title
 
 ## SectionCache interface
 
+A section of the note. Sections are root level Markdown blocks, which can be used to divide the document up.
+
+```markdown
+# Heading section
+
+Paragraph section
+
+> [!NOTE]
+> Callout section
+```
 
 **Signature:**
 

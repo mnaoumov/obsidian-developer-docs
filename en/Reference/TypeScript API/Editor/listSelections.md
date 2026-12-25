@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Editor.listSelections() method
 
+Get the list of selections if multiple cursors are active.
+
  0.11.11
 
 **Signature:**

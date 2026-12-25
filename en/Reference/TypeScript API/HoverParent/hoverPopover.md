@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## HoverParent.hoverPopover property
 
+The hover popover currently owned by this parent, if any.
+
  0.11.13
 
 **Signature:**

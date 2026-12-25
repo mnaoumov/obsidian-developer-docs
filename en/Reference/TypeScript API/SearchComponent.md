@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## SearchComponent class
 
+A search component.
+
  0.9.21
 
 **Signature:**
@@ -28,20 +30,20 @@ export class SearchComponent extends AbstractTextComponent<HTMLInputElement>
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`clearButtonEl`](SearchComponent/clearButtonEl) |  | <code>HTMLElement</code> |  0.9.21 |
-|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
-|  [`inputEl`](AbstractTextComponent/inputEl) |  | <code>T</code> | <p> 0.9.7</p><p>(Inherited from [AbstractTextComponent](AbstractTextComponent)<!-- -->)</p> |
+|  [`clearButtonEl`](SearchComponent/clearButtonEl) |  | <code>HTMLElement</code> | <p>The clear button element.</p><p> 0.9.21</p> |
+|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p>Whether the component is disabled.</p><p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`inputEl`](AbstractTextComponent/inputEl) |  | <code>T</code> | <p>The input element.</p><p> 0.9.7</p><p>(Inherited from [AbstractTextComponent](AbstractTextComponent)<!-- -->)</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`getValue()`](AbstractTextComponent/getValue) |  | <p> 0.9.7</p><p>(Inherited from [AbstractTextComponent](AbstractTextComponent)<!-- -->)</p> |
-|  [`onChange(callback)`](AbstractTextComponent/onChange) |  | <p> 0.9.7</p><p>(Inherited from [AbstractTextComponent](AbstractTextComponent)<!-- -->)</p> |
-|  [`onChanged()`](SearchComponent/onChanged) |  |  |
-|  [`registerOptionListener(listeners, key)`](ValueComponent/registerOptionListener) |  | <p> 0.9.7</p><p>(Inherited from [ValueComponent](ValueComponent)<!-- -->)</p> |
+|  [`getValue()`](AbstractTextComponent/getValue) |  | <p>Gets the value of the input element.</p><p> 0.9.7</p><p>(Inherited from [AbstractTextComponent](AbstractTextComponent)<!-- -->)</p> |
+|  [`onChange(callback)`](AbstractTextComponent/onChange) |  | <p>Set the callback to be called when the value changes.</p><p>(Inherited from [AbstractTextComponent](AbstractTextComponent)<!-- -->)</p> |
+|  [`onChanged()`](SearchComponent/onChanged) |  | Called when the value changes. |
+|  [`registerOptionListener(listeners, key)`](ValueComponent/registerOptionListener) |  | <p>Adds a function to <code>listeners</code> under <code>key</code> that gets the value of this component. If the function is called with a value, the component's value is set first.</p><p>(Inherited from [ValueComponent](ValueComponent)<!-- -->)</p> |
 |  [`setDisabled(disabled)`](AbstractTextComponent/setDisabled) |  | <p> 1.2.3</p><p>(Inherited from [AbstractTextComponent](AbstractTextComponent)<!-- -->)</p> |
-|  [`setPlaceholder(placeholder)`](AbstractTextComponent/setPlaceholder) |  | <p> 0.9.7</p><p>(Inherited from [AbstractTextComponent](AbstractTextComponent)<!-- -->)</p> |
-|  [`setValue(value)`](AbstractTextComponent/setValue) |  | <p> 0.9.7</p><p>(Inherited from [AbstractTextComponent](AbstractTextComponent)<!-- -->)</p> |
-|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining</p><p> 0.9.7</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`setPlaceholder(placeholder)`](AbstractTextComponent/setPlaceholder) |  | <p>Sets the placeholder of the input element.</p><p>(Inherited from [AbstractTextComponent](AbstractTextComponent)<!-- -->)</p> |
+|  [`setValue(value)`](AbstractTextComponent/setValue) |  | <p>Sets the value of the input element.</p><p>(Inherited from [AbstractTextComponent](AbstractTextComponent)<!-- -->)</p> |
+|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining.</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 

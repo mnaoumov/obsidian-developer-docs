@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownSectionInformation.lineEnd property
 
+The end line of the section (0-based).
 
 **Signature:**
 

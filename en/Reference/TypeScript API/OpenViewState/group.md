@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## OpenViewState.group property
 
+A leaf to link this leaf with. See [WorkspaceLeaf.setGroupMember()](WorkspaceLeaf/setGroupMember)<!-- -->.
 
 **Signature:**
 

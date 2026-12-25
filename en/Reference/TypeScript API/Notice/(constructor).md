@@ -21,6 +21,20 @@ constructor(message: string | DocumentFragment, duration?: number);
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>message</code> | <code>string &#124; </code><code>DocumentFragment</code> | The message to be displayed, can either be a simple string or a  |
-|  <code>duration</code> | <code>number</code> | _(Optional)_ Time in milliseconds to show the notice for. If this is 0, the Notice will stay visible until the user manually dismisses it. |
+|  <code>message</code> | <code>string &#124; </code><code>DocumentFragment</code> | The message. |
+|  <code>duration</code> | <code>number</code> | _(Optional)_ Time in milliseconds to show the notice for. If this is <code>0</code>, the <code>Notice</code> will stay visible until the user manually dismisses it. |
+
+## Example
+
+
+```ts
+new Notice('foo');
+
+const fragment = createFragment();
+fragment.createEl('strong', { text: 'bar' });
+new Notice(fragment);
+
+new Notice('baz', 1000); // will be visible for 1 second
+new Notice('qux', 0); // will stay visible until the user manually dismisses it
+```
 

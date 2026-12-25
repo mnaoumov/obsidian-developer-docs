@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## OpenViewState interface
 
+Options for opening a file in a leaf.
 
 **Signature:**
 
@@ -20,8 +21,8 @@ export interface OpenViewState
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`active?`](OpenViewState/active) |  | <code>boolean</code> | _(Optional)_ |
-|  [`eState?`](OpenViewState/eState) |  | <code>Record</code><code>&lt;string, unknown&gt;</code> | _(Optional)_ |
-|  [`group?`](OpenViewState/group) |  | [`WorkspaceLeaf`](WorkspaceLeaf) | _(Optional)_ |
-|  [`state?`](OpenViewState/state) |  | <code>Record</code><code>&lt;string, unknown&gt;</code> | _(Optional)_ |
+|  [`active?`](OpenViewState/active) |  | <code>boolean</code> | _(Optional)_ Whether to make the leaf active. Omit to follow the user's preference. |
+|  [`eState?`](OpenViewState/eState) |  | <code>Record</code><code>&lt;string, unknown&gt;</code> | _(Optional)_ The ephemeral state. |
+|  [`group?`](OpenViewState/group) |  | [`WorkspaceLeaf`](WorkspaceLeaf) | _(Optional)_ A leaf to link this leaf with. See [WorkspaceLeaf.setGroupMember()](WorkspaceLeaf/setGroupMember)<!-- -->. |
+|  [`state?`](OpenViewState/state) |  | <code>Record</code><code>&lt;string, unknown&gt;</code> | _(Optional)_ The view state. |
 

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Setting.descEl property
 
+The description element.
+
  0.9.7
 
 **Signature:**

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## FileView class
 
+A view that works with a file. If the view displays the file, then it should use EditableFileView (or a descendant of it).
 
 **Signature:**
 
@@ -27,46 +28,46 @@ export abstract class FileView extends ItemView
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`allowNoFile`](FileView/allowNoFile) |  | <code>boolean</code> |  |
-|  [`app`](View/app) |  | [`App`](App) | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`containerEl`](View/containerEl) |  | <code>HTMLElement</code> | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`contentEl`](ItemView/contentEl) |  | <code>HTMLElement</code> | <p>(Inherited from [ItemView](ItemView)<!-- -->)</p> |
-|  [`file`](FileView/file) |  | [`TFile`](TFile)<code> &#124; null</code> |  |
-|  [`icon`](View/icon) |  | [`IconName`](IconName) | <p> 1.1.0</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`leaf`](View/leaf) |  | [`WorkspaceLeaf`](WorkspaceLeaf) | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`navigation`](FileView/navigation) |  | <code>boolean</code> | File views can be navigated by default.  |
+|  [`allowNoFile`](FileView/allowNoFile) |  | <code>boolean</code> | Whether the view may be run without an attached file. |
+|  [`app`](View/app) |  | [`App`](App) | <p>The app instance.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`containerEl`](View/containerEl) |  | <code>HTMLElement</code> | <p>The container element.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`contentEl`](ItemView/contentEl) |  | <code>HTMLElement</code> | <p>The content element.</p><p>(Inherited from [ItemView](ItemView)<!-- -->)</p> |
+|  [`file`](FileView/file) |  | [`TFile`](TFile)<code> &#124; null</code> | The file being viewed. |
+|  [`icon`](View/icon) |  | [`IconName`](IconName) | <p>The icon of the view.</p><p> 1.1.0</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`leaf`](View/leaf) |  | [`WorkspaceLeaf`](WorkspaceLeaf) | <p>The leaf that owns this view.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`navigation`](FileView/navigation) |  | <code>boolean</code> | Whether the view should get replaced when following a link (<code>true</code> by default).  |
 |  [`scope`](View/scope) |  | [`Scope`](Scope)<code> &#124; null</code> | <p>Assign an optional scope to your view to register hotkeys for when the view is in focus.</p><p>(Inherited from [View](View)<!-- -->)</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`addAction(icon, title, callback)`](ItemView/addAction) |  | <p> 1.1.0</p><p>(Inherited from [ItemView](ItemView)<!-- -->)</p> |
-|  [`addChild(component)`](Component/addChild) |  | <p>Adds a child component, loading it if this component is loaded</p><p> 0.12.0</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`canAcceptExtension(extension)`](FileView/canAcceptExtension) |  |  0.9.7 |
+|  [`addAction(icon, title, callback)`](ItemView/addAction) |  | <p>Add an action to the item view.</p><p>(Inherited from [ItemView](ItemView)<!-- -->)</p> |
+|  [`addChild(component)`](Component/addChild) |  | <p>Adds a child component, loading it if this component is loaded.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`canAcceptExtension(extension)`](FileView/canAcceptExtension) |  | Whether this file view can open a file with a specified extension. |
 |  [`getDisplayText()`](FileView/getDisplayText) |  |  |
-|  [`getEphemeralState()`](View/getEphemeralState) |  | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`getIcon()`](View/getIcon) |  | <p> 1.1.0</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`getEphemeralState()`](View/getEphemeralState) |  | <p>Get the ephemeral state of the view.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`getIcon()`](View/getIcon) |  | <p>Get the icon of the view.</p><p> 1.1.0</p><p>(Inherited from [View](View)<!-- -->)</p> |
 |  [`getState()`](FileView/getState) |  |  |
-|  [`getViewType()`](View/getViewType) | <code>abstract</code> | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`load()`](Component/load) |  | <p>Load this component and its children</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`onClose()`](View/onClose) | <code>protected</code> | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`getViewType()`](View/getViewType) | <code>abstract</code> | <p>Get the type of the view.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`load()`](Component/load) |  | <p>Load this component and its children.</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`onClose()`](View/onClose) | <code>protected</code> | <p>Called when the view is closed.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
 |  [`onload()`](FileView/onload) |  |  |
-|  [`onLoadFile(file)`](FileView/onLoadFile) |  |  |
-|  [`onOpen()`](View/onOpen) | <code>protected</code> | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`onPaneMenu(menu, source)`](View/onPaneMenu) |  | <p>Populates the pane menu.</p><p>(Replaces the previously removed <code>onHeaderMenu</code> and <code>onMoreOptionsMenu</code>)</p><p> 0.15.3</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`onRename(file)`](FileView/onRename) |  |  |
+|  [`onLoadFile(file)`](FileView/onLoadFile) |  | Called when the file is loaded. |
+|  [`onOpen()`](View/onOpen) | <code>protected</code> | <p>Called when the view is opened.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`onPaneMenu(menu, source)`](View/onPaneMenu) |  | <p>Populates the pane menu.</p><p>(Replaces the previously removed <code>onHeaderMenu</code> and <code>onMoreOptionsMenu</code>)</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`onRename(file)`](FileView/onRename) |  | Called when the file is renamed. |
 |  [`onResize()`](View/onResize) |  | <p>Called when the size of this view is changed.</p><p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`onunload()`](Component/onunload) |  | <p>Override this to unload your component</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`onUnloadFile(file)`](FileView/onUnloadFile) |  |  |
-|  [`register(cb)`](Component/register) |  | <p>Registers a callback to be called when unloading</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent) |  | <p>Registers a DOM event to be detached when unloading</p><p> 0.14.8</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent_1) |  | <p>Registers a DOM event to be detached when unloading</p><p> 0.14.8</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent_2) |  | <p>Registers a DOM event to be detached when unloading</p><p> 0.14.8</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerEvent(eventRef)`](Component/registerEvent) |  | <p>Registers an event to be detached when unloading</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerInterval(id)`](Component/registerInterval) |  | <p>Registers an interval (from setInterval) to be cancelled when unloading Use  instead of  to avoid TypeScript confusing between NodeJS vs Browser API</p><p> 0.13.8</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`removeChild(component)`](Component/removeChild) |  | <p>Removes a child component, unloading it</p><p> 0.12.0</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`setEphemeralState(state)`](View/setEphemeralState) |  | <p> 0.9.7</p><p>(Inherited from [View](View)<!-- -->)</p> |
-|  [`setState(state, result)`](FileView/setState) |  |  0.9.7 |
-|  [`unload()`](Component/unload) |  | <p>Unload this component and its children</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`onunload()`](Component/onunload) |  | <p>Override this to unload your component.</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`onUnloadFile(file)`](FileView/onUnloadFile) |  | Called when the file is unloaded. |
+|  [`register(cb)`](Component/register) |  | <p>Registers a callback to be called when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent) |  | <p>Registers a DOM event to be detached when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent_1) |  | <p>Registers a DOM event to be detached when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent_2) |  | <p>Registers a DOM event to be detached when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerEvent(eventRef)`](Component/registerEvent) |  | <p>Registers an event to be detached when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerInterval(id)`](Component/registerInterval) |  | <p>Registers an interval (from setInterval) to be cancelled when unloading. Use  instead of  to avoid TypeScript confusing between NodeJS vs Browser API.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`removeChild(component)`](Component/removeChild) |  | <p>Removes a child component, unloading it.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`setEphemeralState(state)`](View/setEphemeralState) |  | <p>Set the ephemeral state of the view.</p><p>(Inherited from [View](View)<!-- -->)</p> |
+|  [`setState(state, result)`](FileView/setState) |  | <p> 0.9.7</p> |
+|  [`unload()`](Component/unload) |  | <p>Unload this component and its children.</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
 

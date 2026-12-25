@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownEditView.applyScroll() method
 
+Apply a scroll position.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ applyScroll(scroll: number): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>scroll</code> | <code>number</code> |  |
+|  <code>scroll</code> | <code>number</code> | The scroll position. |
 
 **Returns:**
 

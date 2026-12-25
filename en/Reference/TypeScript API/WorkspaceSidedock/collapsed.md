@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## WorkspaceSidedock.collapsed property
 
+Whether the sidedock is collapsed.
+
  0.12.11
 
 **Signature:**

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceWindow.win property
 
+The window of the popout.
 
 **Signature:**
 

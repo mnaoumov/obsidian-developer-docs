@@ -21,9 +21,17 @@ setSection(section: string): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>section</code> | <code>string</code> |  |
+|  <code>section</code> | <code>string</code> | The section ID. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+menuItem.setSection('danger');
+```
+ 0.15.3
 

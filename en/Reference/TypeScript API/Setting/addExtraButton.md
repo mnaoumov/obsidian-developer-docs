@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Setting.addExtraButton() method
 
- 0.9.16
+Add an extra button to the setting.
 
 **Signature:**
 
@@ -21,9 +21,19 @@ addExtraButton(cb: (component: ExtraButtonComponent) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>(component: </code>[`ExtraButtonComponent`](ExtraButtonComponent)<code>) =&gt; any</code> |  |
+|  <code>cb</code> | <code>(component: </code>[`ExtraButtonComponent`](ExtraButtonComponent)<code>) =&gt; any</code> | Called with the new component. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+setting.addExtraButton((extraButton) => {
+    extraButton.setIcon('dice');
+});
+```
+ 0.9.16
 

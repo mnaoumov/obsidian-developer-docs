@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## HeadingSubpathResult.type property
 
+The type of the subpath result.
+
  0.9.16
 
 **Signature:**

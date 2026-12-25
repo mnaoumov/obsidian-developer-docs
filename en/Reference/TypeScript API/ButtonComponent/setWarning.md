@@ -9,7 +9,14 @@ cssclasses: hide-title
 
 ## ButtonComponent.setWarning() method
 
- 0.11.0
+> Warning: This API is now obsolete.
+> 
+> Use  for a destructive button, or `setDestructive().setCta()` for a destructive primary action.
+> 
+>  0.11.0
+> 
+
+Styles the button as a warning, usually for destructive actions such as deleting the user's data.
 
 **Signature:**
 

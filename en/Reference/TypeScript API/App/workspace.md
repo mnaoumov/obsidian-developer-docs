@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## App.workspace property
 
+The workspace.
+
  0.9.7
 
 **Signature:**

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## FileManager.renameFile() method
 
-Rename or move a file safely, and update all links to it depending on the user's preferences.
+Rename or move a file or folder safely, and update all links to it depending on the user's preferences.
 
 **Signature:**
 
@@ -21,10 +21,21 @@ renameFile(file: TAbstractFile, newPath: string): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TAbstractFile`](TAbstractFile) | the file to rename |
-|  <code>newPath</code> | <code>string</code> | <p>the new path for the file</p><p> 0.11.0</p> |
+|  <code>file</code> | [`TAbstractFile`](TAbstractFile) | the file or folder. |
+|  <code>newPath</code> | <code>string</code> | the new path. |
 
 **Returns:**
 
 `Promise<void>`
+
+## Example
+
+
+```ts
+const file = vault.getFileByPath('foo/bar.md');
+if (file) {
+    await fileManager.renameFile(file, 'baz/qux.md');
+}
+```
+ 0.11.0
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## FuzzySuggestModal.getItemText() method
 
- 0.9.20
+Get the text of an item, which is used for the fuzzy search and displayed in the suggestion.
 
 **Signature:**
 
@@ -21,9 +21,21 @@ abstract getItemText(item: T): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>item</code> | <code>T</code> |  |
+|  <code>item</code> | <code>T</code> | The item. |
 
 **Returns:**
 
 `string`
+
+## Example
+
+
+```ts
+class MyFuzzySuggestModal extends FuzzySuggestModal<string> {
+    public override getItemText(item: string): string {
+        return `--- ${item} ---`;
+    }
+}
+```
+ 0.9.20
 

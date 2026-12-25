@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Workspace.openLinkText() method
 
- 0.16.0
+Open a link text. If the link points to a note that doesn't exist, it's created with [FileManager.createNewNote()](FileManager/createNewNote)<!-- -->, so it starts with the default template.
 
 **Signature:**
 
@@ -21,10 +21,10 @@ openLinkText(linktext: string, sourcePath: string, newLeaf?: PaneType | boolean,
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>linktext</code> | <code>string</code> |  |
-|  <code>sourcePath</code> | <code>string</code> |  |
-|  <code>newLeaf</code> | [`PaneType`](PaneType)<code> &#124; boolean</code> | _(Optional)_ |
-|  <code>openViewState</code> | [`OpenViewState`](OpenViewState) | _(Optional)_ |
+|  <code>linktext</code> | <code>string</code> | The link text. |
+|  <code>sourcePath</code> | <code>string</code> | The path of the file containing the link, used to resolve relative links. |
+|  <code>newLeaf</code> | [`PaneType`](PaneType)<code> &#124; boolean</code> | _(Optional)_ Where to open the link. See [Workspace.getLeaf](obsidian.workspace.getleaf_1.md). |
+|  <code>openViewState</code> | [`OpenViewState`](OpenViewState) | <p>_(Optional)_ The view state to open the file with.</p><p> 0.16.0</p> |
 
 **Returns:**
 

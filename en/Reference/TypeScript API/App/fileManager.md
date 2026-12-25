@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## App.fileManager property
 
+The file manager.
+
  0.11.0
 
 **Signature:**

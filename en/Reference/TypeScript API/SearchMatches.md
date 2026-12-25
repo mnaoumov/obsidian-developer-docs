@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## SearchMatches type
 
+A list of matched text ranges.
 
 **Signature:**
 

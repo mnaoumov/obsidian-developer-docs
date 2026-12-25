@@ -9,9 +9,7 @@ cssclasses: hide-title
 
 ## Component.register() method
 
-Registers a callback to be called when unloading
-
- 0.9.7
+Registers a callback to be called when unloading.
 
 **Signature:**
 
@@ -23,7 +21,7 @@ register(cb: () => any): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>() =&gt; any</code> |  |
+|  <code>cb</code> | <code>() =&gt; any</code> | <p>The callback.</p><p> 0.9.7</p> |
 
 **Returns:**
 

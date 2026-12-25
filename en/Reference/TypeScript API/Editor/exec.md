@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.exec() method
 
- 0.12.2
+Execute a command.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ abstract exec(command: EditorCommandName): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>command</code> | [`EditorCommandName`](EditorCommandName) |  |
+|  <code>command</code> | [`EditorCommandName`](EditorCommandName) | <p>The command.</p><p> 0.12.2</p> |
 
 **Returns:**
 

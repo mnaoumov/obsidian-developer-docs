@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownFileInfo.editor property
 
+The editor, if there is one.
 
 **Signature:**
 

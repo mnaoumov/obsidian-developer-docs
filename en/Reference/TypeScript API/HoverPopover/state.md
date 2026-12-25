@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## HoverPopover.state property
 
+The current state.
 
 **Signature:**
 

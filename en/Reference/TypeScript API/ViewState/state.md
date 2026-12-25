@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## ViewState.state property
 
+The state of the view. This gets serialized to the workspace layout.
 
 **Signature:**
 

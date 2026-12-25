@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## SearchResult.score property
 
+The score.
 
 **Signature:**
 

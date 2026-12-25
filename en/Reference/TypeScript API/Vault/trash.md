@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Vault.trash() method
 
-Tries to move to system trash. If that isn't successful/allowed, use local trash
+Tries to move to system trash. If that isn't successful/allowed, use local trash.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ trash(file: TAbstractFile, system: boolean): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TAbstractFile`](TAbstractFile) | The file or folder to be deleted |
+|  <code>file</code> | [`TAbstractFile`](TAbstractFile) | The file or folder. |
 |  <code>system</code> | <code>boolean</code> | <p>Set to <code>false</code> to use local trash by default.</p><p> 0.9.7</p> |
 
 **Returns:**

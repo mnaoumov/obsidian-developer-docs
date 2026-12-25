@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Setting.infoEl property
 
+The element containing the name and description.
+
  0.9.7
 
 **Signature:**

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## ToggleComponent class
 
+A toggle component.
+
  0.9.7
 
 **Signature:**
@@ -22,25 +24,25 @@ export class ToggleComponent extends ValueComponent<boolean>
 
 |  Constructor | Modifiers | Description |
 |  --- | --- | --- |
-|  [`(constructor)(containerEl)`](ToggleComponent/(constructor).md) |  |  0.9.7 |
+|  [`(constructor)(containerEl)`](ToggleComponent/(constructor).md) |  | Constructs a new instance of the <code>ToggleComponent</code> class |
 
 ## Properties
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
-|  [`toggleEl`](ToggleComponent/toggleEl) |  | <code>HTMLElement</code> |  0.9.7 |
+|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p>Whether the component is disabled.</p><p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`toggleEl`](ToggleComponent/toggleEl) |  | <code>HTMLElement</code> | <p>The toggle element.</p><p> 0.9.7</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`getValue()`](ToggleComponent/getValue) |  |  0.9.7 |
-|  [`onChange(callback)`](ToggleComponent/onChange) |  |  0.9.7 |
-|  [`onClick()`](ToggleComponent/onClick) |  |  0.9.7 |
-|  [`registerOptionListener(listeners, key)`](ValueComponent/registerOptionListener) |  | <p> 0.9.7</p><p>(Inherited from [ValueComponent](ValueComponent)<!-- -->)</p> |
-|  [`setDisabled(disabled)`](ToggleComponent/setDisabled) |  |  1.2.3 |
-|  [`setTooltip(tooltip, options)`](ToggleComponent/setTooltip) |  |  1.1.1 |
-|  [`setValue(on)`](ToggleComponent/setValue) |  |  0.9.7 |
-|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining</p><p> 0.9.7</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`getValue()`](ToggleComponent/getValue) |  | <p>Get the value of the toggle.</p><p> 0.9.7</p> |
+|  [`onChange(callback)`](ToggleComponent/onChange) |  | Set the callback to be called when the value changes. |
+|  [`onClick()`](ToggleComponent/onClick) |  | <p>Toggle the value, unless the toggle is disabled.</p><p> 0.9.7</p> |
+|  [`registerOptionListener(listeners, key)`](ValueComponent/registerOptionListener) |  | <p>Adds a function to <code>listeners</code> under <code>key</code> that gets the value of this component. If the function is called with a value, the component's value is set first.</p><p>(Inherited from [ValueComponent](ValueComponent)<!-- -->)</p> |
+|  [`setDisabled(disabled)`](ToggleComponent/setDisabled) |  | Set whether the toggle is disabled. |
+|  [`setTooltip(tooltip, options)`](ToggleComponent/setTooltip) |  | Set the tooltip of the toggle. |
+|  [`setValue(on)`](ToggleComponent/setValue) |  | Set the value of the toggle. |
+|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining.</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 

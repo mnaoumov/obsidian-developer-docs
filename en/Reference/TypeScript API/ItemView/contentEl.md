@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## ItemView.contentEl property
 
+The content element.
 
 **Signature:**
 

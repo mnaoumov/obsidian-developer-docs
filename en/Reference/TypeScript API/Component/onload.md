@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Component.onload() method
 
-Override this to load your component
+Override this to load your component.
 
  0.9.7
 

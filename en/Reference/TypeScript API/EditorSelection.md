@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## EditorSelection interface
 
+Represents a selection in the editor.
+
  0.12.11
 
 **Signature:**
@@ -21,6 +23,6 @@ export interface EditorSelection
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`anchor`](EditorSelection/anchor) |  | [`EditorPosition`](EditorPosition) |  |
-|  [`head`](EditorSelection/head) |  | [`EditorPosition`](EditorPosition) |  |
+|  [`anchor`](EditorSelection/anchor) |  | [`EditorPosition`](EditorPosition) | The position where the selection started. |
+|  [`head`](EditorSelection/head) |  | [`EditorPosition`](EditorPosition) | The position of the cursor, where the selection ends. |
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## DropdownComponent.addOptions() method
 
- 0.9.7
+Add multiple options to the dropdown.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ addOptions(options: Record<string, string>): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>options</code> | <code>Record</code><code>&lt;string, string&gt;</code> |  |
+|  <code>options</code> | <code>Record</code><code>&lt;string, string&gt;</code> | <p>A map from option value to display text.</p><p> 0.9.7</p> |
 
 **Returns:**
 

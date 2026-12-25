@@ -14,6 +14,8 @@ cssclasses: hide-title
 > No longer used
 > 
 
+The right ribbon. No longer exists.
+
 **Signature:**
 
 ```typescript

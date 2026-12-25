@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceMobileDrawer.collapse() method
 
+Collapse the mobile drawer.
 
 **Signature:**
 

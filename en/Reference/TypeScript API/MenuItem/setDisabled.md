@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MenuItem.setDisabled() method
 
+Set whether the menu item is disabled.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ setDisabled(disabled: boolean): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>disabled</code> | <code>boolean</code> |  |
+|  <code>disabled</code> | <code>boolean</code> | <p><code>true</code> to disable, <code>false</code> to enable.</p><p> 0.15.0</p> |
 
 **Returns:**
 

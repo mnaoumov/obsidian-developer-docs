@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## HSL.h property
 
-Hue integer value between 0 and 360
+Hue integer value between 0 and 360.
 
  0.16.0
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## ListedFiles.files property
 
+The vault absolute paths of the files directly in the folder.
 
 **Signature:**
 

@@ -21,10 +21,21 @@ selectSuggestion(value: T, evt: MouseEvent | KeyboardEvent): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>value</code> | <code>T</code> |  |
-|  <code>evt</code> | <code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code> |  |
+|  <code>value</code> | <code>T</code> | The suggestion. |
+|  <code>evt</code> | <code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code> | The event that triggered the selection. |
 
 **Returns:**
 
 `void`
+
+## Example
+
+
+```ts
+class MySuggestOwner implements ISuggestOwner<string> {
+    public selectSuggestion(value: string, evt: MouseEvent | KeyboardEvent): void {
+        console.log(value, evt);
+    }
+}
+```
 

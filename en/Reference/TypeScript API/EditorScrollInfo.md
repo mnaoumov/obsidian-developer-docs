@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## EditorScrollInfo interface
 
+Scroll info for the editor.
+
  0.15.0
 
 **Signature:**
@@ -21,10 +23,10 @@ export interface EditorScrollInfo
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`clientHeight`](EditorScrollInfo/clientHeight) |  | <code>number</code> |  |
-|  [`clientWidth`](EditorScrollInfo/clientWidth) |  | <code>number</code> |  |
-|  [`height`](EditorScrollInfo/height) |  | <code>number</code> |  |
-|  [`left`](EditorScrollInfo/left) |  | <code>number</code> |  |
-|  [`top`](EditorScrollInfo/top) |  | <code>number</code> |  |
-|  [`width`](EditorScrollInfo/width) |  | <code>number</code> |  |
+|  [`clientHeight`](EditorScrollInfo/clientHeight) |  | <code>number</code> | The height of the visible area of the editor. |
+|  [`clientWidth`](EditorScrollInfo/clientWidth) |  | <code>number</code> | The width of the visible area of the editor. |
+|  [`height`](EditorScrollInfo/height) |  | <code>number</code> | The total height of the scrollable content. |
+|  [`left`](EditorScrollInfo/left) |  | <code>number</code> | The horizontal scroll position. |
+|  [`top`](EditorScrollInfo/top) |  | <code>number</code> | The vertical scroll position. |
+|  [`width`](EditorScrollInfo/width) |  | <code>number</code> | The total width of the scrollable content. |
 

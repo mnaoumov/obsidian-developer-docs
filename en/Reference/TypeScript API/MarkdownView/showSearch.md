@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownView.showSearch() method
 
+Show the search bar in the current mode.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ showSearch(replace?: boolean): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>replace</code> | <code>boolean</code> | _(Optional)_ |
+|  <code>replace</code> | <code>boolean</code> | _(Optional)_ Whether to also show the replace field. |
 
 **Returns:**
 

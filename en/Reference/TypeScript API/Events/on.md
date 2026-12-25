@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Events.on() method
 
- 0.9.7
+Add an event listener.
 
 **Signature:**
 
@@ -21,9 +21,9 @@ on(name: string, callback: (...data: unknown[]) => unknown, ctx?: any): EventRef
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>name</code> | <code>string</code> |  |
-|  <code>callback</code> | <code>(...data: unknown[]) =&gt; unknown</code> |  |
-|  <code>ctx</code> | <code>any</code> | _(Optional)_ |
+|  <code>name</code> | <code>string</code> | The event name. |
+|  <code>callback</code> | <code>(...data: unknown[]) =&gt; unknown</code> | The listener. |
+|  <code>ctx</code> | <code>any</code> | <p>_(Optional)_ The <code>this</code> value for the callback.</p><p> 0.9.7</p> |
 
 **Returns:**
 

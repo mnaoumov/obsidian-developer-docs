@@ -9,9 +9,18 @@ cssclasses: hide-title
 
 ## ReferenceLinkCache.link property
 
+The link destination.
 
 **Signature:**
 
 ```typescript
 link: string;
 ```
+
+## Example
+
+
+```ts
+console.log(referenceLinkCache.link); // https://google.com
+```
+

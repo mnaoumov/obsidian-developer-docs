@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceRoot.win property
 
+The window this container is in.
 
 **Signature:**
 

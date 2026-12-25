@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Stat.size property
 
-Size on disk, as bytes.
+Size on disk in bytes.
 
 **Signature:**
 

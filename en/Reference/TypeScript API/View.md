@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## View class
 
+Base class for all views.
+
  0.9.7
 
 **Signature:**
@@ -22,16 +24,16 @@ export abstract class View extends Component
 
 |  Constructor | Modifiers | Description |
 |  --- | --- | --- |
-|  [`(constructor)(leaf)`](View/(constructor).md) |  |  0.9.7 |
+|  [`(constructor)(leaf)`](View/(constructor).md) |  | Constructs a new instance of the <code>View</code> class |
 
 ## Properties
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`app`](View/app) |  | [`App`](App) |  0.9.7 |
-|  [`containerEl`](View/containerEl) |  | <code>HTMLElement</code> |  0.9.7 |
-|  [`icon`](View/icon) |  | [`IconName`](IconName) |  1.1.0 |
-|  [`leaf`](View/leaf) |  | [`WorkspaceLeaf`](WorkspaceLeaf) |  0.9.7 |
+|  [`app`](View/app) |  | [`App`](App) | <p>The app instance.</p><p> 0.9.7</p> |
+|  [`containerEl`](View/containerEl) |  | <code>HTMLElement</code> | <p>The container element.</p><p> 0.9.7</p> |
+|  [`icon`](View/icon) |  | [`IconName`](IconName) | <p>The icon of the view.</p><p> 1.1.0</p> |
+|  [`leaf`](View/leaf) |  | [`WorkspaceLeaf`](WorkspaceLeaf) | <p>The leaf that owns this view.</p><p> 0.9.7</p> |
 |  [`navigation`](View/navigation) |  | <code>boolean</code> | <p>Whether or not the view is intended for navigation. If your view is a static view that is not intended to be navigated away, set this to false. (For example: File explorer, calendar, etc.) If your view opens a file or can be otherwise navigated, set this to true. (For example: Markdown editor view, Kanban view, PDF view, etc.)</p><p> 0.15.1</p> |
 |  [`scope`](View/scope) |  | [`Scope`](Scope)<code> &#124; null</code> | Assign an optional scope to your view to register hotkeys for when the view is in focus. |
 
@@ -39,27 +41,27 @@ export abstract class View extends Component
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`addChild(component)`](Component/addChild) |  | <p>Adds a child component, loading it if this component is loaded</p><p> 0.12.0</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`getDisplayText()`](View/getDisplayText) | <code>abstract</code> |  0.9.7 |
-|  [`getEphemeralState()`](View/getEphemeralState) |  |  0.9.7 |
-|  [`getIcon()`](View/getIcon) |  |  1.1.0 |
-|  [`getState()`](View/getState) |  |  0.9.7 |
-|  [`getViewType()`](View/getViewType) | <code>abstract</code> |  0.9.7 |
-|  [`load()`](Component/load) |  | <p>Load this component and its children</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`onClose()`](View/onClose) | <code>protected</code> |  0.9.7 |
-|  [`onload()`](Component/onload) |  | <p>Override this to load your component</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`onOpen()`](View/onOpen) | <code>protected</code> |  0.9.7 |
-|  [`onPaneMenu(menu, source)`](View/onPaneMenu) |  | <p>Populates the pane menu.</p><p>(Replaces the previously removed <code>onHeaderMenu</code> and <code>onMoreOptionsMenu</code>)</p><p> 0.15.3</p> |
+|  [`addChild(component)`](Component/addChild) |  | <p>Adds a child component, loading it if this component is loaded.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`getDisplayText()`](View/getDisplayText) | <code>abstract</code> | <p>Get the display text of the view.</p><p> 0.9.7</p> |
+|  [`getEphemeralState()`](View/getEphemeralState) |  | <p>Get the ephemeral state of the view.</p><p> 0.9.7</p> |
+|  [`getIcon()`](View/getIcon) |  | <p>Get the icon of the view.</p><p> 1.1.0</p> |
+|  [`getState()`](View/getState) |  | <p>Get the state of the view.</p><p> 0.9.7</p> |
+|  [`getViewType()`](View/getViewType) | <code>abstract</code> | <p>Get the type of the view.</p><p> 0.9.7</p> |
+|  [`load()`](Component/load) |  | <p>Load this component and its children.</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`onClose()`](View/onClose) | <code>protected</code> | <p>Called when the view is closed.</p><p> 0.9.7</p> |
+|  [`onload()`](Component/onload) |  | <p>Override this to load your component.</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`onOpen()`](View/onOpen) | <code>protected</code> | <p>Called when the view is opened.</p><p> 0.9.7</p> |
+|  [`onPaneMenu(menu, source)`](View/onPaneMenu) |  | <p>Populates the pane menu.</p><p>(Replaces the previously removed <code>onHeaderMenu</code> and <code>onMoreOptionsMenu</code>)</p> |
 |  [`onResize()`](View/onResize) |  | <p>Called when the size of this view is changed.</p><p> 0.9.7</p> |
-|  [`onunload()`](Component/onunload) |  | <p>Override this to unload your component</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`register(cb)`](Component/register) |  | <p>Registers a callback to be called when unloading</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent) |  | <p>Registers a DOM event to be detached when unloading</p><p> 0.14.8</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent_1) |  | <p>Registers a DOM event to be detached when unloading</p><p> 0.14.8</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent_2) |  | <p>Registers a DOM event to be detached when unloading</p><p> 0.14.8</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerEvent(eventRef)`](Component/registerEvent) |  | <p>Registers an event to be detached when unloading</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`registerInterval(id)`](Component/registerInterval) |  | <p>Registers an interval (from setInterval) to be cancelled when unloading Use  instead of  to avoid TypeScript confusing between NodeJS vs Browser API</p><p> 0.13.8</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`removeChild(component)`](Component/removeChild) |  | <p>Removes a child component, unloading it</p><p> 0.12.0</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
-|  [`setEphemeralState(state)`](View/setEphemeralState) |  |  0.9.7 |
-|  [`setState(state, result)`](View/setState) |  |  0.9.7 |
-|  [`unload()`](Component/unload) |  | <p>Unload this component and its children</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`onunload()`](Component/onunload) |  | <p>Override this to unload your component.</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`register(cb)`](Component/register) |  | <p>Registers a callback to be called when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent) |  | <p>Registers a DOM event to be detached when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent_1) |  | <p>Registers a DOM event to be detached when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerDomEvent(el, type, callback, options)`](Component/registerDomEvent_2) |  | <p>Registers a DOM event to be detached when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerEvent(eventRef)`](Component/registerEvent) |  | <p>Registers an event to be detached when unloading.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`registerInterval(id)`](Component/registerInterval) |  | <p>Registers an interval (from setInterval) to be cancelled when unloading. Use  instead of  to avoid TypeScript confusing between NodeJS vs Browser API.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`removeChild(component)`](Component/removeChild) |  | <p>Removes a child component, unloading it.</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
+|  [`setEphemeralState(state)`](View/setEphemeralState) |  | Set the ephemeral state of the view. |
+|  [`setState(state, result)`](View/setState) |  | Set the state of the view. |
+|  [`unload()`](Component/unload) |  | <p>Unload this component and its children.</p><p> 0.9.7</p><p>(Inherited from [Component](Component)<!-- -->)</p> |
 

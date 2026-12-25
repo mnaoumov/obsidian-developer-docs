@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Sets the value into the input element.
 
- 1.4.10
-
 **Signature:**
 
 ```typescript
@@ -23,7 +21,7 @@ setValue(value: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>value</code> | <code>string</code> |  |
+|  <code>value</code> | <code>string</code> | <p>The value.</p><p> 1.4.10</p> |
 
 **Returns:**
 

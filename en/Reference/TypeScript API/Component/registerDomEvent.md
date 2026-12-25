@@ -9,9 +9,7 @@ cssclasses: hide-title
 
 ## Component.registerDomEvent() method
 
-Registers a DOM event to be detached when unloading
-
- 0.14.8
+Registers a DOM event to be detached when unloading.
 
 **Signature:**
 
@@ -23,10 +21,10 @@ registerDomEvent<K extends keyof WindowEventMap>(el: Window, type: K, callback: 
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>el</code> | <code>Window</code> |  |
-|  <code>type</code> | <code>K</code> |  |
-|  <code>callback</code> | <code>(this: </code><code>HTMLElement</code><code>, ev: </code><code>WindowEventMap</code><code>[K]) =&gt; any</code> |  |
-|  <code>options</code> | <code>boolean &#124; </code><code>AddEventListenerOptions</code> | _(Optional)_ |
+|  <code>el</code> | <code>Window</code> | The window. |
+|  <code>type</code> | <code>K</code> | The event type. |
+|  <code>callback</code> | <code>(this: </code><code>HTMLElement</code><code>, ev: </code><code>WindowEventMap</code><code>[K]) =&gt; any</code> | The listener. |
+|  <code>options</code> | <code>boolean &#124; </code><code>AddEventListenerOptions</code> | <p>_(Optional)_ The <code>addEventListener</code> options.</p><p> 0.14.8</p> |
 
 **Returns:**
 

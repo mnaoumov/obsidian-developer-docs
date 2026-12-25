@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## PaneType type
 
+Where to open a new leaf: in a new tab, a new split, or a new popout window.
 
 **Signature:**
 

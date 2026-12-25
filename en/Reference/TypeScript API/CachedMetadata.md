@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## CachedMetadata interface
 
+Cached metadata for a note.
 
 **Signature:**
 
@@ -20,17 +21,115 @@ export interface CachedMetadata
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`blocks?`](CachedMetadata/blocks) |  | <code>Record</code><code>&lt;string, </code>[`BlockCache`](BlockCache)<code>&gt;</code> | _(Optional)_ |
-|  [`embeds?`](CachedMetadata/embeds) |  | [`EmbedCache`](EmbedCache)<code>[]</code> | _(Optional)_ |
-|  [`footnoteRefs?`](CachedMetadata/footnoteRefs) |  | [`FootnoteRefCache`](FootnoteRefCache)<code>[]</code> | _(Optional)_  1.8.7 |
-|  [`footnotes?`](CachedMetadata/footnotes) |  | [`FootnoteCache`](FootnoteCache)<code>[]</code> | _(Optional)_  1.6.6 |
-|  [`frontmatter?`](CachedMetadata/frontmatter) |  | [`FrontMatterCache`](FrontMatterCache) | _(Optional)_ |
-|  [`frontmatterLinks?`](CachedMetadata/frontmatterLinks) |  | [`FrontmatterLinkCache`](FrontmatterLinkCache)<code>[]</code> | _(Optional)_  1.4.0 |
-|  [`frontmatterPosition?`](CachedMetadata/frontmatterPosition) |  | [`Pos`](Pos) | <p>_(Optional)_ Position of the frontmatter in the file.</p><p> 1.4.0</p> |
-|  [`headings?`](CachedMetadata/headings) |  | [`HeadingCache`](HeadingCache)<code>[]</code> | _(Optional)_ |
-|  [`links?`](CachedMetadata/links) |  | [`LinkCache`](LinkCache)<code>[]</code> | _(Optional)_ |
-|  [`listItems?`](CachedMetadata/listItems) |  | [`ListItemCache`](ListItemCache)<code>[]</code> | _(Optional)_ |
-|  [`referenceLinks?`](CachedMetadata/referenceLinks) |  | [`ReferenceLinkCache`](ReferenceLinkCache)<code>[]</code> | _(Optional)_  1.8.7 |
-|  [`sections?`](CachedMetadata/sections) |  | [`SectionCache`](SectionCache)<code>[]</code> | _(Optional)_ Sections are root level markdown blocks, which can be used to divide the document up. |
-|  [`tags?`](CachedMetadata/tags) |  | [`TagCache`](TagCache)<code>[]</code> | _(Optional)_ |
+|  [`blocks?`](CachedMetadata/blocks) |  | <code>Record</code><code>&lt;string, </code>[`BlockCache`](BlockCache)<code>&gt;</code> | <p>_(Optional)_ The blocks with IDs in the note, keyed by ID.</p>
+```markdown
+foo ^bar
+```
+ |
+|  [`embeds?`](CachedMetadata/embeds) |  | [`EmbedCache`](EmbedCache)<code>[]</code> | <p>_(Optional)_ The embeds in the note.</p>
+```markdown
+![[wikilink]]
+![[wikilink|alias]]
+![alias](markdown-l)
+```
+ |
+|  [`footnoteRefs?`](CachedMetadata/footnoteRefs) |  | [`FootnoteRefCache`](FootnoteRefCache)<code>[]</code> | <p>_(Optional)_ The footnote references in the note.</p>
+```markdown
+foo [^1]
+
+[^1]: bar
+
+baz [^qux]
+
+[^qux]: quux
+```
+<p> 1.8.7</p> |
+|  [`footnotes?`](CachedMetadata/footnotes) |  | [`FootnoteCache`](FootnoteCache)<code>[]</code> | <p>_(Optional)_ The footnotes in the note.</p>
+```markdown
+foo [^1]
+
+[^1]: bar
+
+baz [^qux]
+
+[^qux]: quux
+```
+<p> 1.6.6</p> |
+|  [`frontmatter?`](CachedMetadata/frontmatter) |  | [`FrontMatterCache`](FrontMatterCache) | <p>_(Optional)_ The frontmatter of the note.</p>
+```markdown
+---
+key1: "value1"
+key2: 42
+---
+```
+ |
+|  [`frontmatterLinks?`](CachedMetadata/frontmatterLinks) |  | [`FrontmatterLinkCache`](FrontmatterLinkCache)<code>[]</code> | <p>_(Optional)_ The links in the frontmatter.</p>
+```markdown
+---
+key1: "[[wikilink]]"
+key2: "[[wikilink|alias]]"
+---
+```
+<p> 1.4.0</p> |
+|  [`frontmatterPosition?`](CachedMetadata/frontmatterPosition) |  | [`Pos`](Pos) | <p>_(Optional)_ Position of the frontmatter in the file.</p>
+```markdown
+---
+key1: "value1"
+key2: 42
+---
+```
+<p> 1.4.0</p> |
+|  [`headings?`](CachedMetadata/headings) |  | [`HeadingCache`](HeadingCache)<code>[]</code> | <p>_(Optional)_ The headings in the note.</p>
+```markdown
+# foo
+## bar
+### baz
+```
+ |
+|  [`links?`](CachedMetadata/links) |  | [`LinkCache`](LinkCache)<code>[]</code> | <p>_(Optional)_ The links in the note.</p>
+```markdown
+[[wikilink]]
+[[wikilink|alias]]
+[alias](markdown-l)
+```
+ |
+|  [`listItems?`](CachedMetadata/listItems) |  | [`ListItemCache`](ListItemCache)<code>[]</code> | <p>_(Optional)_ The list items in the note.</p>
+```markdown
+- Unordered List Item 1
+- Unordered List Item 2
+- Unordered List Item 3
+
+1. Ordered List Item 1
+2. Ordered List Item 2
+3. Ordered List Item 3
+```
+ |
+|  [`referenceLinks?`](CachedMetadata/referenceLinks) |  | [`ReferenceLinkCache`](ReferenceLinkCache)<code>[]</code> | <p>_(Optional)_ The reference links in the note.</p>
+```markdown
+[google]
+
+[google]: https://google.com
+```
+<p> 1.8.7</p> |
+|  [`sections?`](CachedMetadata/sections) |  | [`SectionCache`](SectionCache)<code>[]</code> | <p>_(Optional)_ The sections of the note. Sections are root level Markdown blocks, which can be used to divide the document up.</p>
+```markdown
+# Heading section
+
+Paragraph section
+
+> [!NOTE]
+> Callout section
+```
+ |
+|  [`tags?`](CachedMetadata/tags) |  | [`TagCache`](TagCache)<code>[]</code> | <p>_(Optional)_ The tags in the note.</p>
+```markdown
+---
+tags:
+  - foo
+  - bar
+---
+
+#baz
+```
+ |
 

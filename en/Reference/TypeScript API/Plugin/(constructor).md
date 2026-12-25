@@ -21,6 +21,6 @@ constructor(app: App, manifest: PluginManifest);
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>app</code> | [`App`](App) |  |
-|  <code>manifest</code> | [`PluginManifest`](PluginManifest) |  |
+|  <code>app</code> | [`App`](App) | The app instance. |
+|  <code>manifest</code> | [`PluginManifest`](PluginManifest) | The plugin manifest. |
 

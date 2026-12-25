@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Modal.app property
 
+The app instance.
 
 **Signature:**
 

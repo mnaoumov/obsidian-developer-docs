@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## ButtonComponent.onClick() method
 
- 0.12.16
+Sets the callback to be called when the button is clicked.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ onClick(callback: (evt: MouseEvent) => unknown | Promise<unknown>): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>callback</code> | <code>(evt: </code><code>MouseEvent</code><code>) =&gt; unknown &#124; </code><code>Promise</code><code>&lt;unknown&gt;</code> |  |
+|  <code>callback</code> | <code>(evt: </code><code>MouseEvent</code><code>) =&gt; unknown &#124; </code><code>Promise</code><code>&lt;unknown&gt;</code> | <p>The callback.</p><p> 0.12.16</p> |
 
 **Returns:**
 

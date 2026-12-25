@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## loadPrism() function
 
-Load Prism.js and return a promise to the global Prism object. Can also use `Prism` after this promise resolves to get the same reference.
+Load Prism.js and return a promise to the global Prism object. Can also use `window.Prism` after this promise resolves to get the same reference.
 
 **Signature:**
 

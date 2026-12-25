@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## MetadataCache.unresolvedLinks property
 
-Contains all unresolved links. This object maps each source file to an object of unknown destinations with count. Source paths are all vault absolute paths, similar to `resolvedLinks`<!-- -->.
+Contains all unresolved links. This object maps each source file to an object of unknown destinations with count. Source paths are all vault absolute paths, similar to [MetadataCache.resolvedLinks](MetadataCache/resolvedLinks)<!-- -->.
 
 **Signature:**
 

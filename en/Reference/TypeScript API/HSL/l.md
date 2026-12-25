@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## HSL.l property
 
-Lightness integer value between 0 and 100
+Lightness integer value between 0 and 100.
 
  0.16.0
 

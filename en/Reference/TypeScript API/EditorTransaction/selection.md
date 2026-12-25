@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorTransaction.selection property
 
+The new selection.
 
 **Signature:**
 

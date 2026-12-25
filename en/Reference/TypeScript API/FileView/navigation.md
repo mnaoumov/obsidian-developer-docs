@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## FileView.navigation property
 
-File views can be navigated by default. 
+Whether the view should get replaced when following a link (`true` by default). 
 
 **Signature:**
 

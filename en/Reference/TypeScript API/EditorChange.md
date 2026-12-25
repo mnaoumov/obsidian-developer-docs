@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## EditorChange interface
 
+Represents a change to the editor.
+
  0.12.11
 
 **Signature:**
@@ -22,7 +24,7 @@ export interface EditorChange extends EditorRangeOrCaret
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`from`](EditorRangeOrCaret/from) |  | [`EditorPosition`](EditorPosition) | <p>(Inherited from [EditorRangeOrCaret](EditorRangeOrCaret)<!-- -->)</p> |
-|  [`text`](EditorChange/text) |  | <code>string</code> |  |
-|  [`to?`](EditorRangeOrCaret/to) |  | [`EditorPosition`](EditorPosition) | <p>_(Optional)_</p><p>(Inherited from [EditorRangeOrCaret](EditorRangeOrCaret)<!-- -->)</p> |
+|  [`from`](EditorRangeOrCaret/from) |  | [`EditorPosition`](EditorPosition) | <p>The start position.</p><p>(Inherited from [EditorRangeOrCaret](EditorRangeOrCaret)<!-- -->)</p> |
+|  [`text`](EditorChange/text) |  | <code>string</code> | The replacement text. |
+|  [`to?`](EditorRangeOrCaret/to) |  | [`EditorPosition`](EditorPosition) | <p>_(Optional)_ The end position. If omitted, this represents a caret at <code>from</code>.</p><p>(Inherited from [EditorRangeOrCaret](EditorRangeOrCaret)<!-- -->)</p> |
 

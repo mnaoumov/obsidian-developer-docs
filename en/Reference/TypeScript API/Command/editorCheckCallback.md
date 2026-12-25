@@ -24,7 +24,7 @@ editorCheckCallback?: (checking: boolean, editor: Editor, ctx: MarkdownView | Ma
 this.addCommand({
   id: 'example-command',
   name: 'Example command',
-  editorCheckCallback: (checking: boolean, editor: Editor, view: MarkdownView) => {
+  editorCheckCallback: (checking: boolean, editor: Editor, ctx: MarkdownView | MarkdownFileInfo) => {
     const value = getRequiredValue();
 
     if (value) {

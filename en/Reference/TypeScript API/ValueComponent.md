@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## ValueComponent class
 
+The base class for components that hold a value.
+
  0.9.7
 
 **Signature:**
@@ -22,15 +24,15 @@ export abstract class ValueComponent<T> extends BaseComponent
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p>Whether the component is disabled.</p><p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`getValue()`](ValueComponent/getValue) | <code>abstract</code> |  0.9.7 |
-|  [`registerOptionListener(listeners, key)`](ValueComponent/registerOptionListener) |  |  0.9.7 |
-|  [`setDisabled(disabled)`](BaseComponent/setDisabled) |  | <p> 1.2.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
-|  [`setValue(value)`](ValueComponent/setValue) | <code>abstract</code> |  0.9.7 |
-|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining</p><p> 0.9.7</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`getValue()`](ValueComponent/getValue) | <code>abstract</code> | <p>Get the value of the component.</p><p> 0.9.7</p> |
+|  [`registerOptionListener(listeners, key)`](ValueComponent/registerOptionListener) |  | Adds a function to <code>listeners</code> under <code>key</code> that gets the value of this component. If the function is called with a value, the component's value is set first. |
+|  [`setDisabled(disabled)`](BaseComponent/setDisabled) |  | <p>Set whether the component is disabled.</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`setValue(value)`](ValueComponent/setValue) | <code>abstract</code> | Set the value of the component. |
+|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining.</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 

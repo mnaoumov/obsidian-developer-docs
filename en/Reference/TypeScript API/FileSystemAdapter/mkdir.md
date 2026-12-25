@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## FileSystemAdapter.mkdir() method
 
+Create a new directory, including any missing parent directories.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ static mkdir(path: string): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>path</code> | <code>string</code> |  |
+|  <code>path</code> | <code>string</code> | The absolute path of the directory. |
 
 **Returns:**
 

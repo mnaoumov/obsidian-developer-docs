@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorTransaction.changes property
 
+The changes to apply.
 
 **Signature:**
 

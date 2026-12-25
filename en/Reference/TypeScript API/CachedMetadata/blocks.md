@@ -9,6 +9,11 @@ cssclasses: hide-title
 
 ## CachedMetadata.blocks property
 
+The blocks with IDs in the note, keyed by ID.
+
+```markdown
+foo ^bar
+```
 
 **Signature:**
 

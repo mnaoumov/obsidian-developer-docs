@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## FileView.canAcceptExtension() method
 
- 0.9.7
+Whether this file view can open a file with a specified extension.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ canAcceptExtension(extension: string): boolean;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>extension</code> | <code>string</code> |  |
+|  <code>extension</code> | <code>string</code> | <p>The file extension, without the leading dot.</p><p> 0.9.7</p> |
 
 **Returns:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.togglePinned() method
 
+Toggle the pinned state of this leaf.
 
 **Signature:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MenuItem.onClick() method
 
+Set the callback to be called when the menu item is clicked.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ onClick(callback: (evt: MouseEvent | KeyboardEvent) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>callback</code> | <code>(evt: </code><code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code><code>) =&gt; any</code> |  |
+|  <code>callback</code> | <code>(evt: </code><code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code><code>) =&gt; any</code> | The callback. |
 
 **Returns:**
 

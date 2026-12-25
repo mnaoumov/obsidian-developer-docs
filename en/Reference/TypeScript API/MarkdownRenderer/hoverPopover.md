@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownRenderer.hoverPopover property
 
+The active hover popover, managed by the Workspace.
 
 **Signature:**
 

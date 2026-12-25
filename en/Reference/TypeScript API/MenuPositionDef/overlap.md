@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MenuPositionDef.overlap property
 
+Whether the menu should overlap the element described by `x` and `width`<!-- -->, instead of opening beside it.
 
 **Signature:**
 

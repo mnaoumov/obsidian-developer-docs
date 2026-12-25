@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## livePreviewState variable
 
+CodeMirror  for Live Preview.
 
 **Signature:**
 

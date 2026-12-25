@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## ObsidianProtocolData interface
 
+A parsed data object for `obsidian://` URLs.
 
 **Signature:**
 
@@ -16,9 +17,13 @@ cssclasses: hide-title
 export interface ObsidianProtocolData 
 ```
 
+## Example
+
+`obsidian://foo?bar=baz&qux=true`
+
 ## Properties
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`action`](ObsidianProtocolData/action) |  | <code>string</code> |  |
+|  [`action`](ObsidianProtocolData/action) |  | <code>string</code> | The action to perform. |
 

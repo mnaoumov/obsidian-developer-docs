@@ -20,3 +20,7 @@ addStatusBarItem(): HTMLElement;
 
 `HTMLElement`
 
+The HTMLElement of the status bar item.
+
+ 0.9.7
+

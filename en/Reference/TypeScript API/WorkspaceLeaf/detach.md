@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.detach() method
 
+Close this leaf and remove it from the workspace.
 
 **Signature:**
 

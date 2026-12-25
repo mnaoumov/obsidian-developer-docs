@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## TextFileView.requestSave property
 
-Debounced save in 2 seconds from now
+Request a save, debounced by 2 seconds.
 
  0.10.12
 

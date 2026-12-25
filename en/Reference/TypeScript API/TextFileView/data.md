@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## TextFileView.data property
 
-In memory data
+In-memory data.
 
  0.10.12
 

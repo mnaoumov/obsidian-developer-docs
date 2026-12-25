@@ -9,9 +9,15 @@ cssclasses: hide-title
 
 ## RequestUrlParam.contentType property
 
+The content type.
 
 **Signature:**
 
 ```typescript
 contentType?: string;
 ```
+
+## Example
+
+'application/json'
+

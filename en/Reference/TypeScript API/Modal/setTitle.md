@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Modal.setTitle() method
 
+Set the title of the modal.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ setTitle(title: string): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>title</code> | <code>string</code> |  |
+|  <code>title</code> | <code>string</code> | The title. |
 
 **Returns:**
 

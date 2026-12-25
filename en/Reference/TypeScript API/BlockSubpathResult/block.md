@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## BlockSubpathResult.block property
 
+The block.
 
 **Signature:**
 

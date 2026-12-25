@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Workspace.leftSplit property
 
+The left sidedock.
+
  0.9.7
 
 **Signature:**

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## KeymapEventListener type
 
-Return `false` to automatically preventDefault
+A keymap event listener. Return `false` to automatically preventDefault.
 
 **Signature:**
 

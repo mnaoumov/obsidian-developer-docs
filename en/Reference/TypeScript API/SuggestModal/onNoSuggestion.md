@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## SuggestModal.onNoSuggestion() method
 
+Called when there are no suggestions to show. By default, this shows the [SuggestModal.emptyStateText](SuggestModal/emptyStateText)<!-- -->.
+
  0.9.20
 
 **Signature:**

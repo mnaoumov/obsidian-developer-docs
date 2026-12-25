@@ -21,8 +21,8 @@ export function renderMath(source: string, display: boolean): HTMLElement;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>source</code> | <code>string</code> |  |
-|  <code>display</code> | <code>boolean</code> |  |
+|  <code>source</code> | <code>string</code> | The LaTeX source code. |
+|  <code>display</code> | <code>boolean</code> | Whether to render the math in display mode. |
 
 **Returns:**
 

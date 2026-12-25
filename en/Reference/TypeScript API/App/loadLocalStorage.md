@@ -21,9 +21,13 @@ loadLocalStorage(key: string): any | null;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>key</code> | <code>string</code> |  1.8.7 |
+|  <code>key</code> | <code>string</code> | The key. |
 
 **Returns:**
 
 `any | null`
+
+The value, or `null` if it is not set.
+
+ 1.8.7
 

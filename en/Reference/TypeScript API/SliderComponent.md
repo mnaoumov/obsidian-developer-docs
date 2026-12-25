@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## SliderComponent class
 
+A slider component.
+
  0.9.7
 
 **Signature:**
@@ -28,22 +30,22 @@ export class SliderComponent extends ValueComponent<number>
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
-|  [`sliderEl`](SliderComponent/sliderEl) |  | <code>HTMLInputElement</code> |  |
+|  [`disabled`](BaseComponent/disabled) |  | <code>boolean</code> | <p>Whether the component is disabled.</p><p> 0.10.3</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`sliderEl`](SliderComponent/sliderEl) |  | <code>HTMLInputElement</code> | The slider <code>&lt;input&gt;</code> element. |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`getValue()`](SliderComponent/getValue) |  |  0.9.7 |
-|  [`getValuePretty()`](SliderComponent/getValuePretty) |  |  0.9.7 |
-|  [`onChange(callback)`](SliderComponent/onChange) |  |  0.9.7 |
-|  [`registerOptionListener(listeners, key)`](ValueComponent/registerOptionListener) |  | <p> 0.9.7</p><p>(Inherited from [ValueComponent](ValueComponent)<!-- -->)</p> |
-|  [`setDisabled(disabled)`](SliderComponent/setDisabled) |  |  1.2.3 |
-|  [`setDynamicTooltip()`](SliderComponent/setDynamicTooltip) |  |  0.9.7 |
-|  [`setInstant(instant)`](SliderComponent/setInstant) |  |  |
-|  [`setLimits(min, max, step)`](SliderComponent/setLimits) |  |  0.9.7 |
-|  [`setValue(value)`](SliderComponent/setValue) |  |  0.9.7 |
-|  [`showTooltip()`](SliderComponent/showTooltip) |  |  0.9.7 |
-|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining</p><p> 0.9.7</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
+|  [`getValue()`](SliderComponent/getValue) |  | <p>Get the value of the slider.</p><p> 0.9.7</p> |
+|  [`getValuePretty()`](SliderComponent/getValuePretty) |  | <p>Get the value of the slider, formatted for display.</p><p> 0.9.7</p> |
+|  [`onChange(callback)`](SliderComponent/onChange) |  | Set the callback to be called when the value changes. |
+|  [`registerOptionListener(listeners, key)`](ValueComponent/registerOptionListener) |  | <p>Adds a function to <code>listeners</code> under <code>key</code> that gets the value of this component. If the function is called with a value, the component's value is set first.</p><p>(Inherited from [ValueComponent](ValueComponent)<!-- -->)</p> |
+|  [`setDisabled(disabled)`](SliderComponent/setDisabled) |  | Set whether the slider is disabled. |
+|  [`setDisplayFormat(format)`](SliderComponent/setDisplayFormat) |  | <p>Set a custom formatter for the value shown inline next to the slider.</p><p> 1.13.0</p> |
+|  [`setDynamicTooltip()`](SliderComponent/setDynamicTooltip) |  | Set the dynamic tooltip of the slider. |
+|  [`setInstant(instant)`](SliderComponent/setInstant) |  | Set whether the value should be updated while the slider is being dragged. |
+|  [`setLimits(min, max, step)`](SliderComponent/setLimits) |  | Set the limits of the slider. |
+|  [`setValue(value)`](SliderComponent/setValue) |  | Set the value of the slider. |
+|  [`then(cb)`](BaseComponent/then) |  | <p>Facilitates chaining.</p><p>(Inherited from [BaseComponent](BaseComponent)<!-- -->)</p> |
 

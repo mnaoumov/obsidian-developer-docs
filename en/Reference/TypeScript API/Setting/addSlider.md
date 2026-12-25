@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Setting.addSlider() method
 
- 0.9.7
+Add a slider component to the setting.
 
 **Signature:**
 
@@ -21,9 +21,19 @@ addSlider(cb: (component: SliderComponent) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>(component: </code>[`SliderComponent`](SliderComponent)<code>) =&gt; any</code> |  |
+|  <code>cb</code> | <code>(component: </code>[`SliderComponent`](SliderComponent)<code>) =&gt; any</code> | Called with the new component. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+setting.addSlider((slider) => {
+    slider.setValue(50);
+});
+```
+ 0.9.7
 

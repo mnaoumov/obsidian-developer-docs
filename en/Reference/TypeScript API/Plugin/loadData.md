@@ -20,3 +20,7 @@ loadData(): Promise<any>;
 
 `Promise<any>`
 
+The settings data, or `null` if no data has been saved yet.
+
+ 0.9.7
+

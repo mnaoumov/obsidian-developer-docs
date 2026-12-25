@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## EditorSuggest class
 
+Provides autocomplete suggestions in the editor.
+
  0.12.17
 
 **Signature:**
@@ -28,20 +30,21 @@ export abstract class EditorSuggest<T> extends PopoverSuggest<T>
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`app`](PopoverSuggest/app) |  | [`App`](App) | <p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
-|  [`context`](EditorSuggest/context) |  | [`EditorSuggestContext`](EditorSuggestContext)<code> &#124; null</code> | <p>Current suggestion context, containing the result of <code>onTrigger</code>. This will be null any time the EditorSuggest is not supposed to run.</p><p> 0.12.17</p> |
-|  [`limit`](EditorSuggest/limit) |  | <code>number</code> | <p>Override this to use a different limit for suggestion items</p><p> 0.12.17</p> |
-|  [`scope`](PopoverSuggest/scope) |  | [`Scope`](Scope) | <p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
+|  [`app`](PopoverSuggest/app) |  | [`App`](App) | <p>The app instance.</p><p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
+|  [`context`](EditorSuggest/context) |  | [`EditorSuggestContext`](EditorSuggestContext)<code> &#124; null</code> | <p>Current suggestion context, containing the result of <code>onTrigger</code>. This will be <code>null</code> any time the <code>EditorSuggest</code> is not supposed to run.</p><p> 0.12.17</p> |
+|  [`limit`](EditorSuggest/limit) |  | <code>number</code> | <p>Override this to use a different limit for suggestion items.</p><p> 0.12.17</p> |
+|  [`scope`](PopoverSuggest/scope) |  | [`Scope`](Scope) | <p>The keymap scope that is active while the popover is open.</p><p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`close()`](PopoverSuggest/close) |  | <p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
-|  [`getSuggestions(context)`](EditorSuggest/getSuggestions) | <code>abstract</code> | <p>Generate suggestion items based on this context. Can be async, but preferably sync. When generating async suggestions, you should pass the context along.</p><p> 0.12.17</p> |
-|  [`onTrigger(cursor, editor, file)`](EditorSuggest/onTrigger) | <code>abstract</code> | <p>Based on the editor line and cursor position, determine if this EditorSuggest should be triggered at this moment. Typically, you would run a regular expression on the current line text before the cursor. Return null to indicate that this editor suggest is not supposed to be triggered.</p><p>Please be mindful of performance when implementing this function, as it will be triggered very often (on each keypress). Keep it simple, and return null as early as possible if you determine that it is not the right time.</p><p> 1.1.13</p> |
-|  [`open()`](PopoverSuggest/open) |  | <p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
-|  [`renderSuggestion(value, el)`](PopoverSuggest/renderSuggestion) | <code>abstract</code> | <p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
-|  [`selectSuggestion(value, evt)`](PopoverSuggest/selectSuggestion) | <code>abstract</code> | <p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
-|  [`setInstructions(instructions)`](EditorSuggest/setInstructions) |  |  0.13.0 |
+|  [`close()`](PopoverSuggest/close) |  | <p>Closes the popover.</p><p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
+|  [`getSuggestions(context)`](EditorSuggest/getSuggestions) | <code>abstract</code> | Generate suggestion items based on this context. Can be async, but preferably sync. When generating async suggestions, you should pass the context along. |
+|  [`onHistoryBack()`](PopoverSuggest/onHistoryBack) |  | <p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
+|  [`onTrigger(cursor, editor, file)`](EditorSuggest/onTrigger) | <code>abstract</code> | <p>Based on the editor line and cursor position, determine if this EditorSuggest should be triggered at this moment. Typically, you would run a regular expression on the current line text before the cursor. Return <code>null</code> to indicate that this editor suggest is not supposed to be triggered.</p><p>Please be mindful of performance when implementing this function, as it will be triggered very often (on each keypress). Keep it simple, and return <code>null</code> as early as possible if you determine that it is not the right time.</p> |
+|  [`open()`](PopoverSuggest/open) |  | <p>Opens the popover.</p><p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
+|  [`renderSuggestion(value, el)`](PopoverSuggest/renderSuggestion) | <code>abstract</code> | <p>Render the suggestion.</p><p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
+|  [`selectSuggestion(value, evt)`](PopoverSuggest/selectSuggestion) | <code>abstract</code> | <p>Select the suggestion.</p><p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
+|  [`setInstructions(instructions)`](EditorSuggest/setInstructions) |  | Set the instructions for the suggestion. |
 

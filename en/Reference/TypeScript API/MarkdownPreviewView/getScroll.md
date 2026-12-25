@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownPreviewView.getScroll() method
 
+Get the scroll position.
 
 **Signature:**
 

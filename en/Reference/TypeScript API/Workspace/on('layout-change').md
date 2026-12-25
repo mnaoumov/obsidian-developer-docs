@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Workspace.on('layout-change') method
 
+Triggered when the layout of the workspace changes.
+
  0.9.20
 
 **Signature:**

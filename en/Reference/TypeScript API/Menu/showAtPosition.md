@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Menu.showAtPosition() method
 
- 1.1.0
+Show the menu at a specific position.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ showAtPosition(position: MenuPositionDef, doc?: Document): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>position</code> | [`MenuPositionDef`](MenuPositionDef) |  |
-|  <code>doc</code> | <code>Document</code> | _(Optional)_ |
+|  <code>position</code> | [`MenuPositionDef`](MenuPositionDef) | The position. |
+|  <code>doc</code> | <code>Document</code> | <p>_(Optional)_ The document. Use if you need to show the menu in another window.</p><p> 1.1.0</p> |
 
 **Returns:**
 

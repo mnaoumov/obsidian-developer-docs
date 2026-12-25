@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Workspace.getMostRecentLeaf() method
 
-Get the most recently active leaf in a given workspace root. Useful for interacting with the leaf in the root split while a sidebar leaf might be active.
+Get the most recently active leaf in a given workspace root. Useful for interacting with the leaf in the root split while a sidedock leaf might be active.
 
 **Signature:**
 
@@ -21,9 +21,13 @@ getMostRecentLeaf(root?: WorkspaceParent): WorkspaceLeaf | null;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>root</code> | [`WorkspaceParent`](WorkspaceParent) | <p>_(Optional)_ Root for the leaves you want to search. If a root is not provided, the <code>rootSplit</code> and leaves within pop-outs will be searched.</p><p> 0.15.4</p> |
+|  <code>root</code> | [`WorkspaceParent`](WorkspaceParent) | _(Optional)_ The root to search. If not provided, the <code>rootSplit</code> and pop-out windows are searched. |
 
 **Returns:**
 
 [`WorkspaceLeaf`](WorkspaceLeaf)` | null`
+
+The leaf, or `null` if there is none.
+
+ 0.15.4
 

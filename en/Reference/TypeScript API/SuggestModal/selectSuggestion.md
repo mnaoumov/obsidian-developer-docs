@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## SuggestModal.selectSuggestion() method
 
- 0.9.20
+Select a suggestion.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ selectSuggestion(value: T, evt: MouseEvent | KeyboardEvent): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>value</code> | <code>T</code> |  |
-|  <code>evt</code> | <code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code> |  |
+|  <code>value</code> | <code>T</code> | The suggestion. |
+|  <code>evt</code> | <code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code> | <p>The event that triggered the selection.</p><p> 0.9.20</p> |
 
 **Returns:**
 

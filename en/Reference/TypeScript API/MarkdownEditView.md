@@ -28,18 +28,18 @@ export class MarkdownEditView implements MarkdownSubView, HoverParent, MarkdownF
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`app`](MarkdownEditView/app) |  | [`App`](App) |  |
-|  [`file`](MarkdownEditView/file) | <code>readonly</code> | [`TFile`](TFile) |  |
+|  [`app`](MarkdownEditView/app) |  | [`App`](App) | The app instance. |
+|  [`file`](MarkdownEditView/file) | <code>readonly</code> | [`TFile`](TFile) | The file being edited. |
 |  [`hoverPopover`](MarkdownEditView/hoverPopover) |  | [`HoverPopover`](HoverPopover) |  |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`applyScroll(scroll)`](MarkdownEditView/applyScroll) |  |  |
-|  [`clear()`](MarkdownEditView/clear) |  |  |
-|  [`get()`](MarkdownEditView/get) |  |  |
-|  [`getScroll()`](MarkdownEditView/getScroll) |  |  |
-|  [`getSelection()`](MarkdownEditView/getSelection) |  |  |
-|  [`set(data, clear)`](MarkdownEditView/set) |  |  |
+|  [`applyScroll(scroll)`](MarkdownEditView/applyScroll) |  | Apply a scroll position. |
+|  [`clear()`](MarkdownEditView/clear) |  | Clear the content. |
+|  [`get()`](MarkdownEditView/get) |  | Get the Markdown content. |
+|  [`getScroll()`](MarkdownEditView/getScroll) |  | Get the scroll position. |
+|  [`getSelection()`](MarkdownEditView/getSelection) |  | Get the selected text. |
+|  [`set(data, clear)`](MarkdownEditView/set) |  | Set the Markdown content. |
 

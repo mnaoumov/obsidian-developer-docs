@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Constructor type
 
+Abstract constructor type.
 
 **Signature:**
 

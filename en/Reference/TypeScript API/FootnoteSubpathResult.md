@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## FootnoteSubpathResult interface
 
+Subpath result for a footnote from [resolveSubpath()](resolveSubpath)<!-- -->.
+
  1.7.2
 
 **Signature:**
@@ -22,8 +24,8 @@ export interface FootnoteSubpathResult extends SubpathResult
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`end`](SubpathResult/end) |  | [`Loc`](Loc)<code> &#124; null</code> | <p>(Inherited from [SubpathResult](SubpathResult)<!-- -->)</p> |
-|  [`footnote`](FootnoteSubpathResult/footnote) |  | [`FootnoteCache`](FootnoteCache) |  |
-|  [`start`](SubpathResult/start) |  | [`Loc`](Loc) | <p>(Inherited from [SubpathResult](SubpathResult)<!-- -->)</p> |
-|  [`type`](FootnoteSubpathResult/type) |  | <code>'footnote'</code> |  |
+|  [`end`](SubpathResult/end) |  | [`Loc`](Loc)<code> &#124; null</code> | <p>The end of the subpath.</p><p>(Inherited from [SubpathResult](SubpathResult)<!-- -->)</p> |
+|  [`footnote`](FootnoteSubpathResult/footnote) |  | [`FootnoteCache`](FootnoteCache) | The footnote. |
+|  [`start`](SubpathResult/start) |  | [`Loc`](Loc) | <p>The start of the subpath.</p><p>(Inherited from [SubpathResult](SubpathResult)<!-- -->)</p> |
+|  [`type`](FootnoteSubpathResult/type) |  | <code>'footnote'</code> | The type of the subpath result. |
 

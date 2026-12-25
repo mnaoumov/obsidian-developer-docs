@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## PopoverState enum
 
+The state of a popover.
 
 **Signature:**
 

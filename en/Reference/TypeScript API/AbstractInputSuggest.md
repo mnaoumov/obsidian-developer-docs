@@ -30,20 +30,21 @@ export abstract class AbstractInputSuggest<T> extends PopoverSuggest<T>
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`app`](PopoverSuggest/app) |  | [`App`](App) | <p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
+|  [`app`](PopoverSuggest/app) |  | [`App`](App) | <p>The app instance.</p><p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
 |  [`limit`](AbstractInputSuggest/limit) |  | <code>number</code> | <p>Limit to the number of elements rendered at once. Set to 0 to disable. Defaults to 100.</p><p> 1.4.10</p> |
-|  [`scope`](PopoverSuggest/scope) |  | [`Scope`](Scope) | <p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
+|  [`scope`](PopoverSuggest/scope) |  | [`Scope`](Scope) | <p>The keymap scope that is active while the popover is open.</p><p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`close()`](PopoverSuggest/close) |  | <p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
-|  [`getSuggestions(query)`](AbstractInputSuggest/getSuggestions) | <p><code>protected</code></p><p><code>abstract</code></p> |  1.5.7 |
+|  [`close()`](PopoverSuggest/close) |  | <p>Closes the popover.</p><p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
+|  [`getSuggestions(query)`](AbstractInputSuggest/getSuggestions) | <p><code>protected</code></p><p><code>abstract</code></p> | Gets the suggestions for the input element. |
 |  [`getValue()`](AbstractInputSuggest/getValue) |  | <p>Gets the value from the input element.</p><p> 1.4.10</p> |
-|  [`onSelect(callback)`](AbstractInputSuggest/onSelect) |  | <p>Registers a callback to handle when a suggestion is selected by the user.</p><p> 1.4.10</p> |
-|  [`open()`](PopoverSuggest/open) |  | <p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
-|  [`renderSuggestion(value, el)`](PopoverSuggest/renderSuggestion) | <code>abstract</code> | <p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
+|  [`onHistoryBack()`](PopoverSuggest/onHistoryBack) |  | <p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
+|  [`onSelect(callback)`](AbstractInputSuggest/onSelect) |  | Registers a callback to handle when a suggestion is selected by the user. |
+|  [`open()`](PopoverSuggest/open) |  | <p>Opens the popover.</p><p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
+|  [`renderSuggestion(value, el)`](PopoverSuggest/renderSuggestion) | <code>abstract</code> | <p>Render the suggestion.</p><p>(Inherited from [PopoverSuggest](PopoverSuggest)<!-- -->)</p> |
 |  [`selectSuggestion(value, evt)`](AbstractInputSuggest/selectSuggestion) |  |  1.6.6 |
-|  [`setValue(value)`](AbstractInputSuggest/setValue) |  | <p>Sets the value into the input element.</p><p> 1.4.10</p> |
+|  [`setValue(value)`](AbstractInputSuggest/setValue) |  | Sets the value into the input element. |
 

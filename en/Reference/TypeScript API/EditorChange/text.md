@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorChange.text property
 
+The replacement text.
 
 **Signature:**
 

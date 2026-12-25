@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorScrollInfo.height property
 
+The total height of the scrollable content.
 
 **Signature:**
 

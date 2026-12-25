@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownPostProcessorContext.docId property
 
+A random ID given to a specific rendering of this entire document, to uniquely identify it within the current running app instance.
 
 **Signature:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownViewModeType type
 
+The mode of the Markdown view.
 
 **Signature:**
 

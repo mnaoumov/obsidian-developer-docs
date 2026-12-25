@@ -27,3 +27,10 @@ list(normalizedPath: string): Promise<ListedFiles>;
 
 `Promise<`[`ListedFiles`](ListedFiles)`>`
 
+## Example
+
+
+```ts
+const { files, folders } = await adapter.list(`${vault.configDir}/snippets`);
+```
+

@@ -21,6 +21,6 @@ constructor(app: App, plugin: Plugin);
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>app</code> | [`App`](App) |  |
-|  <code>plugin</code> | [`Plugin`](Plugin) |  |
+|  <code>app</code> | [`App`](App) | The app instance. |
+|  <code>plugin</code> | [`Plugin`](Plugin) | The plugin. |
 

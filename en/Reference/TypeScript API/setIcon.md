@@ -21,8 +21,8 @@ export function setIcon(parent: HTMLElement, iconId: IconName): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>parent</code> | <code>HTMLElement</code> | the HTML element to insert the icon |
-|  <code>iconId</code> | [`IconName`](IconName) | the icon ID |
+|  <code>parent</code> | <code>HTMLElement</code> | the element. |
+|  <code>iconId</code> | [`IconName`](IconName) | the icon ID. |
 
 **Returns:**
 

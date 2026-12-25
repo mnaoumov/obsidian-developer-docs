@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceMobileDrawer.parent property
 
+The parent of this drawer.
 
 **Signature:**
 

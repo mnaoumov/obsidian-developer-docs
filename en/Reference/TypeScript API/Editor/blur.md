@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Editor.blur() method
 
+Blur the editor.
+
  0.11.11
 
 **Signature:**

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## ButtonComponent.setCta() method
 
+Styles the button as a call to action (CTA), to make it stand out from other buttons nearby. Use it sparingly.
+
  0.9.7
 
 **Signature:**

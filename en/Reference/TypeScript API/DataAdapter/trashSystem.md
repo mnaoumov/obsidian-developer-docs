@@ -27,5 +27,14 @@ trashSystem(normalizedPath: string): Promise<boolean>;
 
 `Promise<boolean>`
 
-Returns true if succeeded. This can fail due to system trash being disabled.
+`true` if successful. This can fail if the system trash is disabled.
+
+## Example
+
+
+```ts
+if (!(await adapter.trashSystem(path))) {
+    await adapter.trashLocal(path);
+}
+```
 

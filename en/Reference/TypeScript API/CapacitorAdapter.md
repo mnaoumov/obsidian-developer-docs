@@ -24,24 +24,24 @@ export class CapacitorAdapter implements DataAdapter
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`append(normalizedPath, data, options)`](CapacitorAdapter/append) |  |  1.7.2 |
+|  [`append(normalizedPath, data, options)`](CapacitorAdapter/append) |  | <p> 1.7.2</p> |
 |  [`appendBinary(normalizedPath, data, options)`](CapacitorAdapter/appendBinary) |  |  1.12.3 |
-|  [`copy(normalizedPath, normalizedNewPath)`](CapacitorAdapter/copy) |  |  1.7.2 |
-|  [`exists(normalizedPath, sensitive)`](CapacitorAdapter/exists) |  |  1.7.2 |
-|  [`getFullPath(normalizedPath)`](CapacitorAdapter/getFullPath) |  |  1.7.2 |
-|  [`getName()`](CapacitorAdapter/getName) |  |  1.7.2 |
-|  [`getResourcePath(normalizedPath)`](CapacitorAdapter/getResourcePath) |  |  1.7.2 |
-|  [`list(normalizedPath)`](CapacitorAdapter/list) |  |  1.7.2 |
-|  [`mkdir(normalizedPath)`](CapacitorAdapter/mkdir) |  |  1.7.2 |
-|  [`process(normalizedPath, fn, options)`](CapacitorAdapter/process) |  |  1.7.2 |
-|  [`read(normalizedPath)`](CapacitorAdapter/read) |  |  1.7.2 |
-|  [`readBinary(normalizedPath)`](CapacitorAdapter/readBinary) |  |  1.7.2 |
-|  [`remove(normalizedPath)`](CapacitorAdapter/remove) |  |  1.7.2 |
-|  [`rename(normalizedPath, normalizedNewPath)`](CapacitorAdapter/rename) |  |  1.7.2 |
-|  [`rmdir(normalizedPath, recursive)`](CapacitorAdapter/rmdir) |  |  1.7.2 |
-|  [`stat(normalizedPath)`](CapacitorAdapter/stat) |  |  1.7.2 |
-|  [`trashLocal(normalizedPath)`](CapacitorAdapter/trashLocal) |  |  1.7.2 |
-|  [`trashSystem(normalizedPath)`](CapacitorAdapter/trashSystem) |  |  1.7.2 |
-|  [`write(normalizedPath, data, options)`](CapacitorAdapter/write) |  |  1.7.2 |
-|  [`writeBinary(normalizedPath, data, options)`](CapacitorAdapter/writeBinary) |  |  1.7.2 |
+|  [`copy(normalizedPath, normalizedNewPath)`](CapacitorAdapter/copy) |  | <p> 1.7.2</p> |
+|  [`exists(normalizedPath, sensitive)`](CapacitorAdapter/exists) |  | <p> 1.7.2</p> |
+|  [`getFullPath(normalizedPath)`](CapacitorAdapter/getFullPath) |  | Gets the absolute path of a file on the device. |
+|  [`getName()`](CapacitorAdapter/getName) |  | <p> 1.7.2</p> |
+|  [`getResourcePath(normalizedPath)`](CapacitorAdapter/getResourcePath) |  | <p> 1.7.2</p> |
+|  [`list(normalizedPath)`](CapacitorAdapter/list) |  | <p> 1.7.2</p> |
+|  [`mkdir(normalizedPath)`](CapacitorAdapter/mkdir) |  | <p> 1.7.2</p> |
+|  [`process(normalizedPath, fn, options)`](CapacitorAdapter/process) |  | <p> 1.7.2</p> |
+|  [`read(normalizedPath)`](CapacitorAdapter/read) |  | <p> 1.7.2</p> |
+|  [`readBinary(normalizedPath)`](CapacitorAdapter/readBinary) |  | <p> 1.7.2</p> |
+|  [`remove(normalizedPath)`](CapacitorAdapter/remove) |  | <p> 1.7.2</p> |
+|  [`rename(normalizedPath, normalizedNewPath)`](CapacitorAdapter/rename) |  | <p> 1.7.2</p> |
+|  [`rmdir(normalizedPath, recursive)`](CapacitorAdapter/rmdir) |  | <p> 1.7.2</p> |
+|  [`stat(normalizedPath)`](CapacitorAdapter/stat) |  | <p> 1.7.2</p> |
+|  [`trashLocal(normalizedPath)`](CapacitorAdapter/trashLocal) |  | <p> 1.7.2</p> |
+|  [`trashSystem(normalizedPath)`](CapacitorAdapter/trashSystem) |  | <p> 1.7.2</p> |
+|  [`write(normalizedPath, data, options)`](CapacitorAdapter/write) |  | <p> 1.7.2</p> |
+|  [`writeBinary(normalizedPath, data, options)`](CapacitorAdapter/writeBinary) |  | <p> 1.7.2</p> |
 

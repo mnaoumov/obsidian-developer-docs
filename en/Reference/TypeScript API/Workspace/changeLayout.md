@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Workspace.changeLayout() method
 
- 0.9.7
+Change the layout of the workspace.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ changeLayout(workspace: any): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>workspace</code> | <code>any</code> |  |
+|  <code>workspace</code> | <code>any</code> | <p>The layout to apply, as returned by [Workspace.getLayout()](Workspace/getLayout)<!-- -->.</p><p> 0.9.7</p> |
 
 **Returns:**
 

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Instruction.command property
 
+The command or the key combination.
+
  0.9.20
 
 **Signature:**

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceMobileDrawer.collapsed property
 
+Whether the mobile drawer is collapsed.
 
 **Signature:**
 

@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Registers a view with the 'Page preview' core plugin as an emitter of the 'hover-link' event.
 
- 1.1.0
-
 **Signature:**
 
 ```typescript
@@ -23,10 +21,21 @@ registerHoverLinkSource(id: string, info: HoverLinkSource): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>id</code> | <code>string</code> |  |
-|  <code>info</code> | [`HoverLinkSource`](HoverLinkSource) |  |
+|  <code>id</code> | <code>string</code> | The ID of the hover link source, usually the plugin ID. |
+|  <code>info</code> | [`HoverLinkSource`](HoverLinkSource) | How the source is shown in the 'Page preview' plugin settings. |
 
 **Returns:**
 
 `void`
+
+## Example
+
+
+```ts
+plugin.registerHoverLinkSource('foo', {
+    display: 'bar',
+    defaultMod: true,
+});
+```
+ 1.1.0
 

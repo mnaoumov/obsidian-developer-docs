@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## DataAdapter.read() method
 
+Read the contents of a file.
+
 **Signature:**
 
 ```typescript

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.setGroup() method
 
+Set the group of this leaf.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ setGroup(group: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>group</code> | <code>string</code> |  |
+|  <code>group</code> | <code>string</code> | The ID of the group, or <code>null</code> to remove the leaf from its group. |
 
 **Returns:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.onResize() method
 
+Called when the leaf is resized.
 
 **Signature:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## ObsidianProtocolHandler type
 
+A handler for `obsidian://` URLs.
 
 **Signature:**
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Menu.showAtMouseEvent() method
 
- 0.12.6
+Show the menu at the position of the mouse event.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ showAtMouseEvent(evt: MouseEvent): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>evt</code> | <code>MouseEvent</code> |  |
+|  <code>evt</code> | <code>MouseEvent</code> | <p>The mouse event.</p><p> 0.12.6</p> |
 
 **Returns:**
 

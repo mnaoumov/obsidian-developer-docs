@@ -9,9 +9,10 @@ cssclasses: hide-title
 
 ## Side type
 
+Logical sidedock identity, independent of screen position. In LTR, `'primary'` renders on the left and `'secondary'` on the right; RTL mirrors them. `'left'` and `'right'` are legacy aliases for `'primary'` and `'secondary'`<!-- -->.
 
 **Signature:**
 
 ```typescript
-export type Side = 'left' | 'right';
+export type Side = 'primary' | 'secondary' | 'left' | 'right';
 ```

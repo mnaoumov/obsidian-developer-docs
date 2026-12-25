@@ -9,9 +9,7 @@ cssclasses: hide-title
 
 ## BaseComponent.then() method
 
-Facilitates chaining
-
- 0.9.7
+Facilitates chaining.
 
 **Signature:**
 
@@ -23,7 +21,7 @@ then(cb: (component: this) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>(component: this) =&gt; any</code> |  |
+|  <code>cb</code> | <code>(component: this) =&gt; any</code> | <p>Called with this component.</p><p> 0.9.7</p> |
 
 **Returns:**
 

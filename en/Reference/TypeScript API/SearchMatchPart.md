@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## SearchMatchPart type
 
-Text position offsets within text file. Represents a text range \[from offset, to offset\].
+Text position offsets within text file. Represents a text range `[fromOffset, toOffset]`<!-- -->.
 
 **Signature:**
 

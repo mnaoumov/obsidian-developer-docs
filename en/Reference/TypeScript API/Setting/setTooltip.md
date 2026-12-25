@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Setting.setTooltip() method
 
- 1.1.0
+Set a tooltip on the name of the setting.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ setTooltip(tooltip: string, options?: TooltipOptions): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>tooltip</code> | <code>string</code> |  |
-|  <code>options</code> | [`TooltipOptions`](TooltipOptions) | _(Optional)_ |
+|  <code>tooltip</code> | <code>string</code> | The tooltip text. |
+|  <code>options</code> | [`TooltipOptions`](TooltipOptions) | <p>_(Optional)_ The tooltip options.</p><p> 1.1.0</p> |
 
 **Returns:**
 

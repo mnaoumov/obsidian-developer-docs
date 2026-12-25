@@ -21,9 +21,16 @@ export function stripHeading(heading: string): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>heading</code> | <code>string</code> |  |
+|  <code>heading</code> | <code>string</code> | The heading. |
 
 **Returns:**
 
 `string`
+
+## Example
+
+
+```ts
+console.log(stripHeading('foo!"#$%&()*+,.:;<=>?@^`{|}~\/\[\]\\\r\nbar')); // foo bar
+```
 

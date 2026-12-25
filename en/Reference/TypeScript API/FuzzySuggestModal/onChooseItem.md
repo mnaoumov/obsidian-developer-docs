@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## FuzzySuggestModal.onChooseItem() method
 
- 0.9.20
+Called when an item is chosen.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ abstract onChooseItem(item: T, evt: MouseEvent | KeyboardEvent): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>item</code> | <code>T</code> |  |
-|  <code>evt</code> | <code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code> |  |
+|  <code>item</code> | <code>T</code> | The chosen item. |
+|  <code>evt</code> | <code>MouseEvent</code><code> &#124; </code><code>KeyboardEvent</code> | <p>The event that triggered the choice.</p><p> 0.9.20</p> |
 
 **Returns:**
 

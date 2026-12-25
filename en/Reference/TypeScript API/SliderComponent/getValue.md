@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## SliderComponent.getValue() method
 
+Get the value of the slider.
+
  0.9.7
 
 **Signature:**

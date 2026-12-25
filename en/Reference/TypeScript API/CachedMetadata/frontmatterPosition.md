@@ -11,6 +11,12 @@ cssclasses: hide-title
 
 Position of the frontmatter in the file.
 
+```markdown
+---
+key1: "value1"
+key2: 42
+---
+```
  1.4.0
 
 **Signature:**

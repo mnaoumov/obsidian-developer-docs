@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Change the message of this notice.
 
- 0.9.7
-
 **Signature:**
 
 ```typescript
@@ -23,9 +21,21 @@ setMessage(message: string | DocumentFragment): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>message</code> | <code>string &#124; </code><code>DocumentFragment</code> |  |
+|  <code>message</code> | <code>string &#124; </code><code>DocumentFragment</code> | The message. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+notice.setMessage('foo');
+
+const fragment = createFragment();
+fragment.createEl('strong', { text: 'bar' });
+notice.setMessage(fragment);
+```
+ 0.9.7
 

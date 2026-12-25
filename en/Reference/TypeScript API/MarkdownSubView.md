@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownSubView interface
 
+A sub view of the Markdown view.
 
 **Signature:**
 
@@ -20,8 +21,8 @@ export interface MarkdownSubView
 
 |  Method | Description |
 |  --- | --- |
-|  [`applyScroll(scroll)`](MarkdownSubView/applyScroll) |  |
-|  [`get()`](MarkdownSubView/get) |  |
-|  [`getScroll()`](MarkdownSubView/getScroll) |  |
-|  [`set(data, clear)`](MarkdownSubView/set) |  |
+|  [`applyScroll(scroll)`](MarkdownSubView/applyScroll) | Apply the scroll position. |
+|  [`get()`](MarkdownSubView/get) | Get the Markdown content. |
+|  [`getScroll()`](MarkdownSubView/getScroll) | Get the scroll position. |
+|  [`set(data, clear)`](MarkdownSubView/set) | Set the Markdown content. |
 

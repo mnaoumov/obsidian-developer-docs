@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Vault.adapter property
 
+The low-level adapter for working with the files directly.
+
  0.9.7
 
 **Signature:**

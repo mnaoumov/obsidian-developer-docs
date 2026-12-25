@@ -9,9 +9,7 @@ cssclasses: hide-title
 
 ## Workspace.iterateAllLeaves() method
 
-Iterate through all leaves, including main area leaves, floating leaves, and sidebar leaves.
-
- 0.9.7
+Iterate through all leaves, including main area leaves, floating leaves, and sidedock leaves.
 
 **Signature:**
 
@@ -23,7 +21,7 @@ iterateAllLeaves(callback: (leaf: WorkspaceLeaf) => any): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>callback</code> | <code>(leaf: </code>[`WorkspaceLeaf`](WorkspaceLeaf)<code>) =&gt; any</code> |  |
+|  <code>callback</code> | <code>(leaf: </code>[`WorkspaceLeaf`](WorkspaceLeaf)<code>) =&gt; any</code> | <p>Called for each leaf.</p><p> 0.9.7</p> |
 
 **Returns:**
 

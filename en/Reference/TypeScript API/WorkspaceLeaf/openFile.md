@@ -21,8 +21,8 @@ openFile(file: TFile, openState?: OpenViewState): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TFile`](TFile) |  |
-|  <code>openState</code> | [`OpenViewState`](OpenViewState) | _(Optional)_ |
+|  <code>file</code> | [`TFile`](TFile) | The file. |
+|  <code>openState</code> | [`OpenViewState`](OpenViewState) | _(Optional)_ Options for opening the file. |
 
 **Returns:**
 

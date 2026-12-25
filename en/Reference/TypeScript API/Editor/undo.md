@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Editor.undo() method
 
+Undo the last action.
+
  0.11.11
 
 **Signature:**

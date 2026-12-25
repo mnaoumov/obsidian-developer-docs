@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Platform variable
 
+Information about the current platform.
+
  0.12.2
 
 **Signature:**
@@ -23,6 +25,7 @@ Platform: {
     isAndroidApp: boolean;
     isPhone: boolean;
     isTablet: boolean;
+
     isMacOS: boolean;
     isWin: boolean;
     isLinux: boolean;

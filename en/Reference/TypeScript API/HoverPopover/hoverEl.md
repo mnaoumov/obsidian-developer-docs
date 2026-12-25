@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## HoverPopover.hoverEl property
 
+The popover element.
 
 **Signature:**
 

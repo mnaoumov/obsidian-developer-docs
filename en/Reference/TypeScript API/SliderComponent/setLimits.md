@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## SliderComponent.setLimits() method
 
- 0.9.7
+Set the limits of the slider.
 
 **Signature:**
 
@@ -21,9 +21,9 @@ setLimits(min: number | null, max: number | null, step: number | 'any'): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>min</code> | <code>number &#124; null</code> |  |
-|  <code>max</code> | <code>number &#124; null</code> |  |
-|  <code>step</code> | <code>number &#124; 'any'</code> |  |
+|  <code>min</code> | <code>number &#124; null</code> | The minimum value. |
+|  <code>max</code> | <code>number &#124; null</code> | The maximum value. |
+|  <code>step</code> | <code>number &#124; 'any'</code> | <p>The step value.</p><p> 0.9.7</p> |
 
 **Returns:**
 

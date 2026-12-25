@@ -14,7 +14,7 @@ cssclasses: hide-title
 > use [editorInfoField](editorInfoField) instead.
 > 
 
-This is now deprecated - it is now mapped directly to `editorInfoField`<!-- -->, which return a MarkdownFileInfo, which may be a MarkdownView but not necessarily.
+This is now deprecated - it is now mapped directly to [editorInfoField](editorInfoField)<!-- -->, which returns a [MarkdownFileInfo](MarkdownFileInfo)<!-- -->, which may be a [MarkdownView](MarkdownView) but not necessarily.
 
 **Signature:**
 

@@ -9,6 +9,17 @@ cssclasses: hide-title
 
 ## TagCache interface
 
+A tag in the note.
+
+```markdown
+---
+tags:
+  - foo
+  - bar
+---
+
+#baz
+```
  0.9.7
 
 **Signature:**
@@ -23,5 +34,5 @@ export interface TagCache extends CacheItem
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
 |  [`position`](CacheItem/position) |  | [`Pos`](Pos) | <p>Position of this item in the note.</p><p>(Inherited from [CacheItem](CacheItem)<!-- -->)</p> |
-|  [`tag`](TagCache/tag) |  | <code>string</code> |  |
+|  [`tag`](TagCache/tag) |  | <code>string</code> | The tag, including the <code>#</code>. |
 

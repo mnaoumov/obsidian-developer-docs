@@ -9,7 +9,12 @@ cssclasses: hide-title
 
 ## SliderComponent.setDynamicTooltip() method
 
- 0.9.7
+> Warning: This API is now obsolete.
+> 
+> The value is now always shown inline next to the slider.  0.9.7
+> 
+
+Set the dynamic tooltip of the slider.
 
 **Signature:**
 

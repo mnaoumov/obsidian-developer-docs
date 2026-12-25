@@ -9,9 +9,7 @@ cssclasses: hide-title
 
 ## Workspace.revealLeaf() method
 
-Bring a given leaf to the foreground. If the leaf is in a sidebar, the sidebar will be uncollapsed. `await` this function to ensure your view has been fully loaded and is not deferred.
-
- 1.7.2
+Bring a given leaf to the foreground. If the leaf is in a sidedock, the sidedock will be uncollapsed. `await` this function to ensure your view has been fully loaded and is not deferred.
 
 **Signature:**
 
@@ -23,7 +21,7 @@ revealLeaf(leaf: WorkspaceLeaf): Promise<void>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) |  |
+|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) | <p>The leaf.</p><p> 1.7.2</p> |
 
 **Returns:**
 

@@ -9,9 +9,15 @@ cssclasses: hide-title
 
 ## RequestUrlResponse.status property
 
+The status code.
 
 **Signature:**
 
 ```typescript
 status: number;
 ```
+
+## Example
+
+200
+

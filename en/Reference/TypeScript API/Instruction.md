@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Instruction interface
 
- 0.9.20
+An instruction shown in a suggestion modal.
 
 **Signature:**
 
@@ -17,10 +17,18 @@ cssclasses: hide-title
 export interface Instruction 
 ```
 
+## Example
+
+
+```ts
+const instruction: Instruction = { command: '↑↓', purpose: 'Navigate' };
+```
+ 0.9.20
+
 ## Properties
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`command`](Instruction/command) |  | <code>string</code> |  0.9.20 |
-|  [`purpose`](Instruction/purpose) |  | <code>string</code> |  0.9.20 |
+|  [`command`](Instruction/command) |  | <code>string</code> | <p>The command or the key combination.</p><p> 0.9.20</p> |
+|  [`purpose`](Instruction/purpose) |  | <code>string</code> | <p>The purpose of the command.</p><p> 0.9.20</p> |
 

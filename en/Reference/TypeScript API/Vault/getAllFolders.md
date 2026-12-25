@@ -21,7 +21,7 @@ getAllFolders(includeRoot?: boolean): TFolder[];
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>includeRoot</code> | <code>boolean</code> | <p>_(Optional)_ Should the root folder (<code>/</code>) be returned</p><p> 1.6.6</p> |
+|  <code>includeRoot</code> | <code>boolean</code> | <p>_(Optional)_ Whether to include the root folder (<code>/</code>).</p><p> 1.6.6</p> |
 
 **Returns:**
 

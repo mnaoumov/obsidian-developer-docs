@@ -16,3 +16,11 @@ Number between 1 and 6.
 ```typescript
 level: number;
 ```
+
+## Example
+
+
+```ts
+console.log(headingCache.level); // 1
+```
+

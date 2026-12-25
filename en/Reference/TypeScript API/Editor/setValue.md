@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.setValue() method
 
- 0.11.11
+Set the content of the editor.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ abstract setValue(content: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>content</code> | <code>string</code> |  |
+|  <code>content</code> | <code>string</code> | <p>The content.</p><p> 0.11.11</p> |
 
 **Returns:**
 

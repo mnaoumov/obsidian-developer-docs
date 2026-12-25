@@ -27,3 +27,22 @@ export function getAllTags(cache: CachedMetadata): string[] | null;
 
 `string[] | null`
 
+## Example
+
+For the following note:
+
+```markdown
+---
+tags:
+  - foo
+  - bar
+---
+
+#baz
+```
+Usage:
+
+```ts
+console.log(getAllTags(cache)); // ['#foo', '#bar', '#baz']
+```
+

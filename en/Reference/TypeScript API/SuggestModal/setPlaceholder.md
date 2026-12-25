@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## SuggestModal.setPlaceholder() method
 
- 0.9.20
+Set the placeholder text.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setPlaceholder(placeholder: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>placeholder</code> | <code>string</code> |  |
+|  <code>placeholder</code> | <code>string</code> | <p>The placeholder text.</p><p> 0.9.20</p> |
 
 **Returns:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownEditView.app property
 
+The app instance.
 
 **Signature:**
 

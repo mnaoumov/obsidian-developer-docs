@@ -9,9 +9,7 @@ cssclasses: hide-title
 
 ## Component.removeChild() method
 
-Removes a child component, unloading it
-
- 0.12.0
+Removes a child component, unloading it.
 
 **Signature:**
 
@@ -23,7 +21,7 @@ removeChild<T extends Component>(component: T): T;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>component</code> | <code>T</code> |  |
+|  <code>component</code> | <code>T</code> | <p>The component.</p><p> 0.12.0</p> |
 
 **Returns:**
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownSubView.get() method
 
+Get the Markdown content.
 
 **Signature:**
 

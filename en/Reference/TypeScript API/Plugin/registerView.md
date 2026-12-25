@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Plugin.registerView() method
 
- 0.9.7
+Register a custom view.
 
 **Signature:**
 
@@ -21,10 +21,20 @@ registerView(type: string, viewCreator: ViewCreator): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>type</code> | <code>string</code> |  |
-|  <code>viewCreator</code> | [`ViewCreator`](ViewCreator) |  |
+|  <code>type</code> | <code>string</code> | The view type. |
+|  <code>viewCreator</code> | [`ViewCreator`](ViewCreator) | A function that creates the view for a given leaf. |
 
 **Returns:**
 
 `void`
+
+## Example
+
+
+```ts
+plugin.registerView('my-view', (leaf) => {
+    return new MyView(leaf);
+});
+```
+ 0.9.7
 

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Workspace.rootSplit property
 
+The root split, which contains the main area.
+
  0.9.7
 
 **Signature:**

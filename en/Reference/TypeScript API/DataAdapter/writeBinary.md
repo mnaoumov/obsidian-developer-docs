@@ -22,10 +22,18 @@ writeBinary(normalizedPath: string, data: ArrayBuffer, options?: DataWriteOption
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 |  <code>normalizedPath</code> | <code>string</code> | path to file, use [normalizePath()](normalizePath) to normalize beforehand. |
-|  <code>data</code> | <code>ArrayBuffer</code> | the new file content |
-|  <code>options</code> | [`DataWriteOptions`](DataWriteOptions) | _(Optional)_ (Optional) |
+|  <code>data</code> | <code>ArrayBuffer</code> | the file content. |
+|  <code>options</code> | [`DataWriteOptions`](DataWriteOptions) | _(Optional)_ write options. |
 
 **Returns:**
 
 `Promise<void>`
+
+## Example
+
+
+```ts
+const response = await requestUrl('https://example.com/image.png');
+await adapter.writeBinary('image.png', response.arrayBuffer);
+```
 

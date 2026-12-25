@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MenuPositionDef.left property
 
+Whether to prefer opening the menu towards the left.
 
 **Signature:**
 

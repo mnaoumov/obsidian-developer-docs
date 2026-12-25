@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## TooltipOptions interface
 
+Options for the tooltip.
 
 **Signature:**
 
@@ -20,8 +21,8 @@ export interface TooltipOptions
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`classes?`](TooltipOptions/classes) |  | <code>string[]</code> | _(Optional)_  1.8.7 |
-|  [`delay?`](TooltipOptions/delay) |  | <code>number</code> | _(Optional)_  1.4.11 |
-|  [`gap?`](TooltipOptions/gap) |  | <code>number</code> | _(Optional)_  1.8.7 |
-|  [`placement?`](TooltipOptions/placement) |  | [`TooltipPlacement`](TooltipPlacement) | _(Optional)_ |
+|  [`classes?`](TooltipOptions/classes) |  | <code>string[]</code> | <p>_(Optional)_ Extra CSS classes to add to the tooltip.</p><p> 1.8.7</p> |
+|  [`delay?`](TooltipOptions/delay) |  | <code>number</code> | <p>_(Optional)_ The delay before showing the tooltip, in milliseconds.</p><p> 1.4.11</p> |
+|  [`gap?`](TooltipOptions/gap) |  | <code>number</code> | <p>_(Optional)_ The gap between the tooltip and the element, in pixels.</p><p> 1.8.7</p> |
+|  [`placement?`](TooltipOptions/placement) |  | [`TooltipPlacement`](TooltipPlacement) | _(Optional)_ The placement. |
 

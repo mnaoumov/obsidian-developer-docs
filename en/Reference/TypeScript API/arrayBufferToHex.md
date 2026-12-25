@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## arrayBufferToHex() function
 
+Converts an `ArrayBuffer` to a hex string.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ export function arrayBufferToHex(data: ArrayBuffer): string;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>data</code> | <code>ArrayBuffer</code> |  |
+|  <code>data</code> | <code>ArrayBuffer</code> | The data. |
 
 **Returns:**
 

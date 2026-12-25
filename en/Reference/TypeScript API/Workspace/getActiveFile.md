@@ -20,3 +20,5 @@ getActiveFile(): TFile | null;
 
 [`TFile`](TFile)` | null`
 
+The file, or `null` if there is none.
+

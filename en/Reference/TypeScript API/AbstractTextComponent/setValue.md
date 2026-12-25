@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## AbstractTextComponent.setValue() method
 
- 0.9.7
+Sets the value of the input element.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setValue(value: string): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>value</code> | <code>string</code> |  |
+|  <code>value</code> | <code>string</code> | <p>The value.</p><p> 0.9.7</p> |
 
 **Returns:**
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Workspace.setActiveLeaf() method
 
-Sets the active leaf
+Sets the active leaf.
 
 **Signature:**
 
@@ -23,7 +23,7 @@ setActiveLeaf(leaf: WorkspaceLeaf, params?: {
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) | The new active leaf |
+|  <code>leaf</code> | [`WorkspaceLeaf`](WorkspaceLeaf) | The leaf. |
 |  <code>params</code> | <code>{         focus?: boolean;     }</code> | <p>_(Optional)_ Parameter object of whether to set the focus.</p><p> 0.16.3</p> |
 
 **Returns:**

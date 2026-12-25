@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## SettingTab class
 
+A setting tab.
+
 **Signature:**
 
 ```typescript
@@ -22,11 +24,17 @@ export abstract class SettingTab
 |  [`app`](SettingTab/app) |  | [`App`](App) | Reference to the app instance. |
 |  [`containerEl`](SettingTab/containerEl) |  | <code>HTMLElement</code> | HTML element for the setting tab content. |
 |  [`icon`](SettingTab/icon) |  | [`IconName`](IconName) | <p>The icon to display in the settings sidebar.</p><p> 1.11.0</p> |
+|  [`settingItems`](SettingTab/settingItems) |  | [`SettingDefinitionItem`](SettingDefinitionItem)<code>[]</code> | <p>Nested setting definitions as returned by getSettingDefinitions(). Populated by update().</p><p> 1.13.0</p> |
 
 ## Methods
 
 |  Method | Modifiers | Description |
 |  --- | --- | --- |
-|  [`display()`](SettingTab/display) | <code>abstract</code> | Called when the settings tab should be rendered. |
+|  [`display()`](SettingTab/display) |  | <p>Override to render the tab imperatively.</p><p>Not called when  returns a non-empty array; the tab is rendered declaratively from those definitions instead. Only implement display() as a fallback for plugins that need to support Obsidian versions older than 1.13.0.</p> |
+|  [`getControlValue(key)`](SettingTab/getControlValue) |  | <p>Read the current value for a control key. Called on every render of a <code>control</code>-type setting definition.</p><p>The default implementation reads from <code>this.app.vault.getConfig</code> — appropriate for the app's own setting tabs. <code>PluginSettingTab</code> and <code>InternalPluginSettingTab</code> override this to read from their conventional settings storage; plugins with custom storage override on their subclass.</p><p> 1.13.0</p> |
+|  [`getSettingDefinitions()`](SettingTab/getSettingDefinitions) |  | <p>Override to provide setting definitions. Return an array of definitions and inline groups. Called on every display() and once when the tab is added to the setting modal for search indexing.</p><p> 1.13.0</p> |
 |  [`hide()`](SettingTab/hide) |  | Hides the contents of the setting tab. Any registered components should be unloaded when the view is hidden. Override this if you need to perform additional cleanup. |
+|  [`refreshDomState()`](SettingTab/refreshDomState) |  | <p>Re-evaluate every <code>visible</code> and <code>disabled</code> predicate against the current state and apply the result to the rendered DOM. Call this from a <code>render</code> callback's onChange (or any other imperative path) after mutating state that other settings' predicates depend on.</p><p>Cheap: toggles CSS state in place, no re-render. For changes that affect the structure of the definitions themselves (added or removed items), call <code>update()</code> instead.</p><p> 1.13.0</p> |
+|  [`setControlValue(key, value)`](SettingTab/setControlValue) |  | <p>Persist a new value for a control key. Called on user change of a <code>control</code>-type setting definition.</p><p>The default implementation writes to <code>this.app.vault.setConfig</code>. Override to persist elsewhere; pair with <code>getControlValue</code>.</p><p> 1.13.0</p> |
+|  [`update()`](SettingTab/update) |  | <p>Stores the result of getSettingDefinitions() for rendering and search indexing. Called by addSettingTab() and by dynamic tabs when their data changes.</p><p> 1.13.0</p> |
 

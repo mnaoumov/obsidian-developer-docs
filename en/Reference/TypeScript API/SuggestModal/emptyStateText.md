@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## SuggestModal.emptyStateText property
 
+The text to display when there are no suggestions.
+
  0.9.20
 
 **Signature:**

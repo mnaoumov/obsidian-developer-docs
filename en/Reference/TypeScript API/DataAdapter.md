@@ -25,13 +25,13 @@ export interface DataAdapter
 |  [`appendBinary(normalizedPath, data, options)`](DataAdapter/appendBinary) | Add data to the end of a binary file. |
 |  [`copy(normalizedPath, normalizedNewPath)`](DataAdapter/copy) | Create a copy of a file. This will fail if there is already a file at <code>normalizedNewPath</code>. |
 |  [`exists(normalizedPath, sensitive)`](DataAdapter/exists) | Check if something exists at the given path. For a faster way to synchronously check if a note or attachment is in the vault, use [Vault.getAbstractFileByPath()](Vault/getAbstractFileByPath)<!-- -->. |
-|  [`getName()`](DataAdapter/getName) |  |
+|  [`getName()`](DataAdapter/getName) | Gets the name of the vault. |
 |  [`getResourcePath(normalizedPath)`](DataAdapter/getResourcePath) | Returns a URI for the browser engine to use, for example to embed an image. |
 |  [`list(normalizedPath)`](DataAdapter/list) | Retrieve a list of all files and folders inside the given folder, non-recursive. |
 |  [`mkdir(normalizedPath)`](DataAdapter/mkdir) | Create a directory. |
 |  [`process(normalizedPath, fn, options)`](DataAdapter/process) | Atomically read, modify, and save the contents of a plaintext file. |
-|  [`read(normalizedPath)`](DataAdapter/read) |  |
-|  [`readBinary(normalizedPath)`](DataAdapter/readBinary) |  |
+|  [`read(normalizedPath)`](DataAdapter/read) | Read the contents of a file. |
+|  [`readBinary(normalizedPath)`](DataAdapter/readBinary) | Read the contents of a binary file. |
 |  [`remove(normalizedPath)`](DataAdapter/remove) | Delete a file. |
 |  [`rename(normalizedPath, normalizedNewPath)`](DataAdapter/rename) | Rename a file or folder. |
 |  [`rmdir(normalizedPath, recursive)`](DataAdapter/rmdir) | Remove a directory. |

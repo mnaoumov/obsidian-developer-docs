@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## SuggestModal.resultContainerEl property
 
+The result container element.
+
  0.9.20
 
 **Signature:**

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## EditorSuggestTriggerInfo interface
 
+The trigger info for the suggestion.
+
  0.12.17
 
 **Signature:**

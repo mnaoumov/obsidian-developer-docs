@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownSectionInformation.lineStart property
 
+The start line of the section (0-based).
 
 **Signature:**
 

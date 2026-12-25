@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Point interface
 
+Represents a point in a 2D coordinate system.
 
 **Signature:**
 
@@ -20,6 +21,6 @@ export interface Point
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`x`](Point/x) |  | <code>number</code> |  |
-|  [`y`](Point/y) |  | <code>number</code> |  |
+|  [`x`](Point/x) |  | <code>number</code> | The x coordinate. |
+|  [`y`](Point/y) |  | <code>number</code> | The y coordinate. |
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## ToggleComponent.setValue() method
 
- 0.9.7
+Set the value of the toggle.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setValue(on: boolean): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>on</code> | <code>boolean</code> |  |
+|  <code>on</code> | <code>boolean</code> | <p>Whether the toggle is on.</p><p> 0.9.7</p> |
 
 **Returns:**
 

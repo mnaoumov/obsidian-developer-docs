@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownRenderChild.containerEl property
 
+The container element.
 
 **Signature:**
 

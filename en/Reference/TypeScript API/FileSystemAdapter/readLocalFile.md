@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## FileSystemAdapter.readLocalFile() method
 
+Read a local file.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ static readLocalFile(path: string): Promise<ArrayBuffer>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>path</code> | <code>string</code> |  |
+|  <code>path</code> | <code>string</code> | The absolute path of the file. |
 
 **Returns:**
 

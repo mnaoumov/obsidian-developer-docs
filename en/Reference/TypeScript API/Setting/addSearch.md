@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Setting.addSearch() method
 
- 0.9.21
+Add a search component to the setting.
 
 **Signature:**
 
@@ -21,9 +21,19 @@ addSearch(cb: (component: SearchComponent) => any): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>cb</code> | <code>(component: </code>[`SearchComponent`](SearchComponent)<code>) =&gt; any</code> |  |
+|  <code>cb</code> | <code>(component: </code>[`SearchComponent`](SearchComponent)<code>) =&gt; any</code> | Called with the new component. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+setting.addSearch((search) => {
+    search.setValue('foo');
+});
+```
+ 0.9.21
 

@@ -29,5 +29,14 @@ process(normalizedPath: string, fn: (data: string) => string, options?: DataWrit
 
 `Promise<string>`
 
-string - the text value of the file that was written.
+The new content of the file.
+
+## Example
+
+
+```ts
+await adapter.process('foo/bar.md', (data) => {
+    return data.replace('foo', 'bar');
+});
+```
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Vault.recurseChildren() method
 
- 0.9.7
+Recursively iterate over a folder and all files and folders inside it.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ static recurseChildren(root: TFolder, cb: (file: TAbstractFile) => any): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>root</code> | [`TFolder`](TFolder) |  |
-|  <code>cb</code> | <code>(file: </code>[`TAbstractFile`](TAbstractFile)<code>) =&gt; any</code> |  |
+|  <code>root</code> | [`TFolder`](TFolder) | The folder to start from. |
+|  <code>cb</code> | <code>(file: </code>[`TAbstractFile`](TAbstractFile)<code>) =&gt; any</code> | <p>Called for each file and folder, including <code>root</code>.</p><p> 0.9.7</p> |
 
 **Returns:**
 

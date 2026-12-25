@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## View.getViewType() method
 
+Get the type of the view.
+
  0.9.7
 
 **Signature:**

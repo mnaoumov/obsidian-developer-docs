@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Modal.contentEl property
 
+The content element.
 
 **Signature:**
 

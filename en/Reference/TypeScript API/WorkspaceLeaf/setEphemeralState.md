@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.setEphemeralState() method
 
+Set the ephemeral state of this leaf.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ setEphemeralState(state: any): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>state</code> | <code>any</code> |  |
+|  <code>state</code> | <code>any</code> | The ephemeral state. |
 
 **Returns:**
 

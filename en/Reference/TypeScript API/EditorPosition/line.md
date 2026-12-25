@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## EditorPosition.line property
 
+The line number (0-based).
 
 **Signature:**
 

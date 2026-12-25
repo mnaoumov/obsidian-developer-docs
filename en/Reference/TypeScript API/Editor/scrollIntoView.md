@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.scrollIntoView() method
 
- 0.13.0
+Scroll a range into view.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ abstract scrollIntoView(range: EditorRange, center?: boolean): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>range</code> | [`EditorRange`](EditorRange) |  |
-|  <code>center</code> | <code>boolean</code> | _(Optional)_ |
+|  <code>range</code> | [`EditorRange`](EditorRange) | The range. |
+|  <code>center</code> | <code>boolean</code> | <p>_(Optional)_ Whether to center the range.</p><p> 0.13.0</p> |
 
 **Returns:**
 

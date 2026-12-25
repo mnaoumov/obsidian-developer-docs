@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## OpenViewState.eState property
 
+The ephemeral state.
 
 **Signature:**
 

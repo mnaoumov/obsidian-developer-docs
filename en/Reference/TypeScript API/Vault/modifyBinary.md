@@ -21,9 +21,9 @@ modifyBinary(file: TFile, data: ArrayBuffer, options?: DataWriteOptions): Promis
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>file</code> | [`TFile`](TFile) | The file |
-|  <code>data</code> | <code>ArrayBuffer</code> | The new file content |
-|  <code>options</code> | [`DataWriteOptions`](DataWriteOptions) | <p>_(Optional)_ (Optional)</p><p> 0.9.7</p> |
+|  <code>file</code> | [`TFile`](TFile) | The file. |
+|  <code>data</code> | <code>ArrayBuffer</code> | The file content. |
+|  <code>options</code> | [`DataWriteOptions`](DataWriteOptions) | <p>_(Optional)_ Write options.</p><p> 0.9.7</p> |
 
 **Returns:**
 

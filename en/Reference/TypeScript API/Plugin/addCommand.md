@@ -11,8 +11,6 @@ cssclasses: hide-title
 
 Register a command globally. Registered commands will be available from the . The command id and name will be automatically prefixed with this plugin's id and name.
 
- 0.9.7
-
 **Signature:**
 
 ```typescript
@@ -23,9 +21,22 @@ addCommand(command: Command): Command;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>command</code> | [`Command`](Command) |  |
+|  <code>command</code> | [`Command`](Command) | The command. |
 
 **Returns:**
 
 [`Command`](Command)
+
+The command, with its ID and name prefixed.
+
+## Example
+
+
+```ts
+plugin.addCommand({
+    id: 'foo',
+    name: 'Foo',
+});
+```
+ 0.9.7
 

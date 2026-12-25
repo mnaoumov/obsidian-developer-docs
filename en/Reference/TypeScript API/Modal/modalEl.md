@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## Modal.modalEl property
 
+The outermost element of the popup itself.
 
 **Signature:**
 

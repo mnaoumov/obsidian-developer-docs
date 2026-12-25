@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## RGB.b property
 
-Blue integer value between 0 and 255
+Blue integer value between 0 and 255.
 
 **Signature:**
 

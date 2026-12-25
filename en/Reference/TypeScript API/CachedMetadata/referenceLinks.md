@@ -9,6 +9,13 @@ cssclasses: hide-title
 
 ## CachedMetadata.referenceLinks property
 
+The reference links in the note.
+
+```markdown
+[google]
+
+[google]: https://google.com
+```
  1.8.7
 
 **Signature:**

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## RequestUrlResponse interface
 
+The response from the [requestUrl()](requestUrl) function.
 
 **Signature:**
 
@@ -20,9 +21,9 @@ export interface RequestUrlResponse
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`arrayBuffer`](RequestUrlResponse/arrayBuffer) |  | <code>ArrayBuffer</code> |  |
-|  [`headers`](RequestUrlResponse/headers) |  | <code>Record</code><code>&lt;string, string&gt;</code> |  |
-|  [`json`](RequestUrlResponse/json) |  | <code>any</code> |  |
-|  [`status`](RequestUrlResponse/status) |  | <code>number</code> |  |
-|  [`text`](RequestUrlResponse/text) |  | <code>string</code> |  |
+|  [`arrayBuffer`](RequestUrlResponse/arrayBuffer) |  | <code>ArrayBuffer</code> | The body as an <code>ArrayBuffer</code>. |
+|  [`headers`](RequestUrlResponse/headers) |  | <code>Record</code><code>&lt;string, string&gt;</code> | The response headers. |
+|  [`json`](RequestUrlResponse/json) |  | <code>any</code> | The body, parsed as JSON. |
+|  [`status`](RequestUrlResponse/status) |  | <code>number</code> | The status code. |
+|  [`text`](RequestUrlResponse/text) |  | <code>string</code> | The body as a string. |
 

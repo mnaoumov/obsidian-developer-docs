@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Events.trigger() method
 
- 0.9.7
+Trigger an event, executing all the listeners in order even if some of them throw an error.
 
 **Signature:**
 
@@ -21,8 +21,8 @@ trigger(name: string, ...data: unknown[]): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>name</code> | <code>string</code> |  |
-|  <code>data</code> | <code>unknown[]</code> |  |
+|  <code>name</code> | <code>string</code> | The event name. |
+|  <code>data</code> | <code>unknown[]</code> | <p>The arguments for the listeners.</p><p> 0.9.7</p> |
 
 **Returns:**
 

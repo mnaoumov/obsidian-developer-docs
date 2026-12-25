@@ -23,7 +23,7 @@ addChild(child: MarkdownRenderChild): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>child</code> | [`MarkdownRenderChild`](MarkdownRenderChild) |  |
+|  <code>child</code> | [`MarkdownRenderChild`](MarkdownRenderChild) | The child component. |
 
 **Returns:**
 

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## KeymapInfo interface
 
+Information about the key combination.
+
  0.10.4
 
 **Signature:**
@@ -21,6 +23,6 @@ export interface KeymapInfo
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`key`](KeymapInfo/key) |  | <code>string &#124; null</code> |  0.10.4 |
-|  [`modifiers`](KeymapInfo/modifiers) |  | <code>string &#124; null</code> |  0.10.4 |
+|  [`key`](KeymapInfo/key) |  | <code>string &#124; null</code> | <p>The main key of the key combination.</p><p> 0.10.4</p> |
+|  [`modifiers`](KeymapInfo/modifiers) |  | <code>string &#124; null</code> | <p>The modifier keys of the key combination, separated by commas, such as <code>'Mod,Shift'</code>.</p><p> 0.10.4</p> |
 

@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## App class
 
+The main app object.
+
  0.9.7
 
 **Signature:**
@@ -21,15 +23,15 @@ export class App
 
 |  Property | Modifiers | Type | Description |
 |  --- | --- | --- | --- |
-|  [`fileManager`](App/fileManager) |  | [`FileManager`](FileManager) |  0.11.0 |
-|  [`keymap`](App/keymap) |  | [`Keymap`](Keymap) |  0.9.7 |
+|  [`fileManager`](App/fileManager) |  | [`FileManager`](FileManager) | <p>The file manager.</p><p> 0.11.0</p> |
+|  [`keymap`](App/keymap) |  | [`Keymap`](Keymap) | <p>The keymap.</p><p> 0.9.7</p> |
 |  [`lastEvent`](App/lastEvent) |  | [`UserEvent`](UserEvent)<code> &#124; null</code> | <p>The last known user interaction event, to help commands find out what modifier keys are pressed.</p><p> 0.12.17</p> |
 |  [`metadataCache`](App/metadataCache) |  | [`MetadataCache`](MetadataCache) |  0.9.7 |
 |  [`renderContext`](App/renderContext) |  | [`RenderContext`](RenderContext) |  1.10.0 |
-|  [`scope`](App/scope) |  | [`Scope`](Scope) |  0.9.7 |
+|  [`scope`](App/scope) |  | [`Scope`](Scope) | <p>The root keymap scope of the app.</p><p> 0.9.7</p> |
 |  [`secretStorage`](App/secretStorage) |  | [`SecretStorage`](SecretStorage) |  1.11.4 |
-|  [`vault`](App/vault) |  | [`Vault`](Vault) |  0.9.7 |
-|  [`workspace`](App/workspace) |  | [`Workspace`](Workspace) |  0.9.7 |
+|  [`vault`](App/vault) |  | [`Vault`](Vault) | <p>The vault.</p><p> 0.9.7</p> |
+|  [`workspace`](App/workspace) |  | [`Workspace`](Workspace) | <p>The workspace.</p><p> 0.9.7</p> |
 
 ## Methods
 

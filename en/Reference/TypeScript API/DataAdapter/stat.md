@@ -21,9 +21,22 @@ stat(normalizedPath: string): Promise<Stat | null>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>normalizedPath</code> | <code>string</code> | <p>path to file/folder, use [normalizePath()](normalizePath) to normalize beforehand.</p><p> 0.12.2</p> |
+|  <code>normalizedPath</code> | <code>string</code> | path to file/folder, use [normalizePath()](normalizePath) to normalize beforehand. |
 
 **Returns:**
 
 `Promise<`[`Stat`](Stat)` | null>`
+
+The metadata, or `null` if nothing exists at the path.
+
+## Example
+
+
+```ts
+const stat = await adapter.stat(path);
+if (stat?.type === 'file') {
+    console.log(stat.size, stat.mtime);
+}
+```
+ 0.12.2
 

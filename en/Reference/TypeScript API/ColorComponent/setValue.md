@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## ColorComponent.setValue() method
 
- 1.0.0
+Set the current value of the color picker.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setValue(value: HexString): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>value</code> | [`HexString`](HexString) |  |
+|  <code>value</code> | [`HexString`](HexString) | <p>The color, as a hex string.</p><p> 1.0.0</p> |
 
 **Returns:**
 

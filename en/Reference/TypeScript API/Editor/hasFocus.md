@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Editor.hasFocus() method
 
+Check if the editor is focused.
+
  0.11.11
 
 **Signature:**

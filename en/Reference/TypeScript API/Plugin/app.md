@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Plugin.app property
 
+The app instance.
+
  0.9.7
 
 **Signature:**

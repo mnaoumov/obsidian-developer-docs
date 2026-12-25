@@ -22,10 +22,21 @@ register(modifiers: Modifier[] | null, key: string | null, func: KeymapEventList
 |  Parameter | Type | Description |
 |  --- | --- | --- |
 |  <code>modifiers</code> | [`Modifier`](Modifier)<code>[] &#124; null</code> | <code>Mod</code>, <code>Ctrl</code>, <code>Meta</code>, <code>Shift</code>, or <code>Alt</code>. <code>Mod</code> translates to <code>Meta</code> on macOS and <code>Ctrl</code> otherwise. Pass <code>null</code> to capture all events matching the <code>key</code>, regardless of modifiers. |
-|  <code>key</code> | <code>string &#124; null</code> | Keycode from https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key/Key%5FValues |
+|  <code>key</code> | <code>string &#124; null</code> | Key value from [https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key/Key\_Values](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key/Key_Values)<!-- -->, or <code>null</code> to capture all keys. |
 |  <code>func</code> | [`KeymapEventListener`](KeymapEventListener) | the callback that will be called when a user triggers the keybind. |
 
 **Returns:**
 
 [`KeymapEventHandler`](KeymapEventHandler)
+
+The keymap event handler, which can be passed to [Scope.unregister()](Scope/unregister)<!-- -->.
+
+## Example
+
+
+```ts
+scope.register(['Mod', 'Shift'], 'L', (evt, ctx) => {
+    console.log('Mod+Shift+L pressed');
+});
+```
 

@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.open() method
 
+Open a view in this leaf.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ open(view: View): Promise<View>;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>view</code> | [`View`](View) |  |
+|  <code>view</code> | [`View`](View) | The view. |
 
 **Returns:**
 

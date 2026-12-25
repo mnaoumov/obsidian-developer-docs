@@ -9,6 +9,17 @@ cssclasses: hide-title
 
 ## ListItemCache interface
 
+A list item in the note.
+
+```markdown
+- Unordered List Item 1
+- Unordered List Item 2
+- Unordered List Item 3
+
+1. Ordered List Item 1
+2. Ordered List Item 2
+3. Ordered List Item 3
+```
 
 **Signature:**
 

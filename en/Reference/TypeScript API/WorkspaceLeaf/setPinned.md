@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.setPinned() method
 
+Set the pinned state of this leaf.
 
 **Signature:**
 
@@ -20,7 +21,7 @@ setPinned(pinned: boolean): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>pinned</code> | <code>boolean</code> |  |
+|  <code>pinned</code> | <code>boolean</code> | <code>true</code> to pin, <code>false</code> to unpin. |
 
 **Returns:**
 

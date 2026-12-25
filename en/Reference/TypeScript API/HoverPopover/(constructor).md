@@ -21,8 +21,8 @@ constructor(parent: HoverParent, targetEl: HTMLElement | null, waitTime?: number
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>parent</code> | [`HoverParent`](HoverParent) |  |
-|  <code>targetEl</code> | <code>HTMLElement</code><code> &#124; null</code> |  |
-|  <code>waitTime</code> | <code>number</code> | _(Optional)_ |
-|  <code>staticPos</code> | [`Point`](Point)<code> &#124; null</code> | _(Optional)_ |
+|  <code>parent</code> | [`HoverParent`](HoverParent) | The parent that owns the hover popover. |
+|  <code>targetEl</code> | <code>HTMLElement</code><code> &#124; null</code> | The element that the hover popover is shown for. |
+|  <code>waitTime</code> | <code>number</code> | _(Optional)_ How long to wait before showing the hover popover, in milliseconds. |
+|  <code>staticPos</code> | [`Point`](Point)<code> &#124; null</code> | _(Optional)_ A fixed position to show the hover popover at, instead of next to the target element. |
 

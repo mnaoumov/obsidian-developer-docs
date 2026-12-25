@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.getViewState() method
 
+Get the view state of this leaf.
 
 **Signature:**
 

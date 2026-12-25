@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## ValueComponent.registerOptionListener() method
 
- 0.9.7
+Adds a function to `listeners` under `key` that gets the value of this component. If the function is called with a value, the component's value is set first.
 
 **Signature:**
 
@@ -21,10 +21,21 @@ registerOptionListener(listeners: Record<string, (value?: T) => T>, key: string)
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>listeners</code> | <code>Record</code><code>&lt;string, (value?: T) =&gt; T&gt;</code> |  |
-|  <code>key</code> | <code>string</code> |  |
+|  <code>listeners</code> | <code>Record</code><code>&lt;string, (value?: T) =&gt; T&gt;</code> | The listener map. |
+|  <code>key</code> | <code>string</code> | The key. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+const listeners: Record<string, (value?: string) => string> = {};
+textComponent.registerOptionListener(listeners, 'foo');
+listeners.foo?.('bar');
+console.log(listeners.foo?.()); // bar
+```
+ 0.9.7
 

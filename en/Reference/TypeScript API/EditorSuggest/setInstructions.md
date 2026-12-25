@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## EditorSuggest.setInstructions() method
 
- 0.13.0
+Set the instructions for the suggestion.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ setInstructions(instructions: Instruction[]): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>instructions</code> | [`Instruction`](Instruction)<code>[]</code> |  |
+|  <code>instructions</code> | [`Instruction`](Instruction)<code>[]</code> | <p>The instructions.</p><p> 0.13.0</p> |
 
 **Returns:**
 

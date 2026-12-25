@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## WorkspaceLeaf.getDisplayText() method
 
+Get the display text of this leaf.
 
 **Signature:**
 

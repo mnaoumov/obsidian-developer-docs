@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MenuItem.setTitle() method
 
+Set the title of the menu item.
 
 **Signature:**
 
@@ -20,9 +21,20 @@ setTitle(title: string | DocumentFragment): this;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>title</code> | <code>string &#124; </code><code>DocumentFragment</code> |  |
+|  <code>title</code> | <code>string &#124; </code><code>DocumentFragment</code> | The title. |
 
 **Returns:**
 
 `this`
+
+## Example
+
+
+```ts
+menuItem.setTitle('foo');
+// Or
+const fragment = createFragment();
+fragment.createEl('strong', { text: 'bar' });
+menuItem.setTitle(fragment);
+```
 

@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.wordAt() method
 
- 0.11.11
+Get the word at a specific position.
 
 **Signature:**
 
@@ -21,9 +21,13 @@ abstract wordAt(pos: EditorPosition): EditorRange | null;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>pos</code> | [`EditorPosition`](EditorPosition) |  |
+|  <code>pos</code> | [`EditorPosition`](EditorPosition) | The position. |
 
 **Returns:**
 
 [`EditorRange`](EditorRange)` | null`
+
+The range of the word, or `null` if there is no word at the position.
+
+ 0.11.11
 

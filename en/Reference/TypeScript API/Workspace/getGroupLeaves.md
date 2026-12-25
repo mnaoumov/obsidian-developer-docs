@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Workspace.getGroupLeaves() method
 
-Get all leaves that belong to a group
+Get all leaves that belong to a group.
 
 **Signature:**
 
@@ -21,7 +21,7 @@ getGroupLeaves(group: string): WorkspaceLeaf[];
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>group</code> | <code>string</code> | <p>id</p><p> 0.9.7</p> |
+|  <code>group</code> | <code>string</code> | <p>The group ID.</p><p> 0.9.7</p> |
 
 **Returns:**
 

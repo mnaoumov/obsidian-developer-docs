@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## KeymapEventHandler.scope property
 
+The scope that the handler is registered in.
 
 **Signature:**
 

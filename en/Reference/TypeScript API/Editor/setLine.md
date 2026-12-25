@@ -9,7 +9,7 @@ cssclasses: hide-title
 
 ## Editor.setLine() method
 
- 0.11.11
+Set the text at line index (0-based).
 
 **Signature:**
 
@@ -21,8 +21,8 @@ setLine(n: number, text: string): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>n</code> | <code>number</code> |  |
-|  <code>text</code> | <code>string</code> |  |
+|  <code>n</code> | <code>number</code> | The line index. |
+|  <code>text</code> | <code>string</code> | <p>The text.</p><p> 0.11.11</p> |
 
 **Returns:**
 

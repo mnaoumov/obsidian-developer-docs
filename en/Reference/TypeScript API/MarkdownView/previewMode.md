@@ -9,6 +9,7 @@ cssclasses: hide-title
 
 ## MarkdownView.previewMode property
 
+The preview mode.
 
 **Signature:**
 

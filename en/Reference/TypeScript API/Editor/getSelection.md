@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## Editor.getSelection() method
 
+Get the selected text.
+
  0.11.11
 
 **Signature:**

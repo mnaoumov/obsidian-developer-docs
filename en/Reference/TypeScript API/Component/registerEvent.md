@@ -9,9 +9,7 @@ cssclasses: hide-title
 
 ## Component.registerEvent() method
 
-Registers an event to be detached when unloading
-
- 0.9.7
+Registers an event to be detached when unloading.
 
 **Signature:**
 
@@ -23,7 +21,7 @@ registerEvent(eventRef: EventRef): void;
 
 |  Parameter | Type | Description |
 |  --- | --- | --- |
-|  <code>eventRef</code> | [`EventRef`](EventRef) |  |
+|  <code>eventRef</code> | [`EventRef`](EventRef) | <p>The event reference.</p><p> 0.9.7</p> |
 
 **Returns:**
 

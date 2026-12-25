@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## WorkspaceSidedock.expand() method
 
+Expand the sidedock.
+
  0.12.11
 
 **Signature:**

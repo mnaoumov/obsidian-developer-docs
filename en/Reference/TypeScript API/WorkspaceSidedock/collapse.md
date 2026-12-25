@@ -9,6 +9,8 @@ cssclasses: hide-title
 
 ## WorkspaceSidedock.collapse() method
 
+Collapse the sidedock.
+
  0.12.11
 
 **Signature:**
